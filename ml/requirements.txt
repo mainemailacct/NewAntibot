@@ -1,0 +1,13 @@
+# Pinned for reproducible training (Python 3.12). export_dataset.py needs only clickhouse-connect + pyarrow.
+clickhouse-connect==1.13.0
+pyarrow==26.0.1
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+onnx==1.23.2
+onnxmltools==1.16.0
+skl2onnx==1.20.0
+onnxruntime==1.32.0
+protobuf==7.36.2
+pytest==9.2.0

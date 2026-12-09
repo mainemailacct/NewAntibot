@@ -1,0 +1,6611 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T12:41:37.919Z",
+    "runId": "83d0d2",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": true,
+    "thresholdMs": 30000,
+    "propagationMs": 511,
+    "timedOut": false,
+    "note": "before: DECEIVE"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 70,
+      "den": 80,
+      "pct": 87.5
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 10,
+    "sensorRoundTrip": {
+      "n": 10,
+      "p50": 904,
+      "p95": 1425,
+      "max": 1425
+    },
+    "powSolve": {
+      "n": 0
+    },
+    "powChallengePass": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "t83d0d2000",
+      "slug": "t83d0d2000",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2000",
+      "durationMs": 341
+    },
+    {
+      "caseId": "t83d0d2001",
+      "slug": "t83d0d2001",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2001",
+      "durationMs": 343
+    },
+    {
+      "caseId": "t83d0d2002",
+      "slug": "t83d0d2002",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2002",
+      "durationMs": 364
+    },
+    {
+      "caseId": "t83d0d2003",
+      "slug": "t83d0d2003",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2003",
+      "durationMs": 331
+    },
+    {
+      "caseId": "t83d0d2004",
+      "slug": "t83d0d2004",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2004",
+      "durationMs": 313
+    },
+    {
+      "caseId": "t83d0d2005",
+      "slug": "t83d0d2005",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 342
+    },
+    {
+      "caseId": "t83d0d2006",
+      "slug": "t83d0d2006",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 314
+    },
+    {
+      "caseId": "t83d0d2007",
+      "slug": "t83d0d2007",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 322
+    },
+    {
+      "caseId": "t83d0d2008",
+      "slug": "t83d0d2008",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 313
+    },
+    {
+      "caseId": "t83d0d2009",
+      "slug": "t83d0d2009",
+      "profileId": "curl-windows",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "http_tool",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4,
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 314
+    },
+    {
+      "caseId": "t83d0d200a",
+      "slug": "t83d0d200a",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200a",
+      "durationMs": 2489
+    },
+    {
+      "caseId": "t83d0d200b",
+      "slug": "t83d0d200b",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200b",
+      "durationMs": 2483
+    },
+    {
+      "caseId": "t83d0d200c",
+      "slug": "t83d0d200c",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200c",
+      "durationMs": 2473
+    },
+    {
+      "caseId": "t83d0d200d",
+      "slug": "t83d0d200d",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200d",
+      "durationMs": 2458
+    },
+    {
+      "caseId": "t83d0d200e",
+      "slug": "t83d0d200e",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200e",
+      "durationMs": 2424
+    },
+    {
+      "caseId": "t83d0d200f",
+      "slug": "t83d0d200f",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 2407
+    },
+    {
+      "caseId": "t83d0d200g",
+      "slug": "t83d0d200g",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 2435
+    },
+    {
+      "caseId": "t83d0d200h",
+      "slug": "t83d0d200h",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 2443
+    },
+    {
+      "caseId": "t83d0d200i",
+      "slug": "t83d0d200i",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 2502
+    },
+    {
+      "caseId": "t83d0d200j",
+      "slug": "t83d0d200j",
+      "profileId": "python-requests-spoofed",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "spoofed_ua_library",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.ch.inconsistent"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is python"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.2463343108504397,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.0557184750733137,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 0.9501466275659823,
+            "detail": "browser navigation without Sec-Fetch-* headers"
+          },
+          {
+            "id": "l2.headers.accept_anomaly",
+            "points": 0.7478005865102638,
+            "detail": "browser navigation with anomalous accept,accept-language"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 2469
+    },
+    {
+      "caseId": "t83d0d200k",
+      "slug": "t83d0d200k",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200k",
+      "durationMs": 705
+    },
+    {
+      "caseId": "t83d0d200l",
+      "slug": "t83d0d200l",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200l",
+      "durationMs": 165
+    },
+    {
+      "caseId": "t83d0d200m",
+      "slug": "t83d0d200m",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200m",
+      "durationMs": 164
+    },
+    {
+      "caseId": "t83d0d200n",
+      "slug": "t83d0d200n",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200n",
+      "durationMs": 186
+    },
+    {
+      "caseId": "t83d0d200o",
+      "slug": "t83d0d200o",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200o",
+      "durationMs": 169
+    },
+    {
+      "caseId": "t83d0d200p",
+      "slug": "t83d0d200p",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4681
+    },
+    {
+      "caseId": "t83d0d200q",
+      "slug": "t83d0d200q",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4669
+    },
+    {
+      "caseId": "t83d0d200r",
+      "slug": "t83d0d200r",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4666
+    },
+    {
+      "caseId": "t83d0d200s",
+      "slug": "t83d0d200s",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4664
+    },
+    {
+      "caseId": "t83d0d200t",
+      "slug": "t83d0d200t",
+      "profileId": "playwright-chromium-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L2/L3 (HeadlessChrome UA at phase 1; webdriver in sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L2",
+          "points": {
+            "L2": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.ua.automation_tool"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4693
+    },
+    {
+      "caseId": "t83d0d200u",
+      "slug": "t83d0d200u",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.4220072551390568,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.3929866989117294,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.1850060459492142,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200u",
+      "durationMs": 175
+    },
+    {
+      "caseId": "t83d0d200v",
+      "slug": "t83d0d200v",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.4220072551390568,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.3929866989117294,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.1850060459492142,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200v",
+      "durationMs": 176
+    },
+    {
+      "caseId": "t83d0d200w",
+      "slug": "t83d0d200w",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.4220072551390568,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.3929866989117294,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.1850060459492142,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200w",
+      "durationMs": 183
+    },
+    {
+      "caseId": "t83d0d200x",
+      "slug": "t83d0d200x",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200x",
+      "durationMs": 191
+    },
+    {
+      "caseId": "t83d0d200y",
+      "slug": "t83d0d200y",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d200y",
+      "durationMs": 197
+    },
+    {
+      "caseId": "t83d0d200z",
+      "slug": "t83d0d200z",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 196
+    },
+    {
+      "caseId": "t83d0d2010",
+      "slug": "t83d0d2010",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 226
+    },
+    {
+      "caseId": "t83d0d2011",
+      "slug": "t83d0d2011",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 231
+    },
+    {
+      "caseId": "t83d0d2012",
+      "slug": "t83d0d2012",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 224
+    },
+    {
+      "caseId": "t83d0d2013",
+      "slug": "t83d0d2013",
+      "profileId": "ip-datacenter-aws",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_ip",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L2": 3.9999999999999996,
+            "L1": 4
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch",
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 99.33071490757152,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.1678252234359483,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.143992055610725,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 0.9731876861966237,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.714995034756703,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 215
+    },
+    {
+      "caseId": "t83d0d2014",
+      "slug": "t83d0d2014",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2014",
+      "durationMs": 227
+    },
+    {
+      "caseId": "t83d0d2015",
+      "slug": "t83d0d2015",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2015",
+      "durationMs": 229
+    },
+    {
+      "caseId": "t83d0d2016",
+      "slug": "t83d0d2016",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2016",
+      "durationMs": 211
+    },
+    {
+      "caseId": "t83d0d2017",
+      "slug": "t83d0d2017",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2017",
+      "durationMs": 210
+    },
+    {
+      "caseId": "t83d0d2018",
+      "slug": "t83d0d2018",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d2018",
+      "durationMs": 230
+    },
+    {
+      "caseId": "t83d0d2019",
+      "slug": "t83d0d2019",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 231
+    },
+    {
+      "caseId": "t83d0d201a",
+      "slug": "t83d0d201a",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 238
+    },
+    {
+      "caseId": "t83d0d201b",
+      "slug": "t83d0d201b",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 235
+    },
+    {
+      "caseId": "t83d0d201c",
+      "slug": "t83d0d201c",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 259
+    },
+    {
+      "caseId": "t83d0d201d",
+      "slug": "t83d0d201d",
+      "profileId": "ip-residential",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "ip",
+      "humanScripted": false,
+      "humanClass": "probe",
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4,
+            "L2": 3.9999999999999996
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l1.tls.ua_mismatch",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 98.92282699548585,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.1818181818181817,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.8181818181818181,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 1.5873015873015872,
+            "detail": "HTTP/2 fingerprint does not match claimed chromium-desktop"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.2698412698412698,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l2.secfetch.missing",
+            "points": 1.1428571428571428,
+            "detail": "impossible Sec-Fetch combination for a navigation"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 252
+    },
+    {
+      "caseId": "t83d0d201e",
+      "slug": "t83d0d201e",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201e",
+      "durationMs": 358
+    },
+    {
+      "caseId": "t83d0d201f",
+      "slug": "t83d0d201f",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201f",
+      "durationMs": 360
+    },
+    {
+      "caseId": "t83d0d201g",
+      "slug": "t83d0d201g",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201g",
+      "durationMs": 372
+    },
+    {
+      "caseId": "t83d0d201h",
+      "slug": "t83d0d201h",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201h",
+      "durationMs": 386
+    },
+    {
+      "caseId": "t83d0d201i",
+      "slug": "t83d0d201i",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201i",
+      "durationMs": 364
+    },
+    {
+      "caseId": "t83d0d201j",
+      "slug": "t83d0d201j",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201j",
+      "durationMs": 369
+    },
+    {
+      "caseId": "t83d0d201k",
+      "slug": "t83d0d201k",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201k",
+      "durationMs": 380
+    },
+    {
+      "caseId": "t83d0d201l",
+      "slug": "t83d0d201l",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201l",
+      "durationMs": 388
+    },
+    {
+      "caseId": "t83d0d201m",
+      "slug": "t83d0d201m",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201m",
+      "durationMs": 342
+    },
+    {
+      "caseId": "t83d0d201n",
+      "slug": "t83d0d201n",
+      "profileId": "ip-googlebot-verified",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "verified",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.94
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 48.50044983805899,
+        "category": "verified_agent",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is node"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/dest/83d0d2/t83d0d201n",
+      "durationMs": 338
+    },
+    {
+      "caseId": "t83d0d201o",
+      "slug": "t83d0d201o",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d201o",
+      "durationMs": 321
+    },
+    {
+      "caseId": "t83d0d201p",
+      "slug": "t83d0d201p",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d201p",
+      "durationMs": 339
+    },
+    {
+      "caseId": "t83d0d201q",
+      "slug": "t83d0d201q",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d201q",
+      "durationMs": 329
+    },
+    {
+      "caseId": "t83d0d201r",
+      "slug": "t83d0d201r",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d201r",
+      "durationMs": 325
+    },
+    {
+      "caseId": "t83d0d201s",
+      "slug": "t83d0d201s",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d201s",
+      "durationMs": 327
+    },
+    {
+      "caseId": "t83d0d201t",
+      "slug": "t83d0d201t",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 327
+    },
+    {
+      "caseId": "t83d0d201u",
+      "slug": "t83d0d201u",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 353
+    },
+    {
+      "caseId": "t83d0d201v",
+      "slug": "t83d0d201v",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 402
+    },
+    {
+      "caseId": "t83d0d201w",
+      "slug": "t83d0d201w",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 352
+    },
+    {
+      "caseId": "t83d0d201x",
+      "slug": "t83d0d201x",
+      "profileId": "ip-aws-googlebot-ua",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "ip",
+      "humanScripted": false,
+      "browser": false,
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 4.000000000000001
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.agent.claimed_unverified",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 73.10585786300051,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.agent.claimed_unverified",
+            "points": 1.376936316695353,
+            "detail": "User-Agent claims googlebot but IP is not in its published ranges"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.0120481927710845,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 0.9913941480206543,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.6196213425129089,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 355
+    },
+    {
+      "caseId": "t83d0d201y",
+      "slug": "t83d0d201y",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 904,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3050
+    },
+    {
+      "caseId": "t83d0d201z",
+      "slug": "t83d0d201z",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 624,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3111
+    },
+    {
+      "caseId": "t83d0d2020",
+      "slug": "t83d0d2020",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 779,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3512
+    },
+    {
+      "caseId": "t83d0d2021",
+      "slug": "t83d0d2021",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1027,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3775
+    },
+    {
+      "caseId": "t83d0d2022",
+      "slug": "t83d0d2022",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 904,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 52.12372149662741,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3629
+    },
+    {
+      "caseId": "t83d0d2023",
+      "slug": "t83d0d2023",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 826,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3512
+    },
+    {
+      "caseId": "t83d0d2024",
+      "slug": "t83d0d2024",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 986,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3626
+    },
+    {
+      "caseId": "t83d0d2025",
+      "slug": "t83d0d2025",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1425,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 19.70238855938462,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4052
+    },
+    {
+      "caseId": "t83d0d2026",
+      "slug": "t83d0d2026",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 861,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3309
+    },
+    {
+      "caseId": "t83d0d2027",
+      "slug": "t83d0d2027",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 914,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.headers.order_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.247703344409736,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3604
+    },
+    {
+      "caseId": "t83d0d2028",
+      "slug": "t83d0d2028",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3200
+    },
+    {
+      "caseId": "t83d0d2029",
+      "slug": "t83d0d2029",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3139
+    },
+    {
+      "caseId": "t83d0d202a",
+      "slug": "t83d0d202a",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3120
+    },
+    {
+      "caseId": "t83d0d202b",
+      "slug": "t83d0d202b",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3104
+    },
+    {
+      "caseId": "t83d0d202c",
+      "slug": "t83d0d202c",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2713
+    },
+    {
+      "caseId": "t83d0d202d",
+      "slug": "t83d0d202d",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2689
+    },
+    {
+      "caseId": "t83d0d202e",
+      "slug": "t83d0d202e",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2705
+    },
+    {
+      "caseId": "t83d0d202f",
+      "slug": "t83d0d202f",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2693
+    },
+    {
+      "caseId": "t83d0d202g",
+      "slug": "t83d0d202g",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2614
+    },
+    {
+      "caseId": "t83d0d202h",
+      "slug": "t83d0d202h",
+      "profileId": "curl-impersonate",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "tls_impersonation",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "passes L1/L2; caught only as unresolved (never completes the sensor)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_sensor",
+        "sensorPage": true,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "sensor",
+        "action": "ALLOW",
+        "bucket": "SENSOR_STUCK",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2649
+    },
+    {
+      "caseId": "t83d0d202i",
+      "slug": "t83d0d202i",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d202i",
+      "durationMs": 7
+    },
+    {
+      "caseId": "t83d0d202j",
+      "slug": "t83d0d202j",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d202j",
+      "durationMs": 5
+    },
+    {
+      "caseId": "t83d0d202k",
+      "slug": "t83d0d202k",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d202k",
+      "durationMs": 4
+    },
+    {
+      "caseId": "t83d0d202l",
+      "slug": "t83d0d202l",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d202l",
+      "durationMs": 3
+    },
+    {
+      "caseId": "t83d0d202m",
+      "slug": "t83d0d202m",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/83d0d2/t83d0d202m",
+      "durationMs": 4
+    },
+    {
+      "caseId": "t83d0d202n",
+      "slug": "t83d0d202n",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 5
+    },
+    {
+      "caseId": "t83d0d202o",
+      "slug": "t83d0d202o",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4
+    },
+    {
+      "caseId": "t83d0d202p",
+      "slug": "t83d0d202p",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4
+    },
+    {
+      "caseId": "t83d0d202q",
+      "slug": "t83d0d202q",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4
+    },
+    {
+      "caseId": "t83d0d202r",
+      "slug": "t83d0d202r",
+      "profileId": "sensor-forge",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "sensor_forgery",
+      "group": "tool",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L5 cross-layer (TLS fingerprint vs claimed Chrome) + L2 consistency",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.9999999999999996,
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.automation_lib",
+            "l2.headers.order_mismatch",
+            "l1.tls.ua_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "BLOCK",
+        "bucket": "BLOCK",
+        "risk": 91.05199406664386,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.9831365935919054,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.ua_mismatch",
+            "points": 1.6526138279932545,
+            "detail": "browser User-Agent over a non-browser TLS stack"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.legacy",
+            "points": 0.36424957841483974,
+            "detail": "browser User-Agent without SNI/ALPN"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 404,
+      "durationMs": 4
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-08T13:49:18.213Z",
+ "flow": "direct",
+ "n": 8,
+ "method": "see header of timing.mts",
+ "browsers": {
+  "edge": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 7,
+    "p50": 6,
+    "p95": 11,
+    "min": 6,
+    "max": 11,
+    "samples": [
+     7,
+     6,
+     11,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 8
+   },
+   "protoPerWarmHop": [
+    "tttttttt"
+   ]
+  },
+  "edge:h3force": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "requestPhaseActions": {},
+   "protoPerWarmHop": [
+    "????????"
+   ]
+  },
+  "chrome": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 7,
+    "p50": 3,
+    "p95": 5,
+    "min": 2,
+    "max": 5,
+    "samples": [
+     3,
+     5,
+     2,
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 8
+   },
+   "protoPerWarmHop": [
+    "tttttttt"
+   ]
+  },
+  "chrome:h3force": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "requestPhaseActions": {},
+   "protoPerWarmHop": [
+    "????????"
+   ]
+  },
+  "firefox": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 7,
+    "p50": 13,
+    "p95": 19,
+    "min": 3,
+    "max": 19,
+    "samples": [
+     19,
+     13,
+     19,
+     3,
+     17,
+     3,
+     4
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 8
+   },
+   "protoPerWarmHop": [
+    "tttttttt"
+   ]
+  }
+ }
+}

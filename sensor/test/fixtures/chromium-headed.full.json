@@ -1,0 +1,133 @@
+{
+  "l4": {
+    "hw": {
+      "cores": 8,
+      "mem": 16,
+      "touch": 10,
+      "platform": "Win32",
+      "battery": true,
+      "media": {
+        "audioin": 1,
+        "videoin": 1,
+        "audioout": 1
+      }
+    },
+    "screen": {
+      "w": 1280,
+      "h": 720,
+      "aw": 1280,
+      "ah": 720,
+      "dpr": 1,
+      "cd": 24,
+      "iw": 1280,
+      "ih": 720,
+      "ow": 1296,
+      "oh": 738
+    },
+    "mq": {
+      "dark": false,
+      "pointer": "fine",
+      "hover": true,
+      "gamut": "srgb",
+      "reduced": false
+    },
+    "webgl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "h": "1183f3a4e378c09a",
+      "ext": 35
+    },
+    "canvas": {
+      "h": "ebcda3c0cd7d625c",
+      "noise": false
+    },
+    "audio": {
+      "h": "17a6bc0e851d603e"
+    },
+    "webgpu": {
+      "vendor": "intel",
+      "arch": "gen-12lp"
+    },
+    "fonts": {
+      "h": "3a2e8ca39a851f23",
+      "n": 17,
+      "found": [
+        "Segoe UI",
+        "Calibri",
+        "Cambria",
+        "Consolas",
+        "Tahoma",
+        "Verdana",
+        "Trebuchet MS",
+        "Arial",
+        "Times New Roman",
+        "Courier New",
+        "Georgia",
+        "Impact",
+        "Comic Sans MS",
+        "Lucida Console",
+        "Segoe UI Emoji",
+        "Microsoft YaHei",
+        "Helvetica"
+      ]
+    }
+  },
+  "l3": {
+    "headless": {
+      "outerZero": false,
+      "chromeObj": true,
+      "plugins": 5,
+      "mimeTypes": 2,
+      "hasFocus": true,
+      "visibility": "visible",
+      "permNotif": "default",
+      "permQuery": "prompt"
+    },
+    "webdriver": true,
+    "webcrypto": true,
+    "autoGlobals": [],
+    "cdp": true,
+    "nativeTamper": [],
+    "wasm": {
+      "ok": true,
+      "t": 28.2,
+      "fpDrift": false
+    },
+    "iframe": {
+      "match": true,
+      "diff": []
+    }
+  },
+  "l5": {
+    "tzOffset": -60,
+    "lang": "en-US",
+    "langs": [
+      "en-US",
+      "en"
+    ],
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "tz": "Africa/Lagos",
+    "uaData": {
+      "brands": [
+        {
+          "brand": "Chromium",
+          "version": "159"
+        },
+        {
+          "brand": "Not/A)Brand",
+          "version": "8"
+        }
+      ],
+      "mobile": false,
+      "platform": "Windows"
+    },
+    "rtt": [
+      0.7,
+      0.8,
+      1.6
+    ]
+  },
+  "v": 1,
+  "build": "fulltest",
+  "dur": 107
+}

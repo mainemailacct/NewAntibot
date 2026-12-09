@@ -1,0 +1,666 @@
+{
+  "slug": "e2e2-mx1km9y5",
+  "steps": {
+    "dashboardBefore": "Overview | Traffic quality across all of your links. | 24 h | 7 d | 30 d | Custom | Export | CSV | JSON | Clicks | i | 164.8K | 20 verified crawlers · 1 whitelisted | Human verified | i | 47,474 | 28.8% of clicks | Bots | i | 105.5K | 64% of clicks | Challenged | i | 18,314 | 13 passed challenge | Unresolved | i | 18,258 | of 72,880 sensor-checked | Traffic over time | Stacked by classification, per hour | 28 Nov, 21:00 | Human | 47,171 | Bot | 105.2K | Challenged | 18,261 | 28 Nov, 09:00 | 28 Nov, 12:00 | 28 Nov, 15:00 | 28 Nov, 18:00 | 28 Nov, 21:00 | 29 Nov, 00:00 | 29 Nov, 03:00 | 29 Nov, 06:00 | 29 Nov, 09:00 | 0 | 45,000 | 90,000 | 135K | 180K | Human | Bot | Challenged | Bots by category | F",
+    "apiKey": {
+      "created": true,
+      "prefix": "ab_sI1Mwhxn"
+    },
+    "link": {
+      "viaApiKey": true,
+      "status": 201,
+      "id": "01a22666-30dc-7f13-b546-e1281938a0d7",
+      "protection": {
+        "mode": "balanced",
+        "sensor": "auto",
+        "decoyUrl": null,
+        "botAction": "decoy",
+        "challengeType": "invisible",
+        "overrides": {
+          "weights": {},
+          "disabled": []
+        }
+      },
+      "shortUrl": "https://localhost:8443/e2e2-mx1km9y5"
+    },
+    "apiKeyOnApiKeysRoute": 403,
+    "edgeNormal": {
+      "hits": 4,
+      "firstClickMs": 1731,
+      "secondClickMs": 4,
+      "uaOk": false
+    },
+    "edgeDecisionsAfterFirst": [
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:44.280594218Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "sensor",
+        "deviceHash": "",
+        "sensorMs": 359,
+        "perf": {
+          "boot": 513.7,
+          "probes": {
+            "autoGlobals": 1,
+            "canvas": 147.6,
+            "cdp": 1.4,
+            "headless": 44.6,
+            "l5basic": 28.7,
+            "mq": 1.4,
+            "nativeTamper": 3.2,
+            "rtt": 351.6,
+            "screen": 0.3,
+            "wasm": 45.6,
+            "webdriver": 0.4,
+            "webgl": 126.8,
+            "webgpu": 348.4,
+            "webrtc": 0.9
+          },
+          "enc": 9.9,
+          "post": 2.6
+        }
+      },
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:43.754147415Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      }
+    ],
+    "edgeDecisionsAfterSecond": [
+      {
+        "requestId": "01a22666-468a-702f-8a98-71b921e00789",
+        "ts": "2026-11-29T08:22:46.683777842Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 0.4172743799782958,
+        "category": "",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l7.token.clearance",
+            "points": -2,
+            "detail": "valid challenge clearance cookie"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:44.280594218Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "sensor",
+        "deviceHash": "",
+        "sensorMs": 359,
+        "perf": {
+          "boot": 513.7,
+          "probes": {
+            "autoGlobals": 1,
+            "canvas": 147.6,
+            "cdp": 1.4,
+            "headless": 44.6,
+            "l5basic": 28.7,
+            "mq": 1.4,
+            "nativeTamper": 3.2,
+            "rtt": 351.6,
+            "screen": 0.3,
+            "wasm": 45.6,
+            "webdriver": 0.4,
+            "webgl": 126.8,
+            "webgpu": 348.4,
+            "webrtc": 0.9
+          },
+          "enc": 9.9,
+          "post": 2.6
+        }
+      },
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:43.754147415Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      }
+    ],
+    "curl": {
+      "location": "https://example.com/",
+      "status": "302"
+    },
+    "playwrightHeadless": {
+      "finalUrl": "https://example.com/",
+      "reachedDestination": false
+    },
+    "webkitHeadlessSensorPhase": {
+      "finalUrl": "https://example.com/",
+      "reachedDestination": false
+    },
+    "nojsEdge": {
+      "reachedDestination": true
+    },
+    "decisionsAll": [
+      {
+        "requestId": "01a22666-9b1a-7383-8b5d-13389a7274a9",
+        "ts": "2026-11-29T08:23:08.372360757Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 39.472346622515545,
+        "category": "unknown_bot",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l3.sensor.no_js",
+            "points": 2,
+            "detail": "JavaScript did not run on the sensor page"
+          },
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.0625,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "sensor",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-9b1a-7383-8b5d-13389a7274a9",
+        "ts": "2026-11-29T08:23:08.32196123Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "risk": 8.109957830525742,
+        "category": "unknown_bot",
+        "destinationHost": "",
+        "signals": [
+          {
+            "id": "l2.ch.inconsistent",
+            "points": 1.0625,
+            "detail": "Chromium >= 89 over HTTPS without sec-ch-ua headers"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-8a1e-7a69-b09a-b97eb4aff371",
+        "ts": "2026-11-29T08:23:04.357475387Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "destinationHost": "example.com",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 23 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "degraded": [],
+        "phase": "sensor",
+        "deviceHash": "16b953c6e677b9336bd7b0fde56e10ca",
+        "sensorMs": 300,
+        "perf": {
+          "boot": 141,
+          "probes": {
+            "audio": 22,
+            "autoGlobals": 0,
+            "canvas": 34,
+            "cdp": 10,
+            "fonts": 83,
+            "headless": 123,
+            "hw": 21,
+            "iframe": 20,
+            "l5basic": 17,
+            "mq": 2,
+            "nativeTamper": 1,
+            "rtt": 263,
+            "screen": 1,
+            "wasm": 124,
+            "webdriver": 1,
+            "webgl": 93,
+            "webgpu": 2,
+            "webrtc": 1
+          },
+          "enc": 15,
+          "post": 3
+        }
+      },
+      {
+        "requestId": "01a22666-8a1e-7a69-b09a-b97eb4aff371",
+        "ts": "2026-11-29T08:23:03.977775129Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "risk": 30.57636598919695,
+        "category": "unknown_bot",
+        "destinationHost": "",
+        "signals": [
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-5fa0-7be3-9283-e0e53b734fca",
+        "ts": "2026-11-29T08:22:53.09020628Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "risk": 62.48064744684292,
+        "category": "headless",
+        "destinationHost": "example.com",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: headlesschrome"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-5ea3-7dab-811c-88894c58b6e3",
+        "ts": "2026-11-29T08:22:52.83804954Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "risk": 98.09228026847418,
+        "category": "automation_tool",
+        "destinationHost": "example.com",
+        "signals": [
+          {
+            "id": "l2.ua.automation_tool",
+            "points": 4,
+            "detail": "automation tool user agent: curl/"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 2.94,
+            "detail": "TLS stack is curl-schannel"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-468a-702f-8a98-71b921e00789",
+        "ts": "2026-11-29T08:22:46.683777842Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 0.4172743799782958,
+        "category": "",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l7.token.clearance",
+            "points": -2,
+            "detail": "valid challenge clearance cookie"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      },
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:44.280594218Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "localhost",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "sensor",
+        "deviceHash": "",
+        "sensorMs": 359,
+        "perf": {
+          "boot": 513.7,
+          "probes": {
+            "autoGlobals": 1,
+            "canvas": 147.6,
+            "cdp": 1.4,
+            "headless": 44.6,
+            "l5basic": 28.7,
+            "mq": 1.4,
+            "nativeTamper": 3.2,
+            "rtt": 351.6,
+            "screen": 0.3,
+            "wasm": 45.6,
+            "webdriver": 0.4,
+            "webgl": 126.8,
+            "webgpu": 348.4,
+            "webrtc": 0.9
+          },
+          "enc": 9.9,
+          "post": 2.6
+        }
+      },
+      {
+        "requestId": "01a22666-3ad9-7b57-84e6-d98c5267988c",
+        "ts": "2026-11-29T08:22:43.754147415Z",
+        "slug": "e2e2-mx1km9y5",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "destinationHost": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "degraded": [],
+        "phase": "request",
+        "deviceHash": "",
+        "sensorMs": 0
+      }
+    ],
+    "clickhouse": [
+      {
+        "phase": "request",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "r": 62.5,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "request",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "r": 30.6,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "request",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "r": 3,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "request",
+        "action": "ALLOW",
+        "outcome": "sensor",
+        "r": 8.1,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "request",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "r": 98.1,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "request",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "r": 0.4,
+        "event_type": "decision",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "sensor",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "r": 39.5,
+        "event_type": "challenge_pass",
+        "has_device_hash": 0,
+        "sensor_ms": 0,
+        "n": "1"
+      },
+      {
+        "phase": "sensor",
+        "action": "ALLOW",
+        "outcome": "destination",
+        "r": 3,
+        "event_type": "challenge_pass",
+        "has_device_hash": 0,
+        "sensor_ms": 359,
+        "n": "1"
+      },
+      {
+        "phase": "sensor",
+        "action": "DECEIVE",
+        "outcome": "decoy",
+        "r": 100,
+        "event_type": "challenge_fail",
+        "has_device_hash": 1,
+        "sensor_ms": 300,
+        "n": "1"
+      }
+    ],
+    "dashboardAfter": "Overview | Traffic quality across all of your links. | 24 h | 7 d | 30 d | Custom | Export | CSV | JSON | Clicks | i | 164.8K | 20 verified crawlers · 1 whitelisted | Human verified | i | 47,477 | 28.8% of clicks | Bots | i | 105.5K | 64% of clicks | Challenged | i | 18,314 | 13 passed challenge | Unresolved | i | 18,258 | of 72,883 sensor-checked | Traffic over time | Stacked by classification, per hour | 28 Nov, 09:00 | 28 Nov, 12:00 | 28 Nov, 15:00 | 28 Nov, 18:00 | 28 Nov, 21:00 | 29 Nov, 00:00 | 29 Nov, 03:00 | 29 Nov, 06:00 | 29 Nov, 09:00 | 0 | 45,000 | 90,000 | 135K | 180K | Human | Bot | Challenged | Bots by category | Final verdict, after the sensor check | Automation tool | 91",
+    "liveFeed": [],
+    "decisionLogRows": 6,
+    "whyTwoPhase": "REQUEST PHASE | Allowed | risk 30.6 | L1 Network | IP reputation, ASN class, TLS and TCP fingerprints, request velocity. | −0.97 | TLS matches a real browser | l1.tls.browser_match | −0.49 | Residential ISP | l1.asn.residential | −0.48 | L2 HTTP | Headers, client hints, HTTP/2 behaviour and sub-resource fetches. | +3.15 | HTTP/2 fingerprint mismatch | l2.h2.fingerprint_mismatch | +2.25 | Header order mismatch | l2.headers.order_mismatch | +0.90 | SENSOR PHASE | Deceived | risk 100 | Sensor time | 300 ms | Device hash | 16b953c6…10ca | Sensor build | b72f48bd39b2 | L3 Browser | Automation flags, tampering and headless artifacts reported by the sensor. | +4.00 | WebDriver automation flag | Veto: bot | l3.auto.webdriver | +2.53 | DevTools protocol traces | l3.auto.cdp | +0.89 | Inconsistent iframe environment | l3.iframe.inconsistent | +0.58 | L4 Device | GPU, canvas, hardware, fonts and the history of the device hash. | +3.78 | Device with bad history | l4.device.bad_history | +2.25 | Fonts do not match the platform | l4.fonts.platform_mismatch | +1.53 | L5 Consistency | Cross-checks between network, headers and what the browser reports. | +2.29 | Impossible platform combination | l5.platform.impossible | +2.29 | LAYER TOTALS | L1 Network | −0.97 | L2 HTTP | +3.15 | L3 Browser | +4.00 | L4 Device | +3.78 | L5 Consistency | +2.29 | Total log-odds | +12.25 | Final risk | 100 / 100 | Final action | Deceived | Category | Automation tool | Mode | balanced | Vetoes | WebDriver automation flag | LABEL | Record the ground truth for this ",
+    "label": "LABEL | Record the ground truth for this request. Labels feed detection tuning; they do not change past decisions. | Human | Bot | Note (optional) | Labelled as Bot. | Save label",
+    "signalsPage": "Signals | How often each detection signal fires, so you can tune weights. Rates are the share of final verdicts that contained the signal. | 24 h | 7 d | 30 d | Custom | Signal hit rate | 266.8K final verdicts in range | All layers | L1 Network | L2 HTTP | L3 Browser | L4 Device | L5 Consistency | L7 Challenge | Both phases | Request phase only | Sensor phase only | Include silent | Signal hit rates | SIGNAL\tLAYER\tHIT RATE | i | \tHITS\tAVG POINTS\tVERDICTS | Automation TLS library | l1.tls.automation_lib | \tL1\t | 70.2% | \t187.4K\t+2.48\t | TLS doe",
+    "totp": {
+      "enrolled": true,
+      "loginWithCode": true,
+      "recoveryCodes": 10,
+      "turnedOffAgain": true
+    },
+    "invite": {
+      "email": "e2e-invitee-mx1ko46j@example.com",
+      "urlShape": "http://localhost:3000/accept-invite?token=<redacted>"
+    }
+  },
+  "destinationHits": [
+    {
+      "path": "/e2e2-mx1km9y5",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    {
+      "path": "/favicon.ico",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    {
+      "path": "/e2e2-mx1km9y5",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    {
+      "path": "/favicon.ico",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    {
+      "path": "/e2e2-mx1km9y5",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    {
+      "path": "/favicon.ico",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "label": "playwright-chromium-headless",
+  "client": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+  "captured_at": "2026-11-24T18:39:22Z",
+  "alpn": "h2",
+  "tls_version": 772,
+  "frames": [
+    {
+      "type": 4,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAEAAQAAAAIAAAAAAAQAYAAAAAYABAAA"
+    },
+    {
+      "type": 8,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AO8AAQ=="
+    },
+    {
+      "type": 1,
+      "flags": 37,
+      "stream": 1,
+      "payload": "gAAAAP+CQYsInVwLgXDcbZZZd4cElWK6B+vFhpp0rEnsPSa2laco5KCoR0CHQUixJ1rR/7j+cZRyUFQi9PYekv8/feD+Qtv/z9KfzpOliH+7tg6pP5++8H8vfz9KfzensPSa2n+fvvB/IW3/50CLQUixJ1rRrUnjNQUCPzBAjUFIsSda0a1dA0ynsp+I/nkaqQ/hH89Akra5rByFWNUgpLbCrWF7WlQlHwExet3Qf2aigbDa4FP65GqkP4Qpp3qBAuD7U5Gqca+1PLjX9qQ110F5FjzGSw2y6uy4p/WbHv0Z/pSg3UqmIpOp/7UxlHJQVCL09h6SsBbfXAu8FtpdxTcOUdhmG2XV2XNT7El8pYnTTR9DrroMQaTHqY8zppo/35po+h110GINJj1MeaaPvtABd/6NSOYrHTzR9GpHMVgfc0v0akcxWPBY6/o1I5isDrqm+vlj5++0AF3vodddBiDSY9TCDTVFkWL5JOOqYv33gjZ++0AF3UCKQUi0pUknWQZJf4Oo9RdAikFItKVJJ1qTyF+GqH3NMNJfQIpBSLSlSSda1BbPAj8xQIpBSLSlSSdaQqE/hpDktpLUn1CSm9mr+lJCy0DSX6Ujs+lPaEyfQIauwx7DJ9eFtgB9KG8="
+    }
+  ],
+  "pseudo_order": [
+    ":method",
+    ":authority",
+    ":scheme",
+    ":path"
+  ],
+  "headers": [
+    {
+      "name": "sec-ch-ua",
+      "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+    },
+    {
+      "name": "sec-ch-ua-mobile",
+      "value": "?0"
+    },
+    {
+      "name": "sec-ch-ua-platform",
+      "value": "\"Windows\""
+    },
+    {
+      "name": "upgrade-insecure-requests",
+      "value": "1"
+    },
+    {
+      "name": "user-agent",
+      "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+    },
+    {
+      "name": "accept",
+      "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+    },
+    {
+      "name": "sec-fetch-site",
+      "value": "none"
+    },
+    {
+      "name": "sec-fetch-mode",
+      "value": "navigate"
+    },
+    {
+      "name": "sec-fetch-user",
+      "value": "?1"
+    },
+    {
+      "name": "sec-fetch-dest",
+      "value": "document"
+    },
+    {
+      "name": "accept-encoding",
+      "value": "gzip, deflate, br, zstd"
+    },
+    {
+      "name": "priority",
+      "value": "u=0, i"
+    }
+  ]
+}

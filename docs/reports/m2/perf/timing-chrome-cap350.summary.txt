@@ -1,0 +1,2 @@
+{"SUMMARY":"cold","n":20,"dest":20,"decoy":0,"none":0,"p50":574,"p95":1374,"sensorMsP50":413,"noDeviceHash":20,"signalCounts":{"l1.asn.residential":17,"l1.tls.browser_match":20,"l5.lang.geo_mismatch":10}}
+{"SUMMARY":"warm","n":20,"dest":20,"decoy":0,"none":0,"p50":490,"p95":716,"sensorMsP50":351,"noDeviceHash":1,"signalCounts":{"l1.asn.residential":16,"l1.tls.browser_match":20,"l5.lang.geo_mismatch":12,"l4.device.many_ips":15,"l4.device.ip_crowded":10

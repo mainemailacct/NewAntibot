@@ -1,0 +1,1241 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T13:16:18.256Z",
+    "runId": "471b80",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "Headed run (--allow-headed): 20 headed cases, estimated 5 min.",
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list",
+      "Harness artefact (fix-list 20): the simulated IPs of ONE physical machine can fire l4.device.many_ips on human runs; M3 human scenarios pin one IP per profile and the report counts the signal.",
+      "Harness humans produce little or no input (no real mouse/keyboard, a window the user is not touching): absence of input must never be suspicious, so L6 human-side evidence comes from the headed batch and the Apple check, not from this matrix."
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 20,
+      "pct": 0
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 20,
+      "p50": 1031,
+      "p95": 1384,
+      "max": 1695
+    },
+    "powSolve": {
+      "n": 0
+    },
+    "powChallengePass": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "t471b80000",
+      "slug": "t471b80000",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1114,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3880
+    },
+    {
+      "caseId": "t471b80001",
+      "slug": "t471b80001",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1347,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4420
+    },
+    {
+      "caseId": "t471b80002",
+      "slug": "t471b80002",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 952,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3772
+    },
+    {
+      "caseId": "t471b80003",
+      "slug": "t471b80003",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 821,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8798514049738724,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4028
+    },
+    {
+      "caseId": "t471b80004",
+      "slug": "t471b80004",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1230,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4414
+    },
+    {
+      "caseId": "t471b80005",
+      "slug": "t471b80005",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1272,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "6 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4030
+    },
+    {
+      "caseId": "t471b80006",
+      "slug": "t471b80006",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1207,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "7 requests from this IP with timing CV 0.05"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4273
+    },
+    {
+      "caseId": "t471b80007",
+      "slug": "t471b80007",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1031,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "8 requests from this IP with timing CV 0.05"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3671
+    },
+    {
+      "caseId": "t471b80008",
+      "slug": "t471b80008",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 804,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "9 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3549
+    },
+    {
+      "caseId": "t471b80009",
+      "slug": "t471b80009",
+      "profileId": "human-edge-default-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1384,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "10 requests from this IP with timing CV 0.07"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4080
+    },
+    {
+      "caseId": "t471b8000a",
+      "slug": "t471b8000a",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 776,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.1370932248193903,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "11 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4189
+    },
+    {
+      "caseId": "t471b8000b",
+      "slug": "t471b8000b",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1013,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4242
+    },
+    {
+      "caseId": "t471b8000c",
+      "slug": "t471b8000c",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 855,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3951
+    },
+    {
+      "caseId": "t471b8000d",
+      "slug": "t471b8000d",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 988,
+        "layer": {
+          "phase": "none",
+          "decisive": "L8",
+          "points": {
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.091832038787569,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4158
+    },
+    {
+      "caseId": "t471b8000e",
+      "slug": "t471b8000e",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 928,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.6375,
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst",
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.69202330496786,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6375,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3812
+    },
+    {
+      "caseId": "t471b8000f",
+      "slug": "t471b8000f",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1202,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.6516666666666666,
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst",
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.768549497382196,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6516666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.06"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4152
+    },
+    {
+      "caseId": "t471b8000g",
+      "slug": "t471b8000g",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1085,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.6658333333333334,
+            "L8": 0.5249999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst",
+            "l8.nav.uniform_timing"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.846040765880141,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6658333333333334,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l8.nav.uniform_timing",
+            "points": 0.5249999999999999,
+            "detail": "12 requests from this IP with timing CV 0.07"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4267
+    },
+    {
+      "caseId": "t471b8000h",
+      "slug": "t471b8000h",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 706,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.68
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.5915845882761706,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.68,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4149
+    },
+    {
+      "caseId": "t471b8000i",
+      "slug": "t471b8000i",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1284,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.6941666666666666
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.640961749227883,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6941666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4840
+    },
+    {
+      "caseId": "t471b8000j",
+      "slug": "t471b8000j",
+      "profileId": "human-edge-devtools-resi",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1695,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.7083333333333334
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.6909917588778196,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7083333333333334,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 5161
+    }
+  ]
+}

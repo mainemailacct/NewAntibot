@@ -1,0 +1,3985 @@
+{
+  "env": {
+    "edge": "http://localhost:8088",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-11-29T08:06:42.443Z",
+    "runId": "d26129",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile orange (Orange (FR), residential): 1 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile tor (Tor exit (fallback list), tor): 5 IPs from data/feeds/tor*.txt",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "falsePositiveRate": {
+      "num": 5,
+      "den": 72,
+      "pct": 6.944444444444445
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 49,
+      "p50": 627,
+      "p95": 1760,
+      "max": 2377
+    }
+  },
+  "records": [
+    {
+      "caseId": "td26129000",
+      "slug": "td26129000",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 2220,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 11194
+    },
+    {
+      "caseId": "td26129001",
+      "slug": "td26129001",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1225,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9868
+    },
+    {
+      "caseId": "td26129002",
+      "slug": "td26129002",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1152,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9800
+    },
+    {
+      "caseId": "td26129003",
+      "slug": "td26129003",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1393,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9203
+    },
+    {
+      "caseId": "td26129004",
+      "slug": "td26129004",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1664,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.393843189755813,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8276
+    },
+    {
+      "caseId": "td26129005",
+      "slug": "td26129005",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1332,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8758
+    },
+    {
+      "caseId": "td26129006",
+      "slug": "td26129006",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1623,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8850
+    },
+    {
+      "caseId": "td26129007",
+      "slug": "td26129007",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1232,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8519
+    },
+    {
+      "caseId": "td26129008",
+      "slug": "td26129008",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1283,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7675
+    },
+    {
+      "caseId": "td26129009",
+      "slug": "td26129009",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1760,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.393843189755813,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9202
+    },
+    {
+      "caseId": "td2612900a",
+      "slug": "td2612900a",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8489
+    },
+    {
+      "caseId": "td2612900b",
+      "slug": "td2612900b",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "error",
+        "sensorPage": false,
+        "endpoint": "none",
+        "action": "NONE",
+        "bucket": "ERROR",
+        "signals": [],
+        "interactiveChallenge": false,
+        "decisionSource": "http"
+      },
+      "durationMs": 16760
+    },
+    {
+      "caseId": "td2612900c",
+      "slug": "td2612900c",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9835
+    },
+    {
+      "caseId": "td2612900d",
+      "slug": "td2612900d",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 10019
+    },
+    {
+      "caseId": "td2612900e",
+      "slug": "td2612900e",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 10006
+    },
+    {
+      "caseId": "td2612900f",
+      "slug": "td2612900f",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 564,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8847
+    },
+    {
+      "caseId": "td2612900g",
+      "slug": "td2612900g",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 775,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8835
+    },
+    {
+      "caseId": "td2612900h",
+      "slug": "td2612900h",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 592,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9139
+    },
+    {
+      "caseId": "td2612900i",
+      "slug": "td2612900i",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 606,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9364
+    },
+    {
+      "caseId": "td2612900j",
+      "slug": "td2612900j",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1047,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8945
+    },
+    {
+      "caseId": "td2612900k",
+      "slug": "td2612900k",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 840,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9337
+    },
+    {
+      "caseId": "td2612900l",
+      "slug": "td2612900l",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 624,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8326
+    },
+    {
+      "caseId": "td2612900m",
+      "slug": "td2612900m",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 665,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8178
+    },
+    {
+      "caseId": "td2612900n",
+      "slug": "td2612900n",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 660,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9028
+    },
+    {
+      "caseId": "td2612900o",
+      "slug": "td2612900o",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 715,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9287
+    },
+    {
+      "caseId": "td2612900p",
+      "slug": "td2612900p",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7497
+    },
+    {
+      "caseId": "td2612900q",
+      "slug": "td2612900q",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7898
+    },
+    {
+      "caseId": "td2612900r",
+      "slug": "td2612900r",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "error",
+        "sensorPage": false,
+        "endpoint": "none",
+        "action": "NONE",
+        "bucket": "ERROR",
+        "signals": [],
+        "interactiveChallenge": false,
+        "decisionSource": "http"
+      },
+      "durationMs": 17198
+    },
+    {
+      "caseId": "td2612900s",
+      "slug": "td2612900s",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7741
+    },
+    {
+      "caseId": "td2612900t",
+      "slug": "td2612900t",
+      "profileId": "human-firefox-default-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7109
+    },
+    {
+      "caseId": "td2612900u",
+      "slug": "td2612900u",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7417
+    },
+    {
+      "caseId": "td2612900v",
+      "slug": "td2612900v",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7901
+    },
+    {
+      "caseId": "td2612900w",
+      "slug": "td2612900w",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7293
+    },
+    {
+      "caseId": "td2612900x",
+      "slug": "td2612900x",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7382
+    },
+    {
+      "caseId": "td2612900y",
+      "slug": "td2612900y",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8026
+    },
+    {
+      "caseId": "td2612900z",
+      "slug": "td2612900z",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 2377,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9481
+    },
+    {
+      "caseId": "td26129010",
+      "slug": "td26129010",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 913,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8873
+    },
+    {
+      "caseId": "td26129011",
+      "slug": "td26129011",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 518,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8738
+    },
+    {
+      "caseId": "td26129012",
+      "slug": "td26129012",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 753,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8831
+    },
+    {
+      "caseId": "td26129013",
+      "slug": "td26129013",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 551,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9116
+    },
+    {
+      "caseId": "td26129014",
+      "slug": "td26129014",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 621,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8884
+    },
+    {
+      "caseId": "td26129015",
+      "slug": "td26129015",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 669,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8120
+    },
+    {
+      "caseId": "td26129016",
+      "slug": "td26129016",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 821,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 72.51194977898231,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8328
+    },
+    {
+      "caseId": "td26129017",
+      "slug": "td26129017",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 571,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7612
+    },
+    {
+      "caseId": "td26129018",
+      "slug": "td26129018",
+      "profileId": "human-firefox-default-dc",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 579,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 70.68222210935677,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7703
+    },
+    {
+      "caseId": "td26129019",
+      "slug": "td26129019",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 579,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8683
+    },
+    {
+      "caseId": "td2612901a",
+      "slug": "td2612901a",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 629,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7880
+    },
+    {
+      "caseId": "td2612901b",
+      "slug": "td2612901b",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 493,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8663
+    },
+    {
+      "caseId": "td2612901c",
+      "slug": "td2612901c",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 571,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8253
+    },
+    {
+      "caseId": "td2612901d",
+      "slug": "td2612901d",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 584,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 11.50667320455498,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7527
+    },
+    {
+      "caseId": "td2612901e",
+      "slug": "td2612901e",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 579,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9516
+    },
+    {
+      "caseId": "td2612901f",
+      "slug": "td2612901f",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 568,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9388
+    },
+    {
+      "caseId": "td2612901g",
+      "slug": "td2612901g",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 540,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8099
+    },
+    {
+      "caseId": "td2612901h",
+      "slug": "td2612901h",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 543,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.621499167517555,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8151
+    },
+    {
+      "caseId": "td2612901i",
+      "slug": "td2612901i",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 516,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 11.50667320455498,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8414
+    },
+    {
+      "caseId": "td2612901j",
+      "slug": "td2612901j",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7602
+    },
+    {
+      "caseId": "td2612901k",
+      "slug": "td2612901k",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7713
+    },
+    {
+      "caseId": "td2612901l",
+      "slug": "td2612901l",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8382
+    },
+    {
+      "caseId": "td2612901m",
+      "slug": "td2612901m",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8265
+    },
+    {
+      "caseId": "td2612901n",
+      "slug": "td2612901n",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 7.727220213665988,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7665
+    },
+    {
+      "caseId": "td2612901o",
+      "slug": "td2612901o",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 576,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7698
+    },
+    {
+      "caseId": "td2612901p",
+      "slug": "td2612901p",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 517,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8947
+    },
+    {
+      "caseId": "td2612901q",
+      "slug": "td2612901q",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 627,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8066
+    },
+    {
+      "caseId": "td2612901r",
+      "slug": "td2612901r",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "error",
+        "sensorPage": false,
+        "endpoint": "none",
+        "action": "NONE",
+        "bucket": "ERROR",
+        "signals": [],
+        "interactiveChallenge": false,
+        "decisionSource": "http"
+      },
+      "durationMs": 17883
+    },
+    {
+      "caseId": "td2612901s",
+      "slug": "td2612901s",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 667,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7355
+    },
+    {
+      "caseId": "td2612901t",
+      "slug": "td2612901t",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 569,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9082
+    },
+    {
+      "caseId": "td2612901u",
+      "slug": "td2612901u",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 599,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8775
+    },
+    {
+      "caseId": "td2612901v",
+      "slug": "td2612901v",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 544,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9191
+    },
+    {
+      "caseId": "td2612901w",
+      "slug": "td2612901w",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 629,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8348
+    },
+    {
+      "caseId": "td2612901x",
+      "slug": "td2612901x",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 567,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.tls.plaintext",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.548913943480654,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8517
+    },
+    {
+      "caseId": "td2612901y",
+      "slug": "td2612901y",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8102
+    },
+    {
+      "caseId": "td2612901z",
+      "slug": "td2612901z",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8129
+    },
+    {
+      "caseId": "td26129020",
+      "slug": "td26129020",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7758
+    },
+    {
+      "caseId": "td26129021",
+      "slug": "td26129021",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7364
+    },
+    {
+      "caseId": "td26129022",
+      "slug": "td26129022",
+      "profileId": "human-firefox-rfp-mobile",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "mobile",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.tls.plaintext"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 6.180346626358857,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.plaintext",
+            "points": 1,
+            "detail": "plain HTTP request"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8570
+    }
+  ]
+}

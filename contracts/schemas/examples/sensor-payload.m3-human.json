@@ -1,0 +1,67 @@
+{
+  "v": 1,
+  "build": "b1a2c3",
+  "dur": 143,
+  "l5": {
+    "tz": "Europe/Zurich",
+    "tzOffset": -60,
+    "lang": "de-CH",
+    "langs": [
+      "de-CH",
+      "de",
+      "en"
+    ]
+  },
+  "l6": {
+    "durMs": 820,
+    "events": {
+      "n": 14,
+      "trusted": 14,
+      "types": [
+        "pointermove",
+        "pointerdown",
+        "pointerup",
+        "click"
+      ]
+    },
+    "seq": {
+      "ok": true,
+      "firstType": "pointermove"
+    },
+    "pointer": {
+      "n": 11,
+      "pathLen": 412.5,
+      "straightness": 0.83,
+      "speedCv": 0.61,
+      "accelCv": 1.2,
+      "jerk": 0.4,
+      "curvatureEntropy": 2.1,
+      "overshoots": 1,
+      "idleMs": 310,
+      "coalesced": 3.4
+    },
+    "clicks": {
+      "n": 1,
+      "centerDist": [
+        0.21
+      ],
+      "dwellMs": [
+        96
+      ]
+    }
+  },
+  "key": {
+    "kid": "DuSyMsaD1BbIqOZljl8WMT",
+    "jwk": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+      "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+    },
+    "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw"
+  },
+  "vm": {
+    "var": 17,
+    "tok": "Zm9vYmFyYmF6cXV4MTIzNA"
+  }
+}

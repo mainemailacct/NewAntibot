@@ -1,0 +1,94 @@
+# Hosting / cloud / VPS ASNs (best-effort seed; "ASN # name"). Runtime feeds extend this.
+16509 # Amazon AWS
+14618 # Amazon AWS
+8987 # Amazon
+7224 # Amazon
+15169 # Google
+396982 # Google Cloud
+19527 # Google
+36040 # Google
+36492 # Google
+8075 # Microsoft Azure
+8068 # Microsoft
+8069 # Microsoft
+8070 # Microsoft
+8071 # Microsoft
+8072 # Microsoft
+8074 # Microsoft
+3598 # Microsoft
+6584 # Microsoft
+14061 # DigitalOcean
+200130 # DigitalOcean
+62567 # DigitalOcean
+202018 # DigitalOcean
+393406 # DigitalOcean
+394362 # DigitalOcean
+24940 # Hetzner
+16276 # OVH
+35540 # OVH
+63949 # Linode / Akamai Connected Cloud
+20473 # Vultr / Choopa
+31898 # Oracle Cloud
+792 # Oracle
+45102 # Alibaba Cloud
+37963 # Alibaba China
+24429 # Alibaba Zhejiang
+132203 # Tencent Cloud
+45090 # Tencent
+55990 # Huawei Cloud
+136907 # Huawei Cloud
+55967 # Baidu Cloud
+51167 # Contabo
+141995 # Contabo Asia
+12876 # Scaleway / Online SAS
+60781 # Leaseweb NL
+16265 # Leaseweb
+30633 # Leaseweb USA
+28753 # Leaseweb DE
+59253 # Leaseweb Asia
+36351 # SoftLayer / IBM Cloud
+19994 # Rackspace
+33070 # Rackspace
+27357 # Rackspace
+26496 # GoDaddy hosting
+46606 # Unified Layer / Endurance
+47583 # Hostinger
+22612 # Namecheap
+9009 # M247
+60068 # Datacamp / CDN77
+212238 # Datacamp
+55286 # ServerMania
+53667 # FranTech / BuyVM
+14576 # Hosting Solutions International
+29802 # Hivelocity
+32244 # Liquid Web
+55293 # A2 Hosting
+8100 # QuadraNet
+11878 # tzulo
+36352 # ColoCrossing
+21859 # Zenlayer
+200350 # Yandex Cloud
+49505 # Selectel
+197695 # Reg.ru hosting
+29066 # velia.net
+50673 # Serverius
+49981 # WorldStream
+20857 # TransIP
+24961 # myLoc
+8560 # IONOS
+8972 # PlusServer
+25820 # IT7 Networks
+202053 # UpCloud
+29169 # Gandi
+197540 # netcup
+9370 # Sakura Internet
+7979 # Servers.com
+19318 # Interserver
+54825 # Equinix Metal / Packet
+62240 # Clouvider
+199524 # G-Core Labs
+13213 # UK2 / Hostinger UK
+15003 # Nobis Technology
+23470 # ReliableSite
+40676 # Psychz Networks
+30058 # FDCServers

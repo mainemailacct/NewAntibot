@@ -1,0 +1,40 @@
+# Normalise everything to LF in the repository and in working trees (also with core.autocrlf=true):
+# CRLF in shell scripts or Dockerfiles breaks the Linux containers and bash on every platform.
+* text=auto eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+*Dockerfile* text eol=lf
+*.go text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.svg text eol=lf
+
+# binary fixtures
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.mmdb binary
+*.zip binary
+*.gz binary
+*.pcap binary
+*.pcapng binary
+*.bin binary
+
+# not part of the public release archive (scripts/export-release.sh uses git archive)
+docs/tasks/* export-ignore
+docs/tasks/*-fixlist.md -export-ignore
+docs/plan.md export-ignore
+decision/fingerprint/tlsfp/testdata/ja4/ export-ignore

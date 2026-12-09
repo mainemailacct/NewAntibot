@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/pow-verify.schema.json",
+  "title": "PowVerify",
+  "description": "POST /__ab/c/verify body (architecture 16.3), application/json, max 16 KB. Response {\"u\": url}.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "v",
+    "t",
+    "n"
+  ],
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "t": {
+      "type": "string",
+      "maxLength": 2048,
+      "description": "PoW ticket."
+    },
+    "n": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$",
+      "description": "Nonce, 8 bytes little-endian as 16 hex chars."
+    },
+    "ms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 3600000
+    },
+    "h": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "l6": {
+      "$ref": "sensor-payload.schema.json#/$defs/behavior"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "antibot",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["contracts/ts", "api", "dashboard", "testing/harness", "sensor"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "eslint . && npm run lint --workspaces --if-present",
+    "lint:openapi": "redocly lint contracts/openapi.yaml",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@redocly/cli": "^1.25.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.3.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0"
+  },
+  "engines": { "node": ">=22", "npm": ">=10" }
+}

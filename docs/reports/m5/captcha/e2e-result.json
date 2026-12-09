@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-08T10:39:26.574Z",
+  "edge": "https://localhost:48443",
+  "results": [
+    {
+      "id": "turnstile-pass",
+      "provider": "turnstile",
+      "expected": "dest",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://challenges.cloudflare.com; worker-src 'self'; connect-src 'self' https://challenges.cloudflare.com; img-src 'self'; style-src 'nonce-N'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://challenges.cloudflare.com",
+      "widgetFrame": true,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "elapsedMs": 7246,
+      "cspConsole": [],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "turnstile",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "turnstile-fail",
+      "provider": "turnstile",
+      "expected": "decoy",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://challenges.cloudflare.com; worker-src 'self'; connect-src 'self' https://challenges.cloudflare.com; img-src 'self'; style-src 'nonce-N'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://challenges.cloudflare.com",
+      "widgetFrame": true,
+      "finalUrl": "https://decoy.e2e.test/",
+      "outcome": "decoy",
+      "elapsedMs": 6538,
+      "cspConsole": [],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "turnstile",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "DECEIVE",
+          "outcome": "decoy",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "failed",
+          "risk": 94,
+          "signals": [
+            "l7.captcha.failed",
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "hcaptcha-pass",
+      "provider": "hcaptcha",
+      "expected": "dest",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://hcaptcha.com https://*.hcaptcha.com; worker-src 'self'; connect-src 'self' https://hcaptcha.com https://*.hcaptcha.com; img-src 'self'; style-src 'nonce-N' https://hcaptcha.com https://*.hcaptcha.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://hcaptcha.com https://*.hcaptcha.com",
+      "widgetFrame": true,
+      "clicked": true,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "elapsedMs": 11347,
+      "cspConsole": [],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "hcaptcha",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "hcaptcha",
+          "captchaStatus": "solved",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "hcaptcha-fail",
+      "provider": "hcaptcha",
+      "expected": "decoy",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://hcaptcha.com https://*.hcaptcha.com; worker-src 'self'; connect-src 'self' https://hcaptcha.com https://*.hcaptcha.com; img-src 'self'; style-src 'nonce-N' https://hcaptcha.com https://*.hcaptcha.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://hcaptcha.com https://*.hcaptcha.com",
+      "widgetFrame": true,
+      "clicked": true,
+      "finalUrl": "https://decoy.e2e.test/",
+      "outcome": "decoy",
+      "elapsedMs": 10342,
+      "cspConsole": [],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "hcaptcha",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "DECEIVE",
+          "outcome": "decoy",
+          "captchaProvider": "hcaptcha",
+          "captchaStatus": "failed",
+          "risk": 94,
+          "signals": [
+            "l7.captcha.failed",
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "recaptcha_v2-pass",
+      "provider": "recaptcha_v2",
+      "expected": "dest",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; worker-src 'self'; connect-src 'self'; img-src 'self'; style-src 'nonce-N'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/",
+      "widgetFrame": true,
+      "clicked": true,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "elapsedMs": 24579,
+      "cspConsole": [
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy."
+      ],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "recaptcha_v2",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "recaptcha_v2",
+          "captchaStatus": "solved",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "recaptcha_v2-fail",
+      "provider": "recaptcha_v2",
+      "expected": "decoy",
+      "pageSeen": true,
+      "csp": "default-src 'none'; script-src 'nonce-N' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; worker-src 'self'; connect-src 'self'; img-src 'self'; style-src 'nonce-N'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/",
+      "widgetFrame": true,
+      "clicked": true,
+      "finalUrl": "https://decoy.e2e.test/",
+      "outcome": "decoy",
+      "elapsedMs": 15913,
+      "cspConsole": [
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy.",
+        "Connecting to 'https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI' violates the following Content Security Policy directive: \"connect-src 'self'\". The action has been",
+        "Fetch API cannot load https://www.google.com/recaptcha/api2/clr?k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI. Refused to connect because it violates the document's Content Security Policy."
+      ],
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 16,
+          "signals": []
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "recaptcha_v2",
+          "risk": 43,
+          "signals": [
+            "l3.auto.cdp"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "DECEIVE",
+          "outcome": "decoy",
+          "captchaProvider": "recaptcha_v2",
+          "captchaStatus": "failed",
+          "risk": 94,
+          "signals": [
+            "l7.captcha.failed",
+            "l3.auto.cdp"
+          ]
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

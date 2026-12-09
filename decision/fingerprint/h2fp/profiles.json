@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "families": {
+    "chromium-desktop": {
+      "description": "Chrome / Edge / Opera / Brave on Windows, macOS, Linux, ChromeOS (Blink + Chromium network stack)",
+      "akamai": [
+        "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+        "1:65536;3:1000;4:6291456;6:262144|15663105|0|m,a,s,p"
+      ],
+      "orders": {
+        "h2": ["sec-ch-ua", "sec-ch-ua-mobile", "sec-ch-ua-platform", "upgrade-insecure-requests", "user-agent", "accept", "sec-fetch-site", "sec-fetch-mode", "sec-fetch-user", "sec-fetch-dest", "accept-encoding", "accept-language", "priority"],
+        "h2_redirect": ["upgrade-insecure-requests", "user-agent", "accept", "sec-fetch-site", "sec-fetch-mode", "sec-fetch-user", "sec-fetch-dest", "sec-ch-ua", "sec-ch-ua-mobile", "sec-ch-ua-platform", "accept-encoding", "accept-language", "cookie", "priority"],
+        "h1": ["host", "connection", "sec-ch-ua", "sec-ch-ua-mobile", "sec-ch-ua-platform", "upgrade-insecure-requests", "user-agent", "accept", "sec-fetch-site", "sec-fetch-mode", "sec-fetch-user", "sec-fetch-dest", "accept-encoding", "accept-language"]
+      },
+      "order_confidence": 1.0,
+      "sources": ["captured: playwright-chromium-headed, edge-host (testdata/captures)",
+    "captured 2026-11 (T-027b), normally launched Edge 157.0.4341.46 and Chrome 157.0.8103.52 on Windows, HTTP/2: direct navigation and cross-site navigation follow \"h2\"; the request that FOLLOWS a redirect inside the same navigation (same-origin 302, e.g. the dev as-ip hook, http->https or tracking redirectors) carries sec-ch-ua* AFTER sec-fetch-dest and cookie before priority = \"h2_redirect\""]
+    },
+    "chromium-android": {
+      "description": "Chrome / Samsung Internet / Edge on Android (same network stack as desktop Chromium)",
+      "extends": "chromium-desktop",
+      "sources": ["same stack as chromium-desktop; no Android device capture available (see testdata/README.md)"]
+    },
+    "webview-android": {
+      "description": "Android System WebView and in-app browsers built on it (UA contains '; wv', X-Requested-With = package name). Sends no client hints.",
+      "extends": "chromium-desktop",
+      "sources": ["same Chromium network stack; client hints absent by design"]
+    },
+    "firefox": {
+      "description": "Firefox desktop and Android (Gecko, necko h2 stack)",
+      "akamai": [
+        "1:65536;2:0;4:131072;5:16384|12517377|0|m,p,a,s",
+        "1:65536;4:131072;5:16384|12517377|3:0:0:201,5:0:0:101,7:0:0:1,9:0:7:1,11:0:3:1,13:0:0:241|m,p,a,s"
+      ],
+      "orders": {
+        "h2": ["user-agent", "accept", "accept-language", "accept-encoding", "upgrade-insecure-requests", "sec-fetch-dest", "sec-fetch-mode", "sec-fetch-site", "sec-fetch-user", "priority", "te"]
+      },
+      "order_confidence": 1.0,
+      "sources": ["captured: playwright-firefox (testdata/captures); second Akamai string is the pre-2023 Firefox form with PRIORITY frames, as published in Akamai-format fingerprint databases"]
+    },
+    "safari-macos": {
+      "description": "Safari on macOS (WebKit / CFNetwork h2 stack)",
+      "akamai": [
+        "2:0;4:4194304;3:100|10485760|0|m,s,p,a",
+        "2:0;3:100;4:2097152|10420225|0|m,s,p,a",
+        "4:2097152;3:100|10420225|0|m,s,p,a"
+      ],
+      "orders": {
+        "h2": ["sec-fetch-dest", "user-agent", "accept", "sec-fetch-site", "sec-fetch-mode", "accept-language", "priority", "accept-encoding"]
+      },
+      "order_confidence": 0.5,
+      "sources": ["documented, not captured (Safari cannot run on Windows): pseudo-header order m,s,p,a per Scrapfly HTTP/2 fingerprinting guide; SETTINGS/WINDOW_UPDATE values and header order from public Akamai-format fingerprint databases and community reports"]
+    },
+    "safari-ios": {
+      "description": "Safari, WKWebView in-app browsers (Instagram, Facebook, TikTok, LinkedIn...) and all third-party iOS browsers (WebKit is mandatory on iOS)",
+      "extends": "safari-macos",
+      "sources": ["same WebKit stack as safari-macos; documented, not captured"]
+    }
+  }
+}

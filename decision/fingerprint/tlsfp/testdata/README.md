@@ -1,0 +1,11 @@
+# tlsfp test data
+
+## ja4/ - authoritative JA4 vectors (NOT in the public repository)
+This directory is excluded from the public release (`export-ignore`): the pcaps are from the FoxIO `ja4` repository, whose samples are partly Wireshark samples and which is under mixed BSD-3 / FoxIO License 1.1 terms. It is kept only in the private working repository. Without it the dependent tests (`TestJA4FoxIOVectors`, `TestJA4QUICTransport`, the `testdata/ja4` part of `TestParseAllFixtures`, the `foxio_labelled` manifest entries, two fuzz seeds) are skipped, never failed. To regenerate it locally (FoxIO's terms apply; do not redistribute): `bash scripts/fetch-ja4-vectors.sh`.
+
+ClientHellos extracted (by `tools/extract_ja4_vectors.py`) from the TCP streams of the pcaps in https://github.com/FoxIO-LLC/ja4 (`pcap/`), paired with the expected `JA4`, `JA4_r`, `JA4_o`, `JA4_ro` values from that repo's own reference-implementation test data (`python/test/testdata/*.json`, commit `a9fcfd2^`, before the python implementation was removed). Also consistent with the worked example in `technical_details/JA4.md` (`t13d1516h2_8daaf6152771_e5627efa2ab1`). `vectors.json` lists file, SNI and expected values. The JA4 TLS-client method is BSD-3 licensed; the pcaps/expected values are used as test data only.
+One deliberate difference: the legacy reference printed `99` for a non-alphanumeric first ALPN (`tls-non-ascii-alpn`); the current spec text (hex first/last character) is followed, so the test expects `bd`.
+JA3 is checked against the Salesforce README example (`ada70206e40642a3e4461f35503241d5`) and GREASE-removal tests.
+
+## captures/ - real clients captured on 2026-11-24
+See `captures/manifest.json` (client, version, OS, expected family). Produced with `internal/capturetool/main.go` (Go TLS server dumping the first raw ClientHello per URL label). Clients: Go net/http, curl.exe (Schannel), curl 8.23 OpenSSL (docker), Node fetch/https, Python requests/urllib, Java HttpsURLConnection (docker), GNU wget + BusyBox wget (docker alpine), Playwright Chromium (headless + headed) and Firefox, host Microsoft Edge 157. `manifest.json` also labels a few FoxIO-repo hellos by SNI for extra browser coverage (`foxio_labelled`).

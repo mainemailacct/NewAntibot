@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "id": "7a1d2c3b-4e5f-4a6b-8c7d-9e0f1a2b3c4d",
+  "orgId": "9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10",
+  "host": "go.brand.example",
+  "slug": "launch",
+  "destinationUrl": "https://shop.example.com/launch",
+  "status": "active",
+  "protection": { "mode": "strict", "challengeType": "invisible", "botAction": "tarpit", "decoyUrl": "https://example.org/" },
+  "targeting": [
+    {
+      "id": "r1",
+      "priority": 10,
+      "match": { "countries": ["CH"], "devices": ["mobile"], "os": ["ios"] },
+      "destinationUrl": "https://apps.apple.com/ch/app/example/id1"
+    },
+    {
+      "id": "r2",
+      "priority": 5,
+      "match": { "os": ["android"] },
+      "destinationUrl": "https://play.google.com/store/apps/details?id=example"
+    }
+  ],
+  "geoFence": { "mode": "allow", "countries": ["CH", "FR"] },
+  "expiresAt": "2027-01-01T00:00:00Z",
+  "clickCap": 100000,
+  "paramMode": "incoming_wins",
+  "appendParams": { "utm_source": "ab" },
+  "fallbackUrl": "https://example.com/sorry",
+  "orgDefaultDecoyUrl": "https://example.com/",
+  "updatedAt": "2026-11-24T18:30:00.123Z"
+}

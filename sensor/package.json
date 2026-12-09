@@ -1,0 +1,28 @@
+{
+  "name": "@antibot/sensor",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Milestone 2 browser sensor (L3 automation, L4 device, L5 consistency) served on the edge sensor page",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:unit": "vitest run test/unit",
+    "test:browser": "vitest run test/browser",
+    "test:browser:headed": "node scripts/test-headed.mjs"
+  },
+  "devDependencies": {
+    "@antibot/contracts": "*",
+    "@types/node": "^22.20.7",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "assemblyscript": "^0.28.2",
+    "esbuild": "^0.21.5",
+    "javascript-obfuscator": "^5.10.1",
+    "playwright": "^1.65.1",
+    "vitest": "^2.1.9"
+  }
+}

@@ -1,0 +1,12 @@
+KEY chromium probe ms per load: [61.4,61.4,56.7,59.5]
+KEY firefox probe ms per load: [122,122,132,136]
+KEY webkit probe ms per load: [479,95,104,76]
+      Tests  6 passed (6)
+KEY chromium probe ms per load: [86.7,86.7,80.3,62.2]
+KEY firefox probe ms per load: [161,161,118,145]
+KEY webkit probe ms per load: [221,221,72,72]
+      Tests  6 passed (6)
+KEY chromium probe ms per load: [67.8,67.8,65.5,69.4]
+KEY firefox probe ms per load: [174,174,156,535]
+KEY webkit probe ms per load: [215,215,69,74]
+      Tests  6 passed (6)

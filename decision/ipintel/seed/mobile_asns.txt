@@ -1,0 +1,52 @@
+# Mobile carrier ASNs (best-effort seed; "ASN # name").
+21928 # T-Mobile USA
+6167 # Verizon Wireless
+22394 # Verizon Wireless (Cellco)
+20057 # AT&T Mobility
+10507 # Sprint
+12576 # EE UK
+35228 # O2 UK
+5378 # Vodafone UK
+25135 # Vodafone UK
+13280 # Three UK
+15796 # Salt Mobile CH
+24608 # Wind Tre
+1267 # Wind Telecomunicazioni
+16086 # DNA Finland
+12430 # Vodafone Spain
+12479 # Orange Spain
+15704 # Yoigo / Xfera
+51207 # Free Mobile
+5410 # Bouygues Telecom
+8359 # MTS Russia
+31133 # MegaFon
+16345 # Beeline Russia
+55836 # Reliance Jio
+45609 # Bharti Airtel mobile
+38266 # Vodafone Idea
+9808 # China Mobile Guangdong
+24400 # China Mobile Shanghai
+56046 # China Mobile
+56040 # China Mobile
+17676 # SoftBank
+9605 # NTT Docomo
+23693 # Telkomsel
+33915 # Vodafone NL
+50266 # T-Mobile NL
+39603 # Play Poland
+8374 # Polkomtel Plus
+12912 # T-Mobile Polska
+16019 # Vodafone CZ
+8412 # T-Mobile Austria
+1257 # Tele2 Sweden
+2119 # Telenor Norway
+6805 # Telefonica Germany (O2)
+3209 # Vodafone Germany
+26599 # Telefonica Brasil (Vivo)
+28573 # Claro Brasil
+22085 # Claro
+1221 # Telstra
+4804 # Optus
+7552 # Viettel
+38511 # Telkomsel/Indosat
+28403 # Telcel (Mexico mobile)

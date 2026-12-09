@@ -1,0 +1,39 @@
+[setup] org: 01a23bd7...
+
+===== step pow =====
+[pow] first click reached: dest
+[pow] page path sequence: ["/e2e-pow-b2b935","/__ab/c/p","/dest/e2e-pow-b2b935"]
+[pow] decisions first click: [{"phase":"request","action":"ALLOW","outcome":"sensor","risk":10.2,"requestId":"01a23c35-573d-75a4-9c40-3b54f8fd85fe","variant":4,"signals":["l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]},{"phase":"sensor","action":"CHALLENGE","outcome":"pow","risk":31.6,"requestId":"01a23c35-573d-75a4-9c40-3b54f8fd85fe","variant":4,"escalatedBy":"l3.auto.cdp","signals":["l2.headers.order_mismatch:1.8","l3.auto.cdp:1.4","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]},{"phase":"challenge","action":"ALLOW","outcome":"destination","risk":31.6,"requestId":"01a23c35-573d-75a4-9c40-3b54f8fd85fe","powMs":598,"variant":4,"signals":["l2.headers.order_mismatch:1.8","l3.auto.cdp:1.4","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]}]
+[pow] check: request, sensor and challenge phases share one requestId: {"ok":true}
+[pow] check: challenge event has pow_ms: {"ok":true,"detail":{"powMs":598}}
+[pow] device key id (kid) on the request's events: []
+[pow] check: escalation floor named the signal: {"ok":true,"detail":"l3.auto.cdp"}
+[pow] check: a sensor variant id is recorded: {"ok":true,"detail":4}
+[pow] check: destination reached: {"ok":true}
+[pow] destination URL carries ab_cid: /dest/e2e-pow-b2b935?ab_cid=MDFhMjNjMzUtNTczZC03NWE0LTljNDAtM2I1NGY4ZmQ4NWZl.5BgtCgUrdH_e9QDC
+[pow] second click: {"reached":"dest","decisions":[{"phase":"request","action":"ALLOW","outcome":"destination","risk":1.5,"requestId":"01a23c35-652d-74c8-857f-0c2d61cc7348","signals":["l7.token.clearance:-2","l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]}]}
+[pow] check: second click goes straight to the destination via clearance v2: {"ok":true}
+
+===== step puzzle =====
+[puzzle] ERROR: ReferenceError: page is not defined
+    at steps.puzzle (file:///<repo>/scripts/m4-e2e.mjs:173:5)
+    at async file:///<repo>/scripts/m4-e2e.mjs:487:11
+
+===== step deception =====
+[deception] bot click: {"status":302,"location":"/__ab/d/pFVcGmqdQtg~NGIzZjQ5M2MtZjhkNC00ZWRlLWE0YjktMTIyNjU1MjBjZGFm~91b613d0~--2pdYRDebuGp6F1"}
+[deception] check: link without a decoy URL redirects to the generated decoy: {"ok":true}
+[deception] check: the decoy page is stable per seed (CSP nonce aside): {"ok":true,"detail":{"bytes":2576}}
+[deception] another seed answers: 200
+[deception] honeypot anchors on the sensor page: 1
+[deception] honeypot crawler decisions: [{"phase":"request","action":"ALLOW","outcome":"sensor","risk":10.2,"requestId":"01a23c35-d3a7-7b3c-a212-9696dc432415","variant":2,"signals":["l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]},{"phase":"request","action":"ALLOW","outcome":"honeypot","risk":1.9,"requestId":"01a23c35-d3a7-7b3c-a212-9696dc432415","signals":["l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]},{"phase":"sensor","action":"ALLOW","outcome":"destination","risk":31.6,"requestId":"01a23c35-d3a7-7b3c-a212-9696dc432415","variant":2,"escalatedBy":"l3.auto.cdp","signals":["l2.headers.order_mismatch:1.8","l3.auto.cdp:1.4","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]},{"phase":"request","action":"DECEIVE","outcome":"decoy","risk":45.8,"requestId":"01a23c35-dab2-7c96-a5bb-b9c682475258","signals":["l8.honeypot.hit:4","l7.token.clearance:-2","l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]}]
+[deception] check: honeypot hit raises a honeypot signal and the next request is vetoed to the decoy: {"ok":true,"detail":{"anchors":1,"signal":true,"next":"decoy"}}
+[deception] canary click: {"status":302,"location":"http://localhost:47070/decoy/e2e-cn-dff5b5","decisions":[{"phase":"request","action":"DECEIVE","outcome":"decoy","risk":100,"requestId":"01a23c35-dc97-7c54-b360-9dc127713bc6","signals":["l8.canary.hit:4","l1.tls.automation_lib:1.98","l2.ch.inconsistent:1.69","l1.tls.ua_mismatch:1.65","l2.secfetch.missing:1.29","l2.headers.accept_anomaly:1.02","l1.asn.residential:-0.48","l1.tls.legacy:0.37"]}]}
+[deception] check: canary link flags the visitor (l8.canary.hit + flag keys): {"ok":true,"detail":{"flagKeys":4}}
+
+===== step tracking =====
+[tracking] ERROR: Error: ENOENT: no such file or directory, open '<repo>\sensor\dist\manifest.json'
+    at readFileSync (node:fs:539:20)
+    at steps.tracking (file:///<repo>/scripts/m4-e2e.mjs:251:28)
+    at async file:///<repo>/scripts/m4-e2e.mjs:487:11
+evidence -> docs\reports\m4\integration\e2e-evidence-pow,puzzle,deception,tracking.json FAILED: puzzle: exception; tracking: exception
+EXIT 0

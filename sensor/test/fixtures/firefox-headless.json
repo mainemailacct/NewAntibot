@@ -1,0 +1,84 @@
+{
+  "l4": {
+    "hw": {
+      "cores": 8,
+      "touch": 0,
+      "platform": "Win32",
+      "battery": false
+    },
+    "screen": {
+      "w": 1366,
+      "h": 768,
+      "aw": 1366,
+      "ah": 720,
+      "dpr": 1,
+      "cd": 24,
+      "iw": 1280,
+      "ih": 720,
+      "ow": 1280,
+      "oh": 805
+    },
+    "mq": {
+      "dark": false,
+      "pointer": "fine",
+      "hover": true,
+      "gamut": "srgb",
+      "reduced": false
+    },
+    "audio": {
+      "h": "30507aae614963d2"
+    },
+    "webgl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) HD Graphics Direct3D11 vs_5_0 ps_5_0), or similar",
+      "h": "9832db78c9edb631",
+      "ext": 31
+    }
+  },
+  "l3": {
+    "headless": {
+      "outerZero": false,
+      "chromeObj": false,
+      "plugins": 0,
+      "mimeTypes": 0,
+      "hasFocus": true,
+      "visibility": "visible",
+      "permNotif": "default",
+      "permQuery": "prompt"
+    },
+    "webdriver": true,
+    "webcrypto": true,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "wasm": {
+      "ok": true,
+      "t": 109,
+      "fpDrift": false
+    }
+  },
+  "l5": {
+    "tzOffset": -60,
+    "lang": "en-US",
+    "langs": [
+      "en-US",
+      "en"
+    ],
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+    "tz": "Africa/Lagos",
+    "rtt": [
+      126,
+      165
+    ]
+  },
+  "v": 1,
+  "build": "11264a1d0708",
+  "dur": 293,
+  "err": [
+    "hw:timeout",
+    "rtt:timeout",
+    "canvas:skipped",
+    "fonts:skipped",
+    "iframe:skipped"
+  ]
+}

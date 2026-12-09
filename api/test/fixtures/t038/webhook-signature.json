@@ -1,0 +1,8 @@
+{
+  "description": "X-Antibot-Signature test vector (architecture 16.6): header = t=<unix>,v1=<hex HMAC-SHA256(secret, t + \".\" + body)>; computed independently with openssl dgst -sha256 -hmac.",
+  "secret": "whsec_test_secret_0123456789",
+  "t": 1700000000,
+  "body": "{\"id\":\"evt_1\",\"type\":\"alert.test\",\"summary\":\"Test notification\"}",
+  "v1": "8967e6d828e939702b3ea2cbdaa784297a070f44e9965e2265e5cbbf8cf4658b",
+  "header": "t=1700000000,v1=8967e6d828e939702b3ea2cbdaa784297a070f44e9965e2265e5cbbf8cf4658b"
+}

@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-08T12:50:54.199Z",
+  "note": "Turnstile published always-pass test keys: routing/events only",
+  "results": [
+    {
+      "id": "captcha-link",
+      "i": 0,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "captcha-link",
+      "i": 1,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "captcha-link",
+      "i": 2,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "escalation-pow",
+      "i": 0,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "CHALLENGE",
+          "outcome": "puzzle",
+          "interactiveReason": "escalation",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "escalation-pow",
+      "i": 1,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "CHALLENGE",
+          "outcome": "puzzle",
+          "interactiveReason": "escalation",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "escalation-pow",
+      "i": 2,
+      "expected": "dest",
+      "sawCaptchaPage": true,
+      "widgetFrame": true,
+      "sawPuzzle": false,
+      "finalUrl": "https://dest.e2e.test/landing",
+      "outcome": "dest",
+      "events": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "CHALLENGE",
+          "outcome": "puzzle",
+          "interactiveReason": "escalation",
+          "captchaProvider": "turnstile",
+          "risk": 32
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "captchaProvider": "turnstile",
+          "captchaStatus": "solved",
+          "risk": 32
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

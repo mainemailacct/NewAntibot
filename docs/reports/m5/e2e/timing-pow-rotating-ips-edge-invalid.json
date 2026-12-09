@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-08T14:41:07.130Z",
+ "flow": "pow",
+ "n": 20,
+ "method": "see header of timing.mts",
+ "browsers": {
+  "edge": {
+   "cold": {
+    "n": 4,
+    "p50": 1843,
+    "p95": 1922,
+    "min": 1516,
+    "max": 1922,
+    "samples": [
+     1922,
+     1516,
+     1843,
+     1777
+    ]
+   },
+   "warm": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "requestPhaseActions": {
+    "CHALLENGE": 21,
+    "ALLOW": 1
+   },
+   "protoPerWarmHop": [
+    "t??????????",
+    "t??????????"
+   ]
+  },
+  "chrome": {
+   "cold": {
+    "n": 20,
+    "p50": 1607,
+    "p95": 3269,
+    "min": 1073,
+    "max": 3269,
+    "samples": [
+     1444,
+     1073,
+     2491,
+     3269,
+     1719,
+     1676,
+     1811,
+     2436,
+     1296,
+     1777,
+     1607,
+     1190,
+     2342,
+     1524,
+     1497,
+     1595,
+     1411,
+     1883,
+     1162,
+     1451
+    ]
+   },
+   "warm": {
+    "n": 20,
+    "p50": 4,
+    "p95": 1049,
+    "min": 3,
+    "max": 1049,
+    "samples": [
+     4,
+     4,
+     4,
+     4,
+     5,
+     4,
+     3,
+     4,
+     3,
+     1049,
+     7,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     3,
+     1041
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 20,
+    "CHALLENGE": 22
+   },
+   "protoPerWarmHop": [
+    "ttttttttttt",
+    "ttttttttttt"
+   ]
+  }
+ }
+}

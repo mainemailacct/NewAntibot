@@ -1,0 +1,10 @@
+k6 sensor phase (testing/harness/perf/k6-sensor.js), host Windows 11 i7-1185G7, k6 + edge on the same host via Docker NAT, quiet machine (CPU 8-16%).
+Per iteration: GET sensor page -> POST canned payload (AES-256-GCM via k6 WebCrypto); 10% invalid ciphertext, 10% replayed envelope (second POST of the same ticket).
+VUs=32, 60 s : 25,297 iterations, 883 req/s (page + collect, incl. replays), 0 http errors; server ab_edge_decision_seconds n=53,091 p50<=0.5ms p99<=25ms;
+               ab_sensor_collect_seconds n=27,794 mean 25.6ms p50<=25ms p99<=100ms (queueing at saturation, see below)
+VUs=16, 40 s : 12,765 it, 319 it/s; collect mean 19.5ms p99<=100ms; decision p99<=5ms
+VUs=4,  40 s : 5,819 it,  145 it/s;  collect mean 7.0ms p50<=2.5ms p99<=50ms; decision p99<=1ms
+k6's Go client adds a ~40-48 ms Nagle/delayed-ACK step to ~10% of POSTs (http_req_duration p90 47-48 ms at every load), which the edge counts in
+ab_sensor_collect_seconds (body read is inside the handler). A client writing headers+body in one segment (testing/harness/perf/collect-latency.ts):
+  1 connection : n=1500 client p50 2.4 p99 4.8 ms ; server collect mean 1.4 ms p99<=5ms
+  4 connections: n=1500 client p50 3.9 p99 10.0 ms; server collect mean 2.3 ms p99<=10ms   (target p99 < 50 ms: MET, real Redis + real engine)

@@ -1,0 +1,249 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+# Least privilege: every job only reads the repository. Jobs that need more declare it themselves.
+permissions:
+  contents: read
+
+env:
+  GO_VERSION_FILE: go.mod   # setup-go honours the `toolchain go1.26.x` line (T-055 F-1)
+  NODE_VERSION: "22"
+  # Every browser used here is headless: hosted runners have no display and scripts/ci/assert-window-free.sh guards the workflows.
+  CI: "true"
+
+jobs:
+  go:
+    name: Go (build, vet, race tests, govulncheck)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: ${{ env.GO_VERSION_FILE }}
+          cache: true
+      - name: gofmt
+        run: |
+          unformatted="$(gofmt -l . | grep -v node_modules || true)"
+          if [ -n "$unformatted" ]; then echo "gofmt needed:"; echo "$unformatted"; exit 1; fi
+      - run: go build ./...
+      - run: go vet ./...
+      - run: go test -race -count=1 ./...
+      - name: govulncheck
+        run: |
+          go install golang.org/x/vuln/cmd/govulncheck@v1.1.4
+          govulncheck ./...
+
+  node:
+    name: Node (lint, typecheck, tests with services)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: antibot
+          POSTGRES_PASSWORD: antibot
+          POSTGRES_DB: antibot
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U antibot -d antibot" --health-interval 5s --health-timeout 5s --health-retries 20
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 20
+      clickhouse:
+        image: clickhouse/clickhouse-server:24.8
+        env:
+          CLICKHOUSE_USER: antibot
+          CLICKHOUSE_PASSWORD: antibot
+          CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
+        ports: ["8123:8123", "9000:9000"]
+        options: >-
+          --health-cmd "wget -qO- http://127.0.0.1:8123/ping || exit 1" --health-interval 5s --health-timeout 3s --health-retries 30
+          --ulimit nofile=262144:262144
+    env:
+      AB_TEST_PG_ADMIN_URL: postgres://antibot:antibot@localhost:5432/postgres
+      AB_TEST_REDIS_URL: redis://localhost:6379/7
+      AB_REDIS_URL: redis://localhost:6379/0
+      AB_DATABASE_URL: postgres://antibot:antibot@localhost:5432/antibot
+      AB_NATS_URL: nats://localhost:4222
+      AB_CLICKHOUSE_URL: http://localhost:8123
+      AB_CLICKHOUSE_USER: antibot
+      AB_CLICKHOUSE_PASSWORD: antibot
+    steps:
+      - uses: actions/checkout@v4
+      # Service containers cannot take command arguments, so NATS (JetStream on) runs as a plain container.
+      - name: Start NATS with JetStream
+        run: docker run -d --name nats -p 4222:4222 -p 8222:8222 nats:2-alpine -js -m 8222
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: scripts/ci/wait-for-services.sh 180
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run lint:openapi
+      # The sensor has its own job (headless browsers); the other workspaces run here against the service containers.
+      - name: Tests
+        run: npm test -w contracts/ts -w api -w dashboard -w testing/harness
+
+  sensor:
+    name: Sensor (unit + headless browser tests)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install Chromium, Firefox and WebKit (headless)
+        run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm run build -w sensor
+      - run: npm run test:unit -w sensor
+      - run: npm run test:browser -w sensor
+
+  selftest:
+    name: Harness self-test (mock edge, headless)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: ${{ env.GO_VERSION_FILE }}
+          cache: true
+      - run: npm ci
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build -w sensor
+      # Window-free by default: the self-test opens no browser window unless asked to explicitly, and CI never asks.
+      - run: npm run selftest -w testing/harness -- --redis redis://localhost:6379/11
+
+  helm:
+    name: Helm (lint, template, kubeconform)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+        with:
+          version: v3.17.3
+      - run: scripts/ci/install-tools.sh "$RUNNER_TEMP/bin" kubeconform
+      - run: scripts/ci/helm-check.sh
+
+  terraform:
+    name: Terraform (fmt, validate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+          terraform_wrapper: false
+      - run: scripts/ci/terraform-check.sh
+
+  workflows:
+    name: Workflows (actionlint, window-free)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/ci/install-tools.sh "$RUNNER_TEMP/bin" actionlint
+      - run: scripts/ci/lint-workflows.sh
+
+  acme-pebble:
+    name: ACME end-to-end test against Pebble
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: ${{ env.GO_VERSION_FILE }}
+          cache: true
+      # testing/acme/run.sh (T-051) starts Pebble and pebble-challtestsrv on an isolated Docker network and never talks to a
+      # public CA. Assumption: it reaches Redis on localhost:6379 (the service container above); until T-051 is merged the
+      # script does not exist and the step reports a skip.
+      - name: Pebble end-to-end test
+        run: |
+          if [ ! -x testing/acme/run.sh ]; then echo "testing/acme/run.sh not present in this checkout; skipping"; exit 0; fi
+          testing/acme/run.sh
+
+  images:
+    name: Docker images build (no push)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: edge, dockerfile: edge/Dockerfile }
+          - { name: api, dockerfile: api/Dockerfile }
+          - { name: dashboard, dockerfile: dashboard/Dockerfile }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ${{ matrix.dockerfile }}
+          push: false
+          tags: antibot-${{ matrix.name }}:ci
+          cache-from: type=gha,scope=${{ matrix.name }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.name }}
+
+  kind-smoke:
+    name: Helm smoke test on kind
+    # Slow (builds the three images): runs on the default branch and on demand, not on every pull request.
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    needs: [helm]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+        with:
+          version: v3.17.3
+      - run: scripts/ci/install-tools.sh "$RUNNER_TEMP/bin" kind
+      - run: scripts/ci/smoke-kind.sh

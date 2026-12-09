@@ -1,0 +1,105 @@
+{
+  "startedAt": "2026-12-02T08:24:08.202Z",
+  "edge": "https://127.0.0.1:38443",
+  "steps": {
+    "setup": {
+      "org": "01a2331d..."
+    },
+    "pow": {
+      "first click reached": "dest",
+      "page path sequence": [
+        "/e2e-pow-9c29c0",
+        "/__ab/c/p",
+        "/dest/e2e-pow-9c29c0"
+      ],
+      "decisions first click": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10.2,
+          "requestId": "01a235da-afdd-72e1-a37c-468b2e5712b8",
+          "variant": 28,
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 31.6,
+          "requestId": "01a235da-afdd-72e1-a37c-468b2e5712b8",
+          "variant": 28,
+          "escalatedBy": "l3.auto.cdp",
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l3.auto.cdp:1.4",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "risk": 31.6,
+          "requestId": "01a235da-afdd-72e1-a37c-468b2e5712b8",
+          "powMs": 434,
+          "variant": 28,
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l3.auto.cdp:1.4",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        }
+      ],
+      "check: request, sensor and challenge phases share one requestId": {
+        "ok": false
+      },
+      "check: challenge event has pow_ms and kid": {
+        "ok": false,
+        "detail": {
+          "powMs": 434
+        }
+      },
+      "check: a sensor variant id is recorded": {
+        "ok": true,
+        "detail": 28
+      },
+      "check: destination reached": {
+        "ok": true
+      },
+      "destination URL carries ab_cid": "/dest/e2e-pow-9c29c0?ab_cid=MDFhMjM1ZGEtYWZkZC03MmUxLWEzN2MtNDY4YjJlNTcxMmI4.zGPilbhMed4zfWm5",
+      "second click": {
+        "reached": "dest",
+        "decisions": [
+          {
+            "phase": "request",
+            "action": "ALLOW",
+            "outcome": "destination",
+            "risk": 1.5,
+            "requestId": "01a235da-b85d-7ba6-b02d-2e7363d51d82",
+            "signals": [
+              "l7.token.clearance:-2",
+              "l2.headers.order_mismatch:1.8",
+              "l1.tls.browser_match:-0.49",
+              "l1.asn.residential:-0.48"
+            ]
+          }
+        ]
+      },
+      "check: second click goes straight to the destination via clearance v2": {
+        "ok": true
+      }
+    }
+  },
+  "failed": [
+    "pow: request, sensor and challenge phases share one requestId",
+    "pow: challenge event has pow_ms and kid"
+  ],
+  "finishedAt": "2026-12-02T08:24:42.369Z"
+}

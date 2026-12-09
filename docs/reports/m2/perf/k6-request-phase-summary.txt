@@ -1,0 +1,25 @@
+mixed   [  95% ] 64 VUs  0m57.0s/1m0s
+mixed   [  97% ] 64 VUs  0m58.0s/1m0s
+mixed   [  98% ] 64 VUs  0m59.0s/1m0s
+mixed   [ 100% ] 64 VUs  1m00.0s/1m0s
+  █ THRESHOLDS 
+    http_req_duration
+    ✓ 'p(99)<250' p(99)=121.18ms
+  █ TOTAL RESULTS 
+    checks_total.......: 109336  1821.671631/s
+    checks_succeeded...: 100.00% 109336 out of 109336
+    checks_failed......: 0.00%   0 out of 109336
+    ✓ 302 or 200
+    HTTP
+    http_req_duration..............: avg=33.3ms  min=123.1µs med=26.53ms max=477.43ms p(90)=64.25ms p(95)=79.96ms
+      { expected_response:true }...: avg=33.3ms  min=123.1µs med=26.53ms max=477.43ms p(90)=64.25ms p(95)=79.96ms
+    http_req_failed................: 0.00%  0 out of 109336
+    http_reqs......................: 109336 1821.671631/s
+    EXECUTION
+    iteration_duration.............: avg=34.98ms min=1.53ms  med=27.79ms max=982.4ms  p(90)=66.65ms p(95)=83.08ms
+    iterations.....................: 109336 1821.671631/s
+    vus............................: 64     min=64          max=64
+    vus_max........................: 64     min=64          max=64
+    NETWORK
+    data_received..................: 54 MB  907 kB/s
+    data_sent......................: 4.6 MB 77 kB/s

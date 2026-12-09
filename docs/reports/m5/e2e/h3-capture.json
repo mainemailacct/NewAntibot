@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-08T13:58:12.114Z",
+ "flow": "direct",
+ "n": 6,
+ "method": "see header of timing.mts",
+ "browsers": {
+  "edge:h3force": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 5,
+    "p50": 3,
+    "p95": 3,
+    "min": 2,
+    "max": 3,
+    "samples": [
+     2,
+     2,
+     3,
+     3,
+     3
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 6
+   },
+   "protoPerWarmHop": [
+    "??????"
+   ]
+  },
+  "chrome:h3force": {
+   "cold": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "min": null,
+    "max": null,
+    "samples": []
+   },
+   "warm": {
+    "n": 5,
+    "p50": 4,
+    "p95": 27,
+    "min": 3,
+    "max": 27,
+    "samples": [
+     4,
+     9,
+     3,
+     3,
+     27
+    ]
+   },
+   "requestPhaseActions": {
+    "ALLOW": 6
+   },
+   "protoPerWarmHop": [
+    "??????"
+   ]
+  }
+ }
+}

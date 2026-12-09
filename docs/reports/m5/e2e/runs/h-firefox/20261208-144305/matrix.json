@@ -1,0 +1,2026 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T13:43:05.169Z",
+    "runId": "cb5594",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "Headed run (--allow-headed): 30 headed cases, estimated 8 min.",
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list",
+      "Harness artefact (fix-list 20): the simulated IPs of ONE physical machine can fire l4.device.many_ips on human runs; M3 human scenarios pin one IP per profile and the report counts the signal.",
+      "Harness humans produce little or no input (no real mouse/keyboard, a window the user is not touching): absence of input must never be suspicious, so L6 human-side evidence comes from the headed batch and the Apple check, not from this matrix."
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 30,
+      "pct": 0
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 30,
+      "p50": 719,
+      "p95": 1017,
+      "max": 1032
+    },
+    "powSolve": {
+      "n": 0
+    },
+    "powChallengePass": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "tcb5594000",
+      "slug": "tcb5594000",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 773,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1.1816666666666666
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst",
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.79578862125373,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.8216666666666665,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10796
+    },
+    {
+      "caseId": "tcb5594001",
+      "slug": "tcb5594001",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 668,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.37511718750000006
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.672979690635463,
+        "category": "proxy",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.37511718750000006,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10723
+    },
+    {
+      "caseId": "tcb5594002",
+      "slug": "tcb5594002",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 622,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10460
+    },
+    {
+      "caseId": "tcb5594003",
+      "slug": "tcb5594003",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 581,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10513
+    },
+    {
+      "caseId": "tcb5594004",
+      "slug": "tcb5594004",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 718,
+        "layer": {
+          "phase": "none",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.727220213665988,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9537
+    },
+    {
+      "caseId": "tcb5594005",
+      "slug": "tcb5594005",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 821,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 1.1958333333333333
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.session_burst",
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.873622995847652,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.8358333333333333,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 12686
+    },
+    {
+      "caseId": "tcb5594006",
+      "slug": "tcb5594006",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1032,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.37511718750000006
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.672979690635463,
+        "category": "proxy",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.37511718750000006,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 14983
+    },
+    {
+      "caseId": "tcb5594007",
+      "slug": "tcb5594007",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1017,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 11250
+    },
+    {
+      "caseId": "tcb5594008",
+      "slug": "tcb5594008",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 972,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 13069
+    },
+    {
+      "caseId": "tcb5594009",
+      "slug": "tcb5594009",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 693,
+        "layer": {
+          "phase": "none",
+          "decisive": "L5",
+          "points": {
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.02329970957854,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9644
+    },
+    {
+      "caseId": "tcb559400a",
+      "slug": "tcb559400a",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 948,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.633931962528339,
+        "category": "proxy",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9723
+    },
+    {
+      "caseId": "tcb559400b",
+      "slug": "tcb559400b",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 916,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.633931962528339,
+        "category": "proxy",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10106
+    },
+    {
+      "caseId": "tcb559400c",
+      "slug": "tcb559400c",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 850,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.5775,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.59790400606497,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.5775,
+            "detail": "9 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 11385
+    },
+    {
+      "caseId": "tcb559400d",
+      "slug": "tcb559400d",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 936,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.6299999999999999,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.833762871990521,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.6299999999999999,
+            "detail": "10 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 12133
+    },
+    {
+      "caseId": "tcb559400e",
+      "slug": "tcb559400e",
+      "profileId": "human-firefox-default-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 767,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.6825,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 5.081076219231356,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.6825,
+            "detail": "11 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 12211
+    },
+    {
+      "caseId": "tcb559400f",
+      "slug": "tcb559400f",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 531,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.085,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.412406519066317,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.7349999999999999,
+            "detail": "12 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 11198
+    },
+    {
+      "caseId": "tcb559400g",
+      "slug": "tcb559400g",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 584,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 0.37511718750000006,
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.7511202244938406,
+        "category": "proxy",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.37511718750000006,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9860
+    },
+    {
+      "caseId": "tcb559400h",
+      "slug": "tcb559400h",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 510,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.608407514638295,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9407
+    },
+    {
+      "caseId": "tcb559400i",
+      "slug": "tcb559400i",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 828,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.608407514638295,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10090
+    },
+    {
+      "caseId": "tcb559400j",
+      "slug": "tcb559400j",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 676,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l4.canvas.noise",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.8470587690097253,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9989
+    },
+    {
+      "caseId": "tcb559400k",
+      "slug": "tcb559400k",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 617,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.1375,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 7.7808659504684154,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.7875,
+            "detail": "13 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10880
+    },
+    {
+      "caseId": "tcb559400l",
+      "slug": "tcb559400l",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 581,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.9275,
+            "L1": 0.37511718750000006
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 6.492567812668746,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.5775,
+            "detail": "9 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.37511718750000006,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 8865
+    },
+    {
+      "caseId": "tcb559400m",
+      "slug": "tcb559400m",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 476,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.35
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.608407514638295,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10206
+    },
+    {
+      "caseId": "tcb559400n",
+      "slug": "tcb559400n",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 867,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9736
+    },
+    {
+      "caseId": "tcb559400o",
+      "slug": "tcb559400o",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 834,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l4.canvas.noise",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 2.8470587690097253,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 9544
+    },
+    {
+      "caseId": "tcb559400p",
+      "slug": "tcb559400p",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 490,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.19,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.166025546159466,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.8400000000000001,
+            "detail": "14 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10938
+    },
+    {
+      "caseId": "tcb559400q",
+      "slug": "tcb559400q",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 566,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.2425000000000002,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.568479395139205,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.8925000000000001,
+            "detail": "15 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 10817
+    },
+    {
+      "caseId": "tcb559400r",
+      "slug": "tcb559400r",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 801,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.295,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 8.988826325395898,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.945,
+            "detail": "16 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 11563
+    },
+    {
+      "caseId": "tcb559400s",
+      "slug": "tcb559400s",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 719,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.3474999999999997,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 9.427668084510222,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 0.9974999999999998,
+            "detail": "17 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 12259
+    },
+    {
+      "caseId": "tcb559400t",
+      "slug": "tcb559400t",
+      "profileId": "human-firefox-rfp-resi",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "privacy",
+      "ipClass": "residential",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 741,
+        "layer": {
+          "phase": "none",
+          "decisive": "L4",
+          "points": {
+            "L4": 1.4,
+            "L1": 0.36000000000000004
+          },
+          "sensorLayers": [
+            "L4"
+          ],
+          "top": [
+            "l4.device.ip_crowded",
+            "l1.proxy.fp_diversity",
+            "l4.canvas.noise"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 9.885607317816937,
+        "category": "click_farm",
+        "signals": [
+          {
+            "id": "l4.device.ip_crowded",
+            "points": 1.0499999999999998,
+            "detail": "18 devices from this IP in 1h"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l1.proxy.fp_diversity",
+            "points": 0.36000000000000004,
+            "detail": "many distinct client profiles behind one IP"
+          },
+          {
+            "id": "l4.canvas.noise",
+            "points": 0.35,
+            "detail": "canvas renders differ between two identical draws"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 11940
+    }
+  ]
+}

@@ -1,0 +1,7149 @@
+[
+ {
+  "profile": "mouse-linear",
+  "run": 0,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 4.163,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 459.798,
+    "straightness": 1,
+    "speedCv": 0.436,
+    "accelCv": 1.918,
+    "jerk": 0.878,
+    "curvatureEntropy": 0.971,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 1614.5,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     70.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 0,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 1.316,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.575,
+    "accelCv": 2.391,
+    "jerk": 1.238,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     944.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.575,
+    "overshoots": 0,
+    "durMs": 905.6
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 1,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.709,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.322,
+    "accelCv": 1.045,
+    "jerk": 1.067,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     71.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 1,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.517,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.31,
+    "accelCv": 1.127,
+    "jerk": 0.679,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     902.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.303,
+    "overshoots": 0,
+    "durMs": 899.7
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 2,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.426,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.255,
+    "accelCv": 2.132,
+    "jerk": 1.339,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     43.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 2,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 5.529,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.19,
+    "accelCv": 0.433,
+    "jerk": 0.597,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     911.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.191,
+    "overshoots": 0,
+    "durMs": 908.5
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 3,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.457,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.356,
+    "accelCv": 1.944,
+    "jerk": 1.18,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     76.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 3,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 4.378,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.264,
+    "accelCv": 0.912,
+    "jerk": 0.904,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     903.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.258,
+    "overshoots": 0,
+    "durMs": 892.8
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 4,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.327,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.256,
+    "accelCv": 1.951,
+    "jerk": 1.287,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     72.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 4,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.339,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.206,
+    "accelCv": 0.248,
+    "jerk": 0.424,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     909.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.203,
+    "overshoots": 0,
+    "durMs": 906.3
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 5,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 1.432,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.252,
+    "accelCv": 2.045,
+    "jerk": 1.281,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     72.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 5,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.309,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.217,
+    "accelCv": 0.408,
+    "jerk": 0.569,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     915.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.213,
+    "overshoots": 0,
+    "durMs": 911
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 6,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.264,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 480.698,
+    "straightness": 1,
+    "speedCv": 0.485,
+    "accelCv": 1.246,
+    "jerk": 0.953,
+    "curvatureEntropy": 0.976,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 127.9,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     51
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 6,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.262,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.209,
+    "accelCv": 0.449,
+    "jerk": 0.605,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     905.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.204,
+    "overshoots": 0,
+    "durMs": 901.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 7,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.276,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.277,
+    "accelCv": 1.368,
+    "jerk": 1.021,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     68.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 7,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.54,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.194,
+    "accelCv": 0.436,
+    "jerk": 0.611,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     917.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.197,
+    "overshoots": 0,
+    "durMs": 910
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 8,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.184,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.287,
+    "accelCv": 1.63,
+    "jerk": 1.132,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     68.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 8,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.213,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.198,
+    "accelCv": 0.431,
+    "jerk": 0.612,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     910.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.194,
+    "overshoots": 0,
+    "durMs": 898.4
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 9,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.249,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.31,
+    "accelCv": 1.483,
+    "jerk": 1.149,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     58.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 9,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.259,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.23,
+    "accelCv": 0.621,
+    "jerk": 0.728,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     915.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.226,
+    "overshoots": 0,
+    "durMs": 908.6
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 10,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 6.345,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.255,
+    "accelCv": 1.561,
+    "jerk": 1.218,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     77.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 10,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.2,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.206,
+    "accelCv": 0.527,
+    "jerk": 0.678,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     955.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.207,
+    "overshoots": 0,
+    "durMs": 922
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 11,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.188,
+   "events": {
+    "n": 29,
+    "trusted": 29,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 27,
+    "pathLen": 501.597,
+    "straightness": 1,
+    "speedCv": 0.319,
+    "accelCv": 1.64,
+    "jerk": 1.209,
+    "curvatureEntropy": 0.966,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     69.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-linear",
+  "run": 11,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.193,
+   "events": {
+    "n": 27,
+    "trusted": 27,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 25,
+    "pathLen": 440.833,
+    "straightness": 1,
+    "speedCv": 0.241,
+    "accelCv": 0.556,
+    "jerk": 0.673,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     914.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 460,
+    "straightness": 1,
+    "speedCv": 0.239,
+    "overshoots": 0,
+    "durMs": 906.7
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 0,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 5.555,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 505.662,
+    "straightness": 0.95,
+    "speedCv": 0.725,
+    "accelCv": 1.719,
+    "jerk": 1.121,
+    "curvatureEntropy": 2.884,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 503.9,
+    "coalesced": 1,
+    "stepCv": 0.645,
+    "turnMax": 3.057
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     57.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 0,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.429,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 483.795,
+    "straightness": 0.949,
+    "speedCv": 0.739,
+    "accelCv": 1.633,
+    "jerk": 1.079,
+    "curvatureEntropy": 3.138,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.623,
+    "turnMax": 3.045
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1076.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 484.805,
+    "straightness": 0.949,
+    "speedCv": 0.742,
+    "overshoots": 1,
+    "durMs": 1062
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 1,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.533,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 543.892,
+    "straightness": 0.923,
+    "speedCv": 0.925,
+    "accelCv": 2.34,
+    "jerk": 1.263,
+    "curvatureEntropy": 2.766,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.619,
+    "turnMax": 2.143
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     48.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 1,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.526,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 499.222,
+    "straightness": 0.919,
+    "speedCv": 1.227,
+    "accelCv": 3.739,
+    "jerk": 1.344,
+    "curvatureEntropy": 2.899,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.601,
+    "turnMax": 3.042
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1086.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 500.932,
+    "straightness": 0.919,
+    "speedCv": 1.209,
+    "overshoots": 1,
+    "durMs": 1078
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 2,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 4.284,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 547.141,
+    "straightness": 0.917,
+    "speedCv": 0.651,
+    "accelCv": 1.229,
+    "jerk": 0.883,
+    "curvatureEntropy": 3.115,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.616,
+    "turnMax": 3.053
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     60.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 2,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.603,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 503.265,
+    "straightness": 0.912,
+    "speedCv": 0.861,
+    "accelCv": 2.766,
+    "jerk": 1.32,
+    "curvatureEntropy": 3.231,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.594,
+    "turnMax": 1.905
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     998.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 505.078,
+    "straightness": 0.911,
+    "speedCv": 0.871,
+    "overshoots": 1,
+    "durMs": 980.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 3,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.54,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 542.859,
+    "straightness": 0.926,
+    "speedCv": 0.653,
+    "accelCv": 1.196,
+    "jerk": 0.955,
+    "curvatureEntropy": 3.038,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.616,
+    "turnMax": 2.643
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     75.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 3,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.697,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 499.134,
+    "straightness": 0.92,
+    "speedCv": 0.676,
+    "accelCv": 2.232,
+    "jerk": 1.262,
+    "curvatureEntropy": 3.164,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.593,
+    "turnMax": 2.575
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1000.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 500.729,
+    "straightness": 0.92,
+    "speedCv": 0.687,
+    "overshoots": 1,
+    "durMs": 980.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 4,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.321,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 529.213,
+    "straightness": 0.947,
+    "speedCv": 0.639,
+    "accelCv": 1.308,
+    "jerk": 1.121,
+    "curvatureEntropy": 2.811,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 1.98
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     58.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 4,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.441,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 486.901,
+    "straightness": 0.942,
+    "speedCv": 0.731,
+    "accelCv": 2.097,
+    "jerk": 1.288,
+    "curvatureEntropy": 2.807,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.614,
+    "turnMax": 2.323
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1052.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 487.772,
+    "straightness": 0.942,
+    "speedCv": 0.75,
+    "overshoots": 1,
+    "durMs": 1047.3
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 5,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.396,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 528.23,
+    "straightness": 0.95,
+    "speedCv": 0.823,
+    "accelCv": 2.254,
+    "jerk": 1.182,
+    "curvatureEntropy": 2.968,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.634,
+    "turnMax": 2.547
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     66.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 5,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 4.231,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 485.371,
+    "straightness": 0.947,
+    "speedCv": 1.065,
+    "accelCv": 2.152,
+    "jerk": 0.955,
+    "curvatureEntropy": 3.228,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.615,
+    "turnMax": 1.845
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1025.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 486.116,
+    "straightness": 0.946,
+    "speedCv": 1.083,
+    "overshoots": 1,
+    "durMs": 1004.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 6,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.475,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 528.579,
+    "straightness": 0.948,
+    "speedCv": 0.646,
+    "accelCv": 1.015,
+    "jerk": 0.84,
+    "curvatureEntropy": 2.957,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.635,
+    "turnMax": 2.703
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     51.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 6,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.549,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 487.76,
+    "straightness": 0.944,
+    "speedCv": 0.781,
+    "accelCv": 2.077,
+    "jerk": 1.325,
+    "curvatureEntropy": 3.06,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.607,
+    "turnMax": 2.932
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1056.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 488.405,
+    "straightness": 0.941,
+    "speedCv": 0.798,
+    "overshoots": 1,
+    "durMs": 1052.2
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 7,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 3.031,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 531.265,
+    "straightness": 0.943,
+    "speedCv": 0.661,
+    "accelCv": 1.317,
+    "jerk": 0.94,
+    "curvatureEntropy": 2.97,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.628,
+    "turnMax": 2.806
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     61.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 7,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.427,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 490.007,
+    "straightness": 0.938,
+    "speedCv": 1.261,
+    "accelCv": 3.772,
+    "jerk": 1.681,
+    "curvatureEntropy": 2.973,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.6,
+    "turnMax": 3.128
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     998.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 490.209,
+    "straightness": 0.937,
+    "speedCv": 1.281,
+    "overshoots": 1,
+    "durMs": 994.5
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 8,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.368,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 542.304,
+    "straightness": 0.927,
+    "speedCv": 0.617,
+    "accelCv": 1.063,
+    "jerk": 1.036,
+    "curvatureEntropy": 2.958,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.618,
+    "turnMax": 2.554
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     38.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 8,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.211,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 497.79,
+    "straightness": 0.923,
+    "speedCv": 0.783,
+    "accelCv": 1.817,
+    "jerk": 1.228,
+    "curvatureEntropy": 3.007,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.601,
+    "turnMax": 2.618
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     999.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 499.83,
+    "straightness": 0.922,
+    "speedCv": 0.794,
+    "overshoots": 1,
+    "durMs": 996.4
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 9,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.277,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 528.732,
+    "straightness": 0.95,
+    "speedCv": 0.637,
+    "accelCv": 0.999,
+    "jerk": 0.818,
+    "curvatureEntropy": 2.822,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.633,
+    "turnMax": 3.111
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     56.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 9,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.215,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 485.095,
+    "straightness": 0.947,
+    "speedCv": 0.709,
+    "accelCv": 1.155,
+    "jerk": 0.883,
+    "curvatureEntropy": 3.061,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.616,
+    "turnMax": 2.852
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1034.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 486.568,
+    "straightness": 0.947,
+    "speedCv": 0.7,
+    "overshoots": 1,
+    "durMs": 1031.8
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 10,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.199,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 536.512,
+    "straightness": 0.936,
+    "speedCv": 0.61,
+    "accelCv": 3.273,
+    "jerk": 1.464,
+    "curvatureEntropy": 2.889,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.624,
+    "turnMax": 2.964
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     62
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 10,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.657,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 488.452,
+    "straightness": 0.939,
+    "speedCv": 0.746,
+    "accelCv": 2.326,
+    "jerk": 1.17,
+    "curvatureEntropy": 2.836,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 368.2,
+    "coalesced": 1,
+    "stepCv": 0.598,
+    "turnMax": 3.078
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1235.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 494.864,
+    "straightness": 0.931,
+    "speedCv": 0.779,
+    "overshoots": 1,
+    "durMs": 1217.8
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 11,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.256,
+   "events": {
+    "n": 56,
+    "trusted": 56,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 54,
+    "pathLen": 529.249,
+    "straightness": 0.948,
+    "speedCv": 0.635,
+    "accelCv": 1.165,
+    "jerk": 0.823,
+    "curvatureEntropy": 3.079,
+    "overshoots": 1,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.633,
+    "turnMax": 2.502
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     68.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-bezier",
+  "run": 11,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.271,
+   "events": {
+    "n": 54,
+    "trusted": 54,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 52,
+    "pathLen": 486.617,
+    "straightness": 0.943,
+    "speedCv": 0.638,
+    "accelCv": 2.413,
+    "jerk": 1.237,
+    "curvatureEntropy": 3.004,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.612,
+    "turnMax": 2.788
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1010.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 488.041,
+    "straightness": 0.943,
+    "speedCv": 0.643,
+    "overshoots": 1,
+    "durMs": 1008.2
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 0,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.304,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 1.207,
+    "accelCv": 6.22,
+    "jerk": 1.73,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     48.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 0,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.398,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.942,
+    "accelCv": 3.743,
+    "jerk": 1.335,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1226.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.954,
+    "overshoots": 0,
+    "durMs": 1213.4
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 1,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.272,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.67,
+    "accelCv": 3.468,
+    "jerk": 1.38,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     51.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 1,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.179,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 1.524,
+    "accelCv": 6.224,
+    "jerk": 1.737,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1215.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 1.538,
+    "overshoots": 0,
+    "durMs": 1198.8
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 2,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.313,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 1.223,
+    "accelCv": 6.009,
+    "jerk": 1.684,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     70.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 2,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.206,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.697,
+    "accelCv": 4.213,
+    "jerk": 1.567,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1203.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.711,
+    "overshoots": 0,
+    "durMs": 1185.6
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 3,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.153,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.627,
+    "accelCv": 2.844,
+    "jerk": 1.26,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     47.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 3,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.213,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.78,
+    "accelCv": 1.861,
+    "jerk": 1.165,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1202.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.794,
+    "overshoots": 0,
+    "durMs": 1185.3
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 4,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.531,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.98,
+    "accelCv": 4.548,
+    "jerk": 1.495,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     71.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 4,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.24,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.823,
+    "accelCv": 3.366,
+    "jerk": 1.305,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1198.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.836,
+    "overshoots": 0,
+    "durMs": 1180.7
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 5,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.22,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.584,
+    "accelCv": 3.38,
+    "jerk": 1.515,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     69.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 5,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.096,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.679,
+    "accelCv": 2.615,
+    "jerk": 1.147,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1215.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.692,
+    "overshoots": 0,
+    "durMs": 1198.3
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 6,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.23,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 538.046,
+    "straightness": 0.928,
+    "speedCv": 0.534,
+    "accelCv": 0.903,
+    "jerk": 0.683,
+    "curvatureEntropy": 3.351,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 217.3,
+    "coalesced": 1,
+    "stepCv": 0.531,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     57.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 6,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.225,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.645,
+    "accelCv": 2.27,
+    "jerk": 1.2,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1227.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.659,
+    "overshoots": 0,
+    "durMs": 1210.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 7,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.232,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.627,
+    "accelCv": 3.397,
+    "jerk": 1.424,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     70.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 7,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.238,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.663,
+    "accelCv": 1.596,
+    "jerk": 1.068,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1229.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.676,
+    "overshoots": 0,
+    "durMs": 1212.3
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 8,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.237,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 1.468,
+    "accelCv": 6.605,
+    "jerk": 1.757,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     69.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 8,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.22,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.691,
+    "accelCv": 2.911,
+    "jerk": 1.337,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1220.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.705,
+    "overshoots": 0,
+    "durMs": 1203.1
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 9,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.129,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 0.888,
+    "accelCv": 4.044,
+    "jerk": 1.549,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     57.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 9,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.267,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.657,
+    "accelCv": 1.434,
+    "jerk": 1.048,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1232.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.671,
+    "overshoots": 0,
+    "durMs": 1213.5
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 10,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.259,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 541.864,
+    "straightness": 0.926,
+    "speedCv": 1.45,
+    "accelCv": 6.333,
+    "jerk": 1.724,
+    "curvatureEntropy": 3.383,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.536,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     51.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 10,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.256,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 1.015,
+    "accelCv": 4.475,
+    "jerk": 1.465,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1201.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 1.026,
+    "overshoots": 0,
+    "durMs": 1185.8
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 11,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.359,
+   "events": {
+    "n": 69,
+    "trusted": 69,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 67,
+    "pathLen": 538.046,
+    "straightness": 0.928,
+    "speedCv": 0.514,
+    "accelCv": 0.937,
+    "jerk": 0.767,
+    "curvatureEntropy": 3.351,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 136.3,
+    "coalesced": 1,
+    "stepCv": 0.531,
+    "turnMax": 0.881
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     56.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "mouse-replay",
+  "run": 11,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.261,
+   "events": {
+    "n": 67,
+    "trusted": 67,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 65,
+    "pathLen": 461.376,
+    "straightness": 0.995,
+    "speedCv": 0.679,
+    "accelCv": 2.593,
+    "jerk": 1.042,
+    "curvatureEntropy": 0,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 0
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1215.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 462.364,
+    "straightness": 0.995,
+    "speedCv": 0.693,
+    "overshoots": 0,
+    "durMs": 1197.8
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 0,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 1.793,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 510.118,
+    "straightness": 0.983,
+    "speedCv": 0.633,
+    "accelCv": 1.022,
+    "jerk": 0.866,
+    "curvatureEntropy": 2.861,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.643,
+    "turnMax": 3.14
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     52.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 0,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.281,
+   "events": {
+    "n": 79,
+    "trusted": 79,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 77,
+    "pathLen": 468.312,
+    "straightness": 0.982,
+    "speedCv": 0.683,
+    "accelCv": 1.115,
+    "jerk": 0.968,
+    "curvatureEntropy": 2.728,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.629,
+    "turnMax": 3.11
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1336.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 469.262,
+    "straightness": 0.98,
+    "speedCv": 0.687,
+    "overshoots": 0,
+    "durMs": 1320.7
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 1,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.266,
+   "events": {
+    "n": 82,
+    "trusted": 82,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 80,
+    "pathLen": 510.229,
+    "straightness": 0.984,
+    "speedCv": 1.374,
+    "accelCv": 6.609,
+    "jerk": 1.636,
+    "curvatureEntropy": 2.92,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.616,
+    "turnMax": 1.566
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     56.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 1,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.357,
+   "events": {
+    "n": 80,
+    "trusted": 80,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 78,
+    "pathLen": 469.09,
+    "straightness": 0.982,
+    "speedCv": 0.636,
+    "accelCv": 1.548,
+    "jerk": 0.901,
+    "curvatureEntropy": 3.143,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.601,
+    "turnMax": 1.55
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1355.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 469.339,
+    "straightness": 0.982,
+    "speedCv": 0.649,
+    "overshoots": 0,
+    "durMs": 1339.7
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 2,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.256,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 511.034,
+    "straightness": 0.981,
+    "speedCv": 0.676,
+    "accelCv": 1.299,
+    "jerk": 0.887,
+    "curvatureEntropy": 2.965,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.636,
+    "turnMax": 3.094
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     73.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 2,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.266,
+   "events": {
+    "n": 79,
+    "trusted": 79,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 77,
+    "pathLen": 469.388,
+    "straightness": 0.98,
+    "speedCv": 0.732,
+    "accelCv": 2.768,
+    "jerk": 1.186,
+    "curvatureEntropy": 3.207,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.62,
+    "turnMax": 3.085
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1298.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 469.892,
+    "straightness": 0.978,
+    "speedCv": 0.742,
+    "overshoots": 0,
+    "durMs": 1280.5
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 3,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.393,
+   "events": {
+    "n": 83,
+    "trusted": 83,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 81,
+    "pathLen": 512.332,
+    "straightness": 0.98,
+    "speedCv": 0.658,
+    "accelCv": 1.258,
+    "jerk": 0.816,
+    "curvatureEntropy": 3.165,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.642,
+    "turnMax": 1.744
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     59.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 3,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.336,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 469.309,
+    "straightness": 0.98,
+    "speedCv": 0.652,
+    "accelCv": 0.991,
+    "jerk": 0.772,
+    "curvatureEntropy": 3.176,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.634,
+    "turnMax": 2.741
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1377.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 470.895,
+    "straightness": 0.977,
+    "speedCv": 0.65,
+    "overshoots": 0,
+    "durMs": 1367.3
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 4,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.374,
+   "events": {
+    "n": 84,
+    "trusted": 84,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 82,
+    "pathLen": 511.786,
+    "straightness": 0.979,
+    "speedCv": 0.891,
+    "accelCv": 1.883,
+    "jerk": 1.204,
+    "curvatureEntropy": 3.126,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.637,
+    "turnMax": 1.017
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     59
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 4,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.394,
+   "events": {
+    "n": 82,
+    "trusted": 82,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 80,
+    "pathLen": 469.612,
+    "straightness": 0.979,
+    "speedCv": 0.623,
+    "accelCv": 1.014,
+    "jerk": 0.696,
+    "curvatureEntropy": 2.887,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.625,
+    "turnMax": 1.029
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1388.3
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 470.303,
+    "straightness": 0.978,
+    "speedCv": 0.634,
+    "overshoots": 0,
+    "durMs": 1371.1
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 5,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.159,
+   "events": {
+    "n": 80,
+    "trusted": 80,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 78,
+    "pathLen": 509.814,
+    "straightness": 0.984,
+    "speedCv": 0.67,
+    "accelCv": 0.882,
+    "jerk": 0.669,
+    "curvatureEntropy": 2.909,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.663,
+    "turnMax": 1.785
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     53.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 5,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.222,
+   "events": {
+    "n": 78,
+    "trusted": 78,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 76,
+    "pathLen": 468.253,
+    "straightness": 0.982,
+    "speedCv": 0.646,
+    "accelCv": 0.738,
+    "jerk": 0.62,
+    "curvatureEntropy": 2.745,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.647,
+    "turnMax": 1.899
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1315.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 468.476,
+    "straightness": 0.982,
+    "speedCv": 0.658,
+    "overshoots": 0,
+    "durMs": 1297.9
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 6,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.261,
+   "events": {
+    "n": 82,
+    "trusted": 82,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 80,
+    "pathLen": 510.414,
+    "straightness": 0.981,
+    "speedCv": 1.125,
+    "accelCv": 4.793,
+    "jerk": 1.459,
+    "curvatureEntropy": 3.021,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.663,
+    "turnMax": 1.625
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     71.4
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 6,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.294,
+   "events": {
+    "n": 80,
+    "trusted": 80,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 78,
+    "pathLen": 468.652,
+    "straightness": 0.979,
+    "speedCv": 0.68,
+    "accelCv": 1.152,
+    "jerk": 0.825,
+    "curvatureEntropy": 3.124,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.647,
+    "turnMax": 2.803
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1355.6
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 469.462,
+    "straightness": 0.978,
+    "speedCv": 0.677,
+    "overshoots": 0,
+    "durMs": 1340.3
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 7,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.243,
+   "events": {
+    "n": 83,
+    "trusted": 83,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 81,
+    "pathLen": 513.191,
+    "straightness": 0.978,
+    "speedCv": 0.627,
+    "accelCv": 0.792,
+    "jerk": 0.69,
+    "curvatureEntropy": 2.946,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.629,
+    "turnMax": 2.054
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     49.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 7,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.272,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 470.873,
+    "straightness": 0.98,
+    "speedCv": 0.816,
+    "accelCv": 3.858,
+    "jerk": 1.208,
+    "curvatureEntropy": 3.174,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.614,
+    "turnMax": 1.592
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1368.8
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 472.543,
+    "straightness": 0.974,
+    "speedCv": 0.816,
+    "overshoots": 0,
+    "durMs": 1350.8
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 8,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.287,
+   "events": {
+    "n": 83,
+    "trusted": 83,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 81,
+    "pathLen": 497.095,
+    "straightness": 0.983,
+    "speedCv": 0.952,
+    "accelCv": 2.357,
+    "jerk": 1.091,
+    "curvatureEntropy": 3.131,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 591.5,
+    "coalesced": 1,
+    "stepCv": 0.63,
+    "turnMax": 0.823
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     63.7
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 8,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.258,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 470.484,
+    "straightness": 0.978,
+    "speedCv": 0.628,
+    "accelCv": 1.258,
+    "jerk": 0.898,
+    "curvatureEntropy": 3.266,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.629,
+    "turnMax": 2.25
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1371.2
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 471.583,
+    "straightness": 0.974,
+    "speedCv": 0.633,
+    "overshoots": 0,
+    "durMs": 1353.6
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 9,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.249,
+   "events": {
+    "n": 82,
+    "trusted": 82,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 80,
+    "pathLen": 512.579,
+    "straightness": 0.978,
+    "speedCv": 0.738,
+    "accelCv": 2.044,
+    "jerk": 1.005,
+    "curvatureEntropy": 3.252,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.654,
+    "turnMax": 2.405
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     45.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 9,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.263,
+   "events": {
+    "n": 80,
+    "trusted": 80,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 78,
+    "pathLen": 471.152,
+    "straightness": 0.978,
+    "speedCv": 0.988,
+    "accelCv": 4.699,
+    "jerk": 1.396,
+    "curvatureEntropy": 3.082,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.639,
+    "turnMax": 2.6
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1340.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 472.024,
+    "straightness": 0.974,
+    "speedCv": 0.998,
+    "overshoots": 0,
+    "durMs": 1323.2
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 10,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.435,
+   "events": {
+    "n": 83,
+    "trusted": 83,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 81,
+    "pathLen": 512.704,
+    "straightness": 0.977,
+    "speedCv": 0.638,
+    "accelCv": 0.926,
+    "jerk": 0.856,
+    "curvatureEntropy": 3.251,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.649,
+    "turnMax": 1.806
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     71.1
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 10,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.326,
+   "events": {
+    "n": 81,
+    "trusted": 81,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 79,
+    "pathLen": 470.334,
+    "straightness": 0.977,
+    "speedCv": 0.634,
+    "accelCv": 0.916,
+    "jerk": 0.785,
+    "curvatureEntropy": 3.214,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.639,
+    "turnMax": 1.882
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1370.5
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 471.174,
+    "straightness": 0.974,
+    "speedCv": 0.642,
+    "overshoots": 0,
+    "durMs": 1353.6
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 11,
+  "scene": "pow-wait",
+  "l6": {
+   "durMs": 0.364,
+   "events": {
+    "n": 84,
+    "trusted": 84,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 82,
+    "pathLen": 512.876,
+    "straightness": 0.978,
+    "speedCv": 0.852,
+    "accelCv": 2.051,
+    "jerk": 1.089,
+    "curvatureEntropy": 3.252,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.64,
+    "turnMax": 2.374
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     69.9
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 0,
+    "pathLen": 0,
+    "straightness": 0,
+    "speedCv": 0,
+    "overshoots": 0,
+    "durMs": 0
+   }
+  }
+ },
+ {
+  "profile": "human-model",
+  "run": 11,
+  "scene": "puzzle-drag",
+  "l6": {
+   "durMs": 0.734,
+   "events": {
+    "n": 82,
+    "trusted": 82,
+    "untrusted": 0,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove",
+    "violations": 0
+   },
+   "pointer": {
+    "n": 80,
+    "pathLen": 470.634,
+    "straightness": 0.978,
+    "speedCv": 0.653,
+    "accelCv": 1.41,
+    "jerk": 0.866,
+    "curvatureEntropy": 3.313,
+    "overshoots": 0,
+    "teleports": 0,
+    "idleMs": 0,
+    "coalesced": 1,
+    "stepCv": 0.629,
+    "turnMax": 2.476
+   },
+   "clicks": {
+    "n": 0,
+    "centerDist": [],
+    "dwellMs": [
+     1393
+    ]
+   },
+   "keys": {
+    "n": 0,
+    "dwellCv": 0,
+    "flightCv": 0,
+    "corrections": 0
+   },
+   "scroll": {
+    "n": 0,
+    "deltaCv": 0,
+    "inertial": false
+   },
+   "motion": {
+    "available": false,
+    "samples": 0,
+    "noise": 0
+   },
+   "touch": {
+    "n": 0,
+    "radiusVar": 0,
+    "forceVar": 0
+   },
+   "drag": {
+    "n": 1,
+    "pathLen": 471.935,
+    "straightness": 0.974,
+    "speedCv": 0.662,
+    "overshoots": 0,
+    "durMs": 1376.7
+   }
+  }
+ },
+ {
+  "profile": "example-human",
+  "run": 0,
+  "scene": "example",
+  "l6": {
+   "durMs": 820,
+   "events": {
+    "n": 14,
+    "trusted": 14,
+    "types": [
+     "pointermove",
+     "pointerdown",
+     "pointerup",
+     "click"
+    ]
+   },
+   "seq": {
+    "ok": true,
+    "firstType": "pointermove"
+   },
+   "pointer": {
+    "n": 11,
+    "pathLen": 412.5,
+    "straightness": 0.83,
+    "speedCv": 0.61,
+    "accelCv": 1.2,
+    "jerk": 0.4,
+    "curvatureEntropy": 2.1,
+    "overshoots": 1,
+    "idleMs": 310,
+    "coalesced": 3.4
+   },
+   "clicks": {
+    "n": 1,
+    "centerDist": [
+     0.21
+    ],
+    "dwellMs": [
+     96
+    ]
+   }
+  }
+ }
+]

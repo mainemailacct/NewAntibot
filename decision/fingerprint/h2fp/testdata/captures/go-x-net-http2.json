@@ -1,0 +1,43 @@
+{
+  "label": "go-x-net-http2",
+  "client": "Go-http-client/2.0",
+  "captured_at": "2026-11-24T18:45:22Z",
+  "alpn": "h2",
+  "tls_version": 772,
+  "frames": [
+    {
+      "type": 4,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAIAAAAAAAQAQAAAAAUAAEAAAAYAoAAA"
+    },
+    {
+      "type": 8,
+      "flags": 0,
+      "stream": 0,
+      "payload": "QAAAAA=="
+    },
+    {
+      "type": 1,
+      "flags": 5,
+      "stream": 1,
+      "payload": "QYsInVwLgXDcbfacB4JFi2JjreVqipWnSmsXh1CDm9mreo3EdadKa1iUGLUlgS4P"
+    }
+  ],
+  "pseudo_order": [
+    ":authority",
+    ":method",
+    ":path",
+    ":scheme"
+  ],
+  "headers": [
+    {
+      "name": "accept-encoding",
+      "value": "gzip"
+    },
+    {
+      "name": "user-agent",
+      "value": "Go-http-client/2.0"
+    }
+  ]
+}

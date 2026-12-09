@@ -1,0 +1,174 @@
+{
+  "description": "Device key vectors (architecture 16.3). thumbprint = b64url(SHA-256(thumbprintInput)) (RFC 7638), kid = first 22 chars. sig = b64url P1363 (r||s) ECDSA-SHA-256 over UTF-8 'ab-key-1|' + tid. Generated with WebCrypto in Node.",
+  "jwk": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+    "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+  },
+  "thumbprintInput": "{\"crv\":\"P-256\",\"kty\":\"EC\",\"x\":\"dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY\",\"y\":\"jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk\"}",
+  "thumbprint": "DuSyMsaD1BbIqOZljl8WMT6JHb8CQejCxHXdpZxXHmw",
+  "kid": "DuSyMsaD1BbIqOZljl8WMT",
+  "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+  "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+  "verify": [
+    {
+      "name": "valid",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": true
+    },
+    {
+      "name": "other tid",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "b3RoZXItdGlkLTAxMjM0NQ",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": false
+    },
+    {
+      "name": "tampered signature",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "AR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": false
+    },
+    {
+      "name": "signed by another key",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "i9OHB5O1NUUcP0P-_iRAzpDjipcwCPTx1TKenOH-tSgjtIUAr12qsGiyhdnoV7QBoffJ6yiF7t4fb7-6awWQ5w",
+      "ok": false
+    },
+    {
+      "name": "other public key",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "c2-0tOvQz01qqjczbI00uRN7YpMGCcHwMJkVJNhqLyo",
+        "y": "DbsbI9cSpLhMqVrcr5n9Fszms_wnYkERr3Wwg50fuSY"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": false
+    },
+    {
+      "name": "wrong curve",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-384",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": false
+    },
+    {
+      "name": "short signature",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80x",
+      "ok": false
+    },
+    {
+      "name": "point off curve",
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+        "y": "ApU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw",
+      "ok": false
+    }
+  ],
+  "status": [
+    {
+      "name": "ok",
+      "key": {
+        "kid": "DuSyMsaD1BbIqOZljl8WMT",
+        "jwk": {
+          "kty": "EC",
+          "crv": "P-256",
+          "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+          "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+        },
+        "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "expected": "ok"
+    },
+    {
+      "name": "kid mismatch",
+      "key": {
+        "kid": "AAAAAAAAAAAAAAAAAAAAAA",
+        "jwk": {
+          "kty": "EC",
+          "crv": "P-256",
+          "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+          "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+        },
+        "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "expected": "invalid"
+    },
+    {
+      "name": "bad signature",
+      "key": {
+        "kid": "DuSyMsaD1BbIqOZljl8WMT",
+        "jwk": {
+          "kty": "EC",
+          "crv": "P-256",
+          "x": "dKEM_FnBIyc2inwwDXQ4_-X_HWhPRE14oei-KDxnShY",
+          "y": "jpU7xPDxC_zQ1eZwA3ZqPYjFddI2MRBq2RUzAF76FEk"
+        },
+        "sig": "AR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "expected": "invalid"
+    },
+    {
+      "name": "missing jwk",
+      "key": {
+        "kid": "DuSyMsaD1BbIqOZljl8WMT",
+        "sig": "xR5tnTvhwHFur2sMYjv8p5AC6GazcF7dwDUtv80xfiMyuLwXzMkcvkVdmBRD97Qkh_FCP1_tICd17fzh1Ti4uw"
+      },
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "expected": "invalid"
+    },
+    {
+      "name": "absent",
+      "key": null,
+      "tid": "cTF3MmUzcjR0NXk2dTdpOA",
+      "expected": "absent"
+    }
+  ]
+}

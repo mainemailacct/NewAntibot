@@ -1,0 +1,26 @@
+.env
+data/
+node_modules/
+dist/
+dist-cli/
+.next/
+coverage/
+testing/harness/reports/
+.venv/
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# agent worktrees
+.worktrees/
+.claude/
+!api/data/
+
+# local tool binaries (T-054)
+.tools/
+
+# local scratch for workers (datasets, model files, logs)
+.tmp/
+
+# local harness caches (contain generated keys)
+.cache/

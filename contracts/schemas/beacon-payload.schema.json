@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/beacon-payload.schema.json",
+  "title": "BeaconPayload",
+  "description": "POST /__ab/b/collect body (architecture 16.6), text/plain via navigator.sendBeacon, max 8 KB.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "v",
+    "cid"
+  ],
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "cid": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 128,
+      "description": "Click id from the landing URL."
+    },
+    "l6": {
+      "$ref": "sensor-payload.schema.json#/$defs/behavior"
+    },
+    "nav": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "views": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "dwellMs": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 86400000
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

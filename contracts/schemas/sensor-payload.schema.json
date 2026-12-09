@@ -1,0 +1,485 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/sensor-payload.schema.json",
+  "title": "SensorPayload",
+  "description": "Decoded sensor payload (architecture 15.3). Every object and field is optional: absent = probe unavailable (neutral, never suspicious). Max decoded size 24 KB (M2) / 32 KB (M3, with l6, key and vm). No raw IP except l4.webrtc.publicIps, which the edge uses in memory only and never logs, stores or publishes.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "v": { "type": "integer", "const": 1 },
+    "build": { "type": "string", "maxLength": 64, "description": "Sensor build id." },
+    "dur": { "type": "number", "minimum": 0, "maximum": 60000, "description": "Collection duration in ms (budget 250)." },
+    "err": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 64 }, "description": "Probe errors, e.g. \"webgpu:timeout\"." },
+    "perf": {
+      "type": "object", "additionalProperties": false,
+      "description": "Optional sensor timing telemetry (T-027b): never used for scoring.",
+      "properties": {
+        "boot": { "type": "number", "minimum": 0, "maximum": 600000, "description": "ms from navigation start to the sensor starting (page load + script fetch/parse)." },
+        "probes": { "type": "object", "maxProperties": 32, "additionalProperties": { "type": "number", "minimum": 0, "maximum": 600000 }, "description": "Per-probe wall time in ms (start to settle)." },
+        "enc": { "type": "number", "minimum": 0, "maximum": 600000, "description": "ms to import the AES key (started in parallel with the probes)." },
+        "post": { "type": "number", "minimum": 0, "maximum": 600000, "description": "ms spent shaping the payload before the POST (the POST itself is measured by the edge)." }
+      }
+    },
+    "l3": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "webdriver": { "type": "boolean", "description": "navigator.webdriver" },
+        "autoGlobals": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 96 }, "description": "Automation globals found (cdc_*, __playwright*, callPhantom, ...)." },
+        "cdp": { "type": "boolean", "description": "DevTools protocol side-effect probe." },
+        "nativeTamper": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 96 }, "description": "API names whose toString/descriptors look non-native." },
+        "headless": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "outerZero": { "type": "boolean" },
+            "chromeObj": { "type": "boolean" },
+            "plugins": { "type": "integer", "minimum": 0 },
+            "mimeTypes": { "type": "integer", "minimum": 0 },
+            "permNotif": { "type": "string", "maxLength": 16 },
+            "permQuery": { "type": "string", "maxLength": 16 },
+            "hasFocus": { "type": "boolean" },
+            "visibility": { "type": "string", "maxLength": 16 }
+          }
+        },
+        "iframe": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "match": { "type": "boolean" },
+            "diff": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 64 } }
+          }
+        },
+        "wasm": {
+          "type": "object", "additionalProperties": false,
+          "properties": { "ok": { "type": "boolean" }, "t": { "type": "number", "minimum": 0 }, "fpDrift": { "type": "boolean" } }
+        },
+        "webcrypto": { "type": "boolean" }
+      }
+    },
+    "l4": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "canvas": { "type": "object", "additionalProperties": false, "properties": { "h": { "type": "string", "maxLength": 64 }, "noise": { "type": "boolean" } } },
+        "webgl": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "vendor": { "type": "string", "maxLength": 256 }, "renderer": { "type": "string", "maxLength": 512 },
+            "h": { "type": "string", "maxLength": 64 }, "ext": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "webgpu": { "type": "object", "additionalProperties": false, "properties": { "vendor": { "type": "string", "maxLength": 128 }, "arch": { "type": "string", "maxLength": 128 } } },
+        "audio": { "type": "object", "additionalProperties": false, "properties": { "h": { "type": "string", "maxLength": 64 } } },
+        "fonts": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "h": { "type": "string", "maxLength": 64 }, "n": { "type": "integer", "minimum": 0 },
+            "found": { "type": "array", "maxItems": 128, "items": { "type": "string", "maxLength": 64 }, "description": "Subset of the fixed probe list shipped in the sensor." }
+          }
+        },
+        "hw": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "cores": { "type": "integer", "minimum": 0 }, "mem": { "type": "number", "minimum": 0 }, "touch": { "type": "integer", "minimum": 0 },
+            "platform": { "type": "string", "maxLength": 64 }, "battery": { "type": "boolean" },
+            "media": {
+              "type": "object", "additionalProperties": false,
+              "properties": { "audioin": { "type": "integer", "minimum": 0 }, "videoin": { "type": "integer", "minimum": 0 }, "audioout": { "type": "integer", "minimum": 0 } }
+            }
+          }
+        },
+        "screen": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "w": { "type": "integer", "minimum": 0 }, "h": { "type": "integer", "minimum": 0 }, "aw": { "type": "integer", "minimum": 0 }, "ah": { "type": "integer", "minimum": 0 },
+            "dpr": { "type": "number", "minimum": 0 }, "cd": { "type": "integer", "minimum": 0 },
+            "iw": { "type": "integer", "minimum": 0 }, "ih": { "type": "integer", "minimum": 0 }, "ow": { "type": "integer", "minimum": 0 }, "oh": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "mq": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "dark": { "type": "boolean" }, "pointer": { "type": "string", "maxLength": 16 }, "hover": { "type": "boolean" },
+            "gamut": { "type": "string", "maxLength": 16 }, "reduced": { "type": "boolean" }
+          }
+        },
+        "webrtc": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "done": { "type": "boolean" },
+            "publicIps": { "type": "array", "maxItems": 8, "items": { "type": "string", "maxLength": 64 }, "description": "srflx IPs only; LAN IPs are never sent. Used in memory only." },
+            "hasLocal": { "type": "boolean", "description": "A host candidate existed." }
+          }
+        }
+      }
+    },
+    "l5": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "tz": { "type": "string", "maxLength": 64 }, "tzOffset": { "type": "integer" },
+        "lang": { "type": "string", "maxLength": 32 }, "langs": { "type": "array", "maxItems": 16, "items": { "type": "string", "maxLength": 32 } },
+        "ua": { "type": "string", "maxLength": 512 },
+        "uaData": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "brands": {
+              "type": "array", "maxItems": 16,
+              "items": { "type": "object", "additionalProperties": false, "required": ["brand", "version"], "properties": { "brand": { "type": "string", "maxLength": 64 }, "version": { "type": "string", "maxLength": 32 } } }
+            },
+            "mobile": { "type": "boolean" }, "platform": { "type": "string", "maxLength": 32 }
+          }
+        },
+        "rtt": { "type": "array", "maxItems": 8, "items": { "type": "number", "minimum": 0 }, "description": "ms, three fetches of /__ab/s/ping on the same connection." }
+      }
+    },
+    "l6": { "$ref": "#/$defs/behavior" },
+    "key": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kid": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{22}$"
+        },
+        "jwk": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kty": {
+              "const": "EC"
+            },
+            "crv": {
+              "const": "P-256"
+            },
+            "x": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{43}$"
+            },
+            "y": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{43}$"
+            }
+          },
+          "required": [
+            "kty",
+            "crv",
+            "x",
+            "y"
+          ]
+        },
+        "sig": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{86}$",
+          "description": "b64url ECDSA P-256 P1363 (r||s) over UTF-8 \"ab-key-1|\" + tid."
+        }
+      },
+      "description": "Device key proof (architecture 16.3). Absent = neutral.",
+      "required": [
+        "kid",
+        "jwk",
+        "sig"
+      ]
+    },
+    "vm": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "var": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4095
+        },
+        "tok": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{22}$"
+        }
+      },
+      "description": "Polymorphic sensor VM token (architecture 16.3).",
+      "required": [
+        "var",
+        "tok"
+      ]
+    }
+  },
+  "$defs": {
+    "behavior": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "durMs": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 600000
+        },
+        "events": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "trusted": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "untrusted": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "types": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "string",
+                "maxLength": 24
+              }
+            }
+          }
+        },
+        "seq": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ok": {
+              "type": "boolean"
+            },
+            "firstType": {
+              "type": "string",
+              "maxLength": 24
+            },
+            "violations": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          }
+        },
+        "pointer": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "pathLen": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            },
+            "straightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "speedCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "accelCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "jerk": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            },
+            "curvatureEntropy": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "overshoots": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "teleports": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "idleMs": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 600000
+            },
+            "coalesced": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "stepCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "turnMax": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3.1416
+            }
+          }
+        },
+        "clicks": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "centerDist": {
+              "type": "array",
+              "maxItems": 10,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "description": "Distance of each click from the target centre / half its diagonal (0 = exact centre)."
+            },
+            "dwellMs": {
+              "type": "array",
+              "maxItems": 10,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600000
+              }
+            }
+          }
+        },
+        "keys": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "dwellCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "flightCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "corrections": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          },
+          "description": "Timing statistics only; never key values."
+        },
+        "scroll": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "deltaCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "inertial": {
+              "type": "boolean"
+            }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "samples": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "noise": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            }
+          }
+        },
+        "touch": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "radiusVar": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            },
+            "forceVar": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            }
+          }
+        },
+        "drag": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "pathLen": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000000.0
+            },
+            "straightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "speedCv": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "overshoots": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "durMs": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 600000
+            }
+          }
+        }
+      },
+      "description": "L6 behaviour aggregates (architecture 16.2). Aggregates only: never raw coordinates, key values or target text. Absence of input is never suspicious on its own."
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "startedAt": "2026-12-03T14:02:48.682Z",
+  "edge": "https://127.0.0.1:48443",
+  "steps": {
+    "setup": {
+      "org": "01a23bd7..."
+    },
+    "puzzle": {
+      "strict+interactive served the puzzle": false,
+      "decisions": [
+        {
+          "phase": "request",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 15.6,
+          "requestId": "01a23c37-2e3f-7ae5-8dfd-9f26e0375e28",
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l1.tls.browser_match:-0.49"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "risk": 15.6,
+          "requestId": "01a23c37-2e3f-7ae5-8dfd-9f26e0375e28",
+          "powMs": 1077,
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l1.tls.browser_match:-0.49"
+          ]
+        }
+      ],
+      "check: interactive link serves the puzzle": {
+        "ok": false
+      },
+      "check: permissive link never serves the puzzle": {
+        "ok": true,
+        "detail": {
+          "reached": "dest"
+        }
+      }
+    },
+    "tracking": {
+      "edge http healthz": true,
+      "beacon script": {
+        "status": 200,
+        "bytes": 10253
+      },
+      "landing URL (click id on the destination only)": "/landing/e2e-tr-e9515a?ab_cid=<cid>",
+      "check: click id appears on the destination URL": {
+        "ok": true
+      },
+      "check: no edge URL (/__ab/...) carries the click id": {
+        "ok": true,
+        "detail": []
+      },
+      "beacon page diagnostics": [
+        "GET /__ab/b.js"
+      ],
+      "metrics delta after the visit": {
+        "beaconOk": 0,
+        "cidIssued": 1
+      },
+      "check: exactly one beacon was accepted for the click id": {
+        "ok": false
+      },
+      "beacon rejections (metric deltas)": {
+        "bad_cid": 1,
+        "origin_mismatch": 1,
+        "replay": 1,
+        "ok": 1
+      },
+      "check: forged cid and wrong Origin are rejected, a second beacon for the cid is a replay": {
+        "ok": true
+      },
+      "pixel": {
+        "status": 200,
+        "type": "image/gif"
+      },
+      "check: api key created": {
+        "ok": true
+      },
+      "conversions": {
+        "first": 202,
+        "repeat": 202,
+        "firstBody": {
+          "requestId": "01a23c38-3805-75c4-bf17-ae4767eb1fdd",
+          "conversionId": "order-3bebc3"
+        },
+        "forged": 422,
+        "forgedCode": "unknown_click_id"
+      },
+      "check: POST /v1/conversions is idempotent and a forged cid gets 422": {
+        "ok": true
+      },
+      "analytics conversions totals": {
+        "clicks": 6871,
+        "conversions": 2,
+        "value": 49.9,
+        "botConversions": 0
+      },
+      "ClickHouse conversions rows by source (pixel / postback)": "postback\t1\npixel\t1",
+      "check: the pixel and the postback produced conversions rows (postback stored once)": {
+        "ok": true,
+        "detail": "postback\t1\npixel\t1"
+      }
+    }
+  },
+  "failed": [
+    "puzzle: interactive link serves the puzzle",
+    "tracking: exactly one beacon was accepted for the click id"
+  ],
+  "apiKey": "ab_LNpA...",
+  "finishedAt": "2026-12-03T14:04:57.681Z"
+}

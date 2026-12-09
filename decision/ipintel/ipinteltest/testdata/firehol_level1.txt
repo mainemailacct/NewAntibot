@@ -1,0 +1,7 @@
+# firehol_level1.netset
+# comment
+45.143.200.0/22
+10.0.0.0/8
+1.2.3.4
+
+bogus line

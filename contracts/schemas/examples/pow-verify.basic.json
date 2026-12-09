@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "t": "eyJjaWQiOiJZMmxrTFRBeE1qTTBOVFkzT0RsaFlnIiwicmlkIjoicmVxLTAwMDEiLCJsaWQiOiIzZjZjMWYwZS01YTRiLTRjMWUtOWQxYS0wYjZhN2UyYjlhMDEiLCJpcGgiOiIzNzk1N2JmMzIwN2NhOWJkOWMyMzdkZjFiMGRjMDlhNCIsImV4cCI6MTc5NTYwMDEyMCwiYWxnIjoic2hhMjU2IiwiYml0cyI6MTgsInNlZWQiOiJBQUVDQXdRRkJnY0lDUW9MREEwT0R3In0.q3qW9OwKwF72AExBlNB5_7sn_cCcjWP4syGPB9WhCfw",
+  "n": "3201000000000000",
+  "ms": 612,
+  "h": 98304,
+  "l6": {
+    "durMs": 640,
+    "events": {
+      "n": 3,
+      "trusted": 3,
+      "untrusted": 0,
+      "types": [
+        "pointermove"
+      ]
+    }
+  }
+}

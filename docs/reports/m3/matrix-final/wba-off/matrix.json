@@ -1,0 +1,1087 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-07T14:43:22.047Z",
+    "runId": "c0ec94",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "Web Bot Auth key directories: trusted trusted-agent.example.com, untrusted untrusted-agent.example.com (dev CA <repo>\\testing\\harness\\.cache\\botauth\\ca.pem). Edge env: AB_BOTAUTH_TRUSTED=(not containing the trusted host) SSL_CERT_FILE=<that CA file>.",
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": true,
+    "thresholdMs": 30000,
+    "propagationMs": 515,
+    "timedOut": false,
+    "note": "before: DECEIVE"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 15,
+      "den": 15,
+      "pct": 100
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 0
+    },
+    "powSolve": {
+      "n": 0
+    },
+    "powChallengePass": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "tc0ec94000",
+      "slug": "tc0ec94000",
+      "profileId": "webbotauth-trusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.verified (VetoAllow, request phase); with the list off: botauth.declared",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: trusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94000",
+      "durationMs": 979
+    },
+    {
+      "caseId": "tc0ec94001",
+      "slug": "tc0ec94001",
+      "profileId": "webbotauth-trusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.verified (VetoAllow, request phase); with the list off: botauth.declared",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: trusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94001",
+      "durationMs": 977
+    },
+    {
+      "caseId": "tc0ec94002",
+      "slug": "tc0ec94002",
+      "profileId": "webbotauth-trusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.verified (VetoAllow, request phase); with the list off: botauth.declared",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: trusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94002",
+      "durationMs": 977
+    },
+    {
+      "caseId": "tc0ec94003",
+      "slug": "tc0ec94003",
+      "profileId": "webbotauth-trusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.verified (VetoAllow, request phase); with the list off: botauth.declared",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: trusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94003",
+      "durationMs": 977
+    },
+    {
+      "caseId": "tc0ec94004",
+      "slug": "tc0ec94004",
+      "profileId": "webbotauth-trusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "verified_agent",
+      "group": "verified",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.verified (VetoAllow, request phase); with the list off: botauth.declared",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: trusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94004",
+      "durationMs": 916
+    },
+    {
+      "caseId": "tc0ec94005",
+      "slug": "tc0ec94005",
+      "profileId": "webbotauth-untrusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "declared_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.declared (3.0)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: untrusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94005",
+      "durationMs": 917
+    },
+    {
+      "caseId": "tc0ec94006",
+      "slug": "tc0ec94006",
+      "profileId": "webbotauth-untrusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "declared_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.declared (3.0)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: untrusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94006",
+      "durationMs": 915
+    },
+    {
+      "caseId": "tc0ec94007",
+      "slug": "tc0ec94007",
+      "profileId": "webbotauth-untrusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "declared_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.declared (3.0)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: untrusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94007",
+      "durationMs": 916
+    },
+    {
+      "caseId": "tc0ec94008",
+      "slug": "tc0ec94008",
+      "profileId": "webbotauth-untrusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "declared_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.declared (3.0)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: untrusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94008",
+      "durationMs": 919
+    },
+    {
+      "caseId": "tc0ec94009",
+      "slug": "tc0ec94009",
+      "profileId": "webbotauth-untrusted",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "declared_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.declared (3.0)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.7,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.declared",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 97.58729785823309,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.declared",
+            "points": 2.7,
+            "detail": "declared web bot: untrusted-agent.example.com"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec94009",
+      "durationMs": 917
+    },
+    {
+      "caseId": "tc0ec9400a",
+      "slug": "tc0ec9400a",
+      "profileId": "webbotauth-invalid",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.invalid (2.5)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.25,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.invalid",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 96.26731126558704,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.invalid",
+            "points": 2.25,
+            "detail": "web-bot-auth signature does not verify"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec9400a",
+      "durationMs": 915
+    },
+    {
+      "caseId": "tc0ec9400b",
+      "slug": "tc0ec9400b",
+      "profileId": "webbotauth-invalid",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.invalid (2.5)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.25,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.invalid",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 96.26731126558704,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.invalid",
+            "points": 2.25,
+            "detail": "web-bot-auth signature does not verify"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec9400b",
+      "durationMs": 917
+    },
+    {
+      "caseId": "tc0ec9400c",
+      "slug": "tc0ec9400c",
+      "profileId": "webbotauth-invalid",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.invalid (2.5)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.25,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.invalid",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 96.26731126558704,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.invalid",
+            "points": 2.25,
+            "detail": "web-bot-auth signature does not verify"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec9400c",
+      "durationMs": 913
+    },
+    {
+      "caseId": "tc0ec9400d",
+      "slug": "tc0ec9400d",
+      "profileId": "webbotauth-invalid",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.invalid (2.5)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.25,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.invalid",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 96.26731126558704,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.invalid",
+            "points": 2.25,
+            "detail": "web-bot-auth signature does not verify"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec9400d",
+      "durationMs": 912
+    },
+    {
+      "caseId": "tc0ec9400e",
+      "slug": "tc0ec9400e",
+      "profileId": "webbotauth-invalid",
+      "scenarioId": "m3-balanced-botauth-off",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "spoofed_agent",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": false,
+      "expectedLayer": "L7 botauth.invalid (2.5)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": false,
+        "layer": {
+          "phase": "request",
+          "decisive": "L1",
+          "points": {
+            "L7": 2.25,
+            "L1": 3.999999999999999
+          },
+          "sensorLayers": [],
+          "top": [
+            "l7.botauth.invalid",
+            "l1.tls.automation_lib",
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 96.26731126558704,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.botauth.invalid",
+            "points": 2.25,
+            "detail": "web-bot-auth signature does not verify"
+          },
+          {
+            "id": "l1.tls.automation_lib",
+            "points": 1.543307086614173,
+            "detail": "TLS stack is node"
+          },
+          {
+            "id": "l1.asn.datacenter",
+            "points": 1.511811023622047,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 0.9448818897637793,
+            "detail": "IP was previously flagged as a bot"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "request",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 302,
+      "location": "http://localhost:7070/decoy/c0ec94/tc0ec9400e",
+      "durationMs": 911
+    }
+  ]
+}

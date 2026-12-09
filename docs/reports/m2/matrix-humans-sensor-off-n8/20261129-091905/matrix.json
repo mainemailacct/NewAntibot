@@ -1,0 +1,1880 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-11-29T08:19:05.380Z",
+    "runId": "755d15",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile orange (Orange (FR), residential): 1 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from fallback list verified against dbip-asn-lite.mmdb",
+      "IP profile tor (Tor exit (fallback list), tor): 5 IPs from data/feeds/tor*.txt",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 48,
+      "pct": 0
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 0
+    }
+  },
+  "records": [
+    {
+      "caseId": "t755d15000",
+      "slug": "t755d15000",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2673
+    },
+    {
+      "caseId": "t755d15001",
+      "slug": "t755d15001",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3144
+    },
+    {
+      "caseId": "t755d15002",
+      "slug": "t755d15002",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4410
+    },
+    {
+      "caseId": "t755d15003",
+      "slug": "t755d15003",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3972
+    },
+    {
+      "caseId": "t755d15004",
+      "slug": "t755d15004",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4004
+    },
+    {
+      "caseId": "t755d15005",
+      "slug": "t755d15005",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3639
+    },
+    {
+      "caseId": "t755d15006",
+      "slug": "t755d15006",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3811
+    },
+    {
+      "caseId": "t755d15007",
+      "slug": "t755d15007",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3547
+    },
+    {
+      "caseId": "t755d15008",
+      "slug": "t755d15008",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3812
+    },
+    {
+      "caseId": "t755d15009",
+      "slug": "t755d15009",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3372
+    },
+    {
+      "caseId": "t755d1500a",
+      "slug": "t755d1500a",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3728
+    },
+    {
+      "caseId": "t755d1500b",
+      "slug": "t755d1500b",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3623
+    },
+    {
+      "caseId": "t755d1500c",
+      "slug": "t755d1500c",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3532
+    },
+    {
+      "caseId": "t755d1500d",
+      "slug": "t755d1500d",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3612
+    },
+    {
+      "caseId": "t755d1500e",
+      "slug": "t755d1500e",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4026
+    },
+    {
+      "caseId": "t755d1500f",
+      "slug": "t755d1500f",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3621
+    },
+    {
+      "caseId": "t755d1500g",
+      "slug": "t755d1500g",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4080
+    },
+    {
+      "caseId": "t755d1500h",
+      "slug": "t755d1500h",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3383
+    },
+    {
+      "caseId": "t755d1500i",
+      "slug": "t755d1500i",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3763
+    },
+    {
+      "caseId": "t755d1500j",
+      "slug": "t755d1500j",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4080
+    },
+    {
+      "caseId": "t755d1500k",
+      "slug": "t755d1500k",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3876
+    },
+    {
+      "caseId": "t755d1500l",
+      "slug": "t755d1500l",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3841
+    },
+    {
+      "caseId": "t755d1500m",
+      "slug": "t755d1500m",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3664
+    },
+    {
+      "caseId": "t755d1500n",
+      "slug": "t755d1500n",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3708
+    },
+    {
+      "caseId": "t755d1500o",
+      "slug": "t755d1500o",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3193
+    },
+    {
+      "caseId": "t755d1500p",
+      "slug": "t755d1500p",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3208
+    },
+    {
+      "caseId": "t755d1500q",
+      "slug": "t755d1500q",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2968
+    },
+    {
+      "caseId": "t755d1500r",
+      "slug": "t755d1500r",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3228
+    },
+    {
+      "caseId": "t755d1500s",
+      "slug": "t755d1500s",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3151
+    },
+    {
+      "caseId": "t755d1500t",
+      "slug": "t755d1500t",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2916
+    },
+    {
+      "caseId": "t755d1500u",
+      "slug": "t755d1500u",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3211
+    },
+    {
+      "caseId": "t755d1500v",
+      "slug": "t755d1500v",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3184
+    },
+    {
+      "caseId": "t755d1500w",
+      "slug": "t755d1500w",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3025
+    },
+    {
+      "caseId": "t755d1500x",
+      "slug": "t755d1500x",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2817
+    },
+    {
+      "caseId": "t755d1500y",
+      "slug": "t755d1500y",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3247
+    },
+    {
+      "caseId": "t755d1500z",
+      "slug": "t755d1500z",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3097
+    },
+    {
+      "caseId": "t755d15010",
+      "slug": "t755d15010",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2892
+    },
+    {
+      "caseId": "t755d15011",
+      "slug": "t755d15011",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3318
+    },
+    {
+      "caseId": "t755d15012",
+      "slug": "t755d15012",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2995
+    },
+    {
+      "caseId": "t755d15013",
+      "slug": "t755d15013",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3143
+    },
+    {
+      "caseId": "t755d15014",
+      "slug": "t755d15014",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3426
+    },
+    {
+      "caseId": "t755d15015",
+      "slug": "t755d15015",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3080
+    },
+    {
+      "caseId": "t755d15016",
+      "slug": "t755d15016",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3112
+    },
+    {
+      "caseId": "t755d15017",
+      "slug": "t755d15017",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3197
+    },
+    {
+      "caseId": "t755d15018",
+      "slug": "t755d15018",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3112
+    },
+    {
+      "caseId": "t755d15019",
+      "slug": "t755d15019",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 5,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2926
+    },
+    {
+      "caseId": "t755d1501a",
+      "slug": "t755d1501a",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 6,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3064
+    },
+    {
+      "caseId": "t755d1501b",
+      "slug": "t755d1501b",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-sensor-off",
+      "iteration": 7,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "browser": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": false,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3418
+    }
+  ]
+}

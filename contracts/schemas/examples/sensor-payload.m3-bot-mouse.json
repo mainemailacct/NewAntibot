@@ -1,0 +1,48 @@
+{
+  "v": 1,
+  "build": "b1a2c3",
+  "dur": 61,
+  "l3": {
+    "webdriver": false,
+    "cdp": true
+  },
+  "l6": {
+    "durMs": 140,
+    "events": {
+      "n": 9,
+      "untrusted": 9,
+      "types": [
+        "mousemove",
+        "mousedown",
+        "mouseup",
+        "click"
+      ]
+    },
+    "seq": {
+      "ok": false,
+      "firstType": "click",
+      "violations": 3
+    },
+    "pointer": {
+      "n": 8,
+      "pathLen": 640,
+      "straightness": 1,
+      "speedCv": 0.01,
+      "teleports": 2,
+      "coalesced": 1
+    },
+    "clicks": {
+      "n": 1,
+      "centerDist": [
+        0
+      ],
+      "dwellMs": [
+        1
+      ]
+    }
+  },
+  "vm": {
+    "var": 3,
+    "tok": "d3Jvbmd0b2tlbjEyMzQ1Ng"
+  }
+}

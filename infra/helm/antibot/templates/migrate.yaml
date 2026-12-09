@@ -1,0 +1,183 @@
+{{- /*
+Migrations. Hook order on `helm upgrade` (pre-upgrade):
+  -30  hook copies of the ConfigMap and Secret (the release's own are not created yet on install)
+  -20  Job <release>-ingest-pause   : scale ingest to 0 and wait for its pods to terminate
+  -10  Job <release>-migrate        : Postgres `migrate`, then ClickHouse `ch-migrate` (005-style backfills run exactly once)
+Then the new revision is applied and, as post-upgrade/post-rollback hook (weight 10), Job <release>-ingest-resume scales ingest back.
+On `helm install` only the -30 and -10 hooks run (there is no ingest yet).
+*/ -}}
+{{- $mode := include "antibot.migrationMode" . -}}
+{{- if ne $mode "off" -}}
+{{- $full := include "antibot.fullname" . -}}
+{{- $m := .Values.migration -}}
+{{- $hook := eq $mode "hook" -}}
+{{- $cfgName := printf "%s-config" $full -}}
+{{- $secName := include "antibot.secretName" . -}}
+{{- if $hook }}
+{{- $cfgName = printf "%s-migrate-config" $full }}
+{{- if not .Values.existingSecret }}
+{{- $secName = printf "%s-migrate-env" $full }}
+{{ include "antibot.secretManifest" (dict "root" . "name" $secName "hook" true) }}
+---
+{{- end }}
+{{ include "antibot.configMapManifest" (dict "root" . "name" $cfgName "hook" true) }}
+---
+{{- end }}
+{{- $script := printf "run() { n=0; until docker-entrypoint.sh \"$1\"; do n=$((n+1)); if [ \"$n\" -ge %v ]; then echo \"$1 failed after $n attempts\" >&2; exit 1; fi; echo \"$1 failed, retrying in 3s ($n/%v)\" >&2; sleep 3; done; }; run migrate && run ch-migrate" ($m.retries | int) ($m.retries | int) }}
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ if $hook }}{{ $full }}-migrate{{ else }}{{ printf "%s-migrate-%d" $full .Release.Revision }}{{ end }}
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+    app.kubernetes.io/component: migrate
+  {{- if $hook }}
+  annotations:
+    "helm.sh/hook": pre-install,pre-upgrade
+    "helm.sh/hook-weight": "-10"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+  {{- end }}
+spec:
+  backoffLimit: {{ $m.backoffLimit }}
+  activeDeadlineSeconds: {{ $m.activeDeadlineSeconds }}
+  {{- if not $hook }}
+  ttlSecondsAfterFinished: 86400
+  {{- end }}
+  template:
+    metadata:
+      labels:
+        {{- include "antibot.selector" (dict "root" . "component" "migrate") | nindent 8 }}
+    spec:
+      restartPolicy: Never
+      {{- if not $hook }}
+      serviceAccountName: {{ include "antibot.serviceAccountName" . }}
+      {{- end }}
+      automountServiceAccountToken: false
+      securityContext:
+        {{- include "antibot.podSecurityContext" (dict "root" . "uid" 1000) | nindent 8 }}
+      {{- include "antibot.pullSecrets" . | nindent 6 }}
+      containers:
+        - name: migrate
+          image: {{ include "antibot.image" (dict "root" . "image" .Values.api.image) | quote }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: ["sh", "-c"]
+          args:
+            - {{ $script | quote }}
+          securityContext:
+            {{- include "antibot.containerSecurityContext" 1000 | nindent 12 }}
+          envFrom:
+            - configMapRef:
+                name: {{ $cfgName }}
+          env:
+            {{- include "antibot.secretEnv" (dict "root" . "secret" $secName "required" (list "AB_IP_HASH_KEY" "AB_TOKEN_KEY" "AB_SESSION_SECRET" "AB_DATABASE_URL" "AB_REDIS_URL" "AB_NATS_URL" "AB_CLICKHOUSE_URL" "AB_CLICKHOUSE_PASSWORD") "optional" (list "AB_FP_HASH_KEY")) | nindent 12 }}
+          resources:
+            {{- toYaml $m.resources | nindent 12 }}
+          volumeMounts:
+            - { name: tmp, mountPath: /tmp }
+            - { name: data, mountPath: /data }
+      volumes:
+        - name: tmp
+          emptyDir: { sizeLimit: 32Mi }
+        - name: data
+          emptyDir: { sizeLimit: 32Mi }
+{{- if and $hook $m.scaleIngest.enabled }}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: {{ $full }}-migrate
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: {{ $full }}-migrate
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+rules:
+  - apiGroups: ["apps"]
+    resources: ["deployments", "deployments/scale"]
+    resourceNames: [{{ printf "%s-ingest" $full | quote }}]
+    verbs: ["get", "patch", "update"]
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list", "watch", "delete"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: {{ $full }}-migrate
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: {{ $full }}-migrate
+subjects:
+  - kind: ServiceAccount
+    name: {{ $full }}-migrate
+    namespace: {{ .Release.Namespace }}
+{{- /* Pause: only on upgrades (on install there is no ingest yet). */}}
+{{- if .Release.IsUpgrade }}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ $full }}-ingest-pause
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+    app.kubernetes.io/component: migrate
+  annotations:
+    "helm.sh/hook": pre-upgrade
+    "helm.sh/hook-weight": "-20"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 2
+  activeDeadlineSeconds: 300
+  template:
+    spec:
+      restartPolicy: Never
+      serviceAccountName: {{ $full }}-migrate
+      {{- include "antibot.pullSecrets" . | nindent 6 }}
+      initContainers:
+        - name: scale-down
+          image: {{ $m.scaleIngest.kubectlImage | quote }}
+          args: ["scale", "deployment/{{ $full }}-ingest", "--replicas=0"]
+          securityContext:
+            {{- include "antibot.containerSecurityContext" 65532 | nindent 12 }}
+      containers:
+        - name: wait-gone
+          image: {{ $m.scaleIngest.kubectlImage | quote }}
+          args: ["delete", "pod", "-l", "app.kubernetes.io/instance={{ .Release.Name }},app.kubernetes.io/component=ingest", "--wait=true", "--ignore-not-found=true", "--timeout=120s"]
+          securityContext:
+            {{- include "antibot.containerSecurityContext" 65532 | nindent 12 }}
+{{- end }}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ $full }}-ingest-resume
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+    app.kubernetes.io/component: migrate
+  annotations:
+    "helm.sh/hook": post-upgrade,post-rollback
+    "helm.sh/hook-weight": "10"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 3
+  activeDeadlineSeconds: 300
+  template:
+    spec:
+      restartPolicy: Never
+      serviceAccountName: {{ $full }}-migrate
+      {{- include "antibot.pullSecrets" . | nindent 6 }}
+      containers:
+        - name: scale-up
+          image: {{ $m.scaleIngest.kubectlImage | quote }}
+          args: ["scale", "deployment/{{ $full }}-ingest", "--replicas={{ .Values.ingest.replicas }}"]
+          securityContext:
+            {{- include "antibot.containerSecurityContext" 65532 | nindent 12 }}
+{{- end }}
+{{- end }}

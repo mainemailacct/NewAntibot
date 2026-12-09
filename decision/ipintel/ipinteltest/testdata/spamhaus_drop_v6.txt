@@ -1,0 +1,2 @@
+; Spamhaus DROP List
+2a00:dead::/32 ; SBL3

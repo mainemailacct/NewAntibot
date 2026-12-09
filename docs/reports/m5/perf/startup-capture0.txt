@@ -1,0 +1,1 @@
+{"time":"2026-12-08T12:03:28.718665579Z","level":"INFO","msg":"QUIC Initial capture off (AB_QUIC_CAPTURE=0): l1.quic.* signals are silent","svc":"edge"}

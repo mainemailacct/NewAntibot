@@ -1,0 +1,40 @@
+[setup] org: 01a2331d...
+
+===== step puzzle =====
+[puzzle] strict+interactive served the puzzle: false
+[puzzle] decisions: [{"phase":"request","action":"CHALLENGE","outcome":"sensor","risk":15.6,"requestId":"01a23ade-b000-7a5b-93b9-38db28e0f9ac","variant":23,"signals":["l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49"]},{"phase":"sensor","action":"ALLOW","outcome":"destination","risk":15.6,"requestId":"01a23ade-b000-7a5b-93b9-38db28e0f9ac","variant":23,"signals":["l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49"]}]
+[puzzle] check: interactive link serves the puzzle: {"ok":false}
+[puzzle] check: permissive link never serves the puzzle: {"ok":true,"detail":{"reached":"dest"}}
+
+===== step deception =====
+[deception] bot click: {"status":302,"location":"/__ab/d/zkfqY6qfFi8~Y2JlZDc2ZGMtMzdiZS00NmI5LWIyMGEtNDc4ZmVhZTRkZGMz~806833f9~VP0R0LOaXRA50X50"}
+[deception] check: link without a decoy URL redirects to the generated decoy: {"ok":true}
+[deception] check: the decoy page is stable per seed (CSP nonce aside): {"ok":true,"detail":{"bytes":2318}}
+[deception] another seed answers: 200
+[deception] honeypot anchors on the sensor page: 1
+[deception] honeypot crawler decisions: [{"phase":"request","action":"ALLOW","outcome":"sensor","risk":15.6,"requestId":"01a23ae0-107a-76e7-b6d3-ccf4efece51b","variant":12,"signals":["l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49"]},{"phase":"sensor","action":"ALLOW","outcome":"destination","risk":45,"requestId":"01a23ae0-107a-76e7-b6d3-ccf4efece51b","variant":12,"signals":["l2.headers.order_mismatch:1.8","l3.auto.cdp:1.4","l1.tls.browser_match:-0.49","l5.lang.geo_mismatch:0.09"]},{"phase":"request","action":"ALLOW","outcome":"honeypot","risk":3,"requestId":"01a23ae0-107a-76e7-b6d3-ccf4efece51b","signals":["l1.tls.browser_match:-0.49"]},{"phase":"request","action":"DECEIVE","outcome":"decoy","risk":45.8,"requestId":"01a23ae0-1c08-7f17-9927-fec0a37b3135","signals":["l8.honeypot.hit:4","l7.token.clearance:-2","l2.headers.order_mismatch:1.8","l1.tls.browser_match:-0.49","l1.asn.residential:-0.48"]}]
+[deception] check: honeypot hit raises a honeypot signal and the next request is vetoed to the decoy: {"ok":true,"detail":{"anchors":1,"signal":true,"next":"decoy"}}
+[deception] ERROR: ReferenceError: ua is not defined
+    at steps.deception (file:///<repo>/scripts/m3-e2e.mjs:237:59)
+    at async file:///<repo>/scripts/m3-e2e.mjs:454:11
+
+===== step tracking =====
+[tracking] edge http healthz: true
+[tracking] beacon script: {"status":200,"bytes":10253}
+[tracking] landing URL (click id on the destination only): /landing/e2e-tr-83b4ac?ab_cid=<cid>
+[tracking] check: click id appears on the destination URL: {"ok":true}
+[tracking] check: no edge URL (/__ab/...) carries the click id: {"ok":true,"detail":[]}
+[tracking] metrics delta after the visit: {"beaconOk":0,"cidIssued":1}
+[tracking] check: exactly one beacon was accepted for the click id: {"ok":false}
+[tracking] beacon rejections (metric deltas): {"bad_cid":1,"origin_mismatch":1,"replay":1,"ok":1}
+[tracking] check: forged cid and wrong Origin are rejected, a second beacon for the cid is a replay: {"ok":true}
+[tracking] pixel: {"status":200,"type":"image/gif"}
+[tracking] check: api key created: {"ok":true}
+[tracking] conversions: {"first":202,"repeat":202,"firstBody":{"requestId":"01a23ae0-47a0-7580-b47a-3e0b8ce04c41","conversionId":"order-9a172e"},"forged":422,"forgedCode":"unknown_click_id"}
+[tracking] check: POST /v1/conversions is idempotent and a forged cid gets 422: {"ok":true}
+[tracking] analytics conversions totals: {"clicks":6892,"conversions":2,"value":49.9,"botConversions":0}
+[tracking] ClickHouse conversions rows by source (pixel / postback): postback	1
+pixel	1
+[tracking] check: the pixel and the postback produced conversions rows (postback stored once): {"ok":true,"detail":"postback\t1\npixel\t1"}
+
+===== step honeypot-engines =====

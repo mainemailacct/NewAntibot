@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/puzzle-verify.schema.json",
+  "title": "PuzzleVerify",
+  "description": "POST /__ab/c/puzzle body (architecture 16.1/16.3), application/json, max 16 KB. Response {\"u\": url}. The solution encoding is defined by the puzzle implementation (T-033).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "v",
+    "t",
+    "a"
+  ],
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "t": {
+      "type": "string",
+      "maxLength": 2048,
+      "description": "Puzzle ticket."
+    },
+    "a": {
+      "description": "Answer (number, string or small object, defined by T-033).",
+      "maxLength": 1024,
+      "type": [
+        "number",
+        "string",
+        "object",
+        "array"
+      ]
+    },
+    "ms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 3600000
+    },
+    "l6": {
+      "$ref": "sensor-payload.schema.json#/$defs/behavior"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+.venv/
+.browsers/
+.cache/
+reports/
+node_modules/

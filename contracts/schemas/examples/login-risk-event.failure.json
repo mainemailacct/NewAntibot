@@ -1,0 +1,15 @@
+{
+  "event_id": "0192f3a4-7b1c-7d2e-9a3f-1c2d3e4f5a70",
+  "ts": "2026-11-28T10:21:00Z",
+  "org_id": "9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10",
+  "request_id": "0192f3a4-7b1c-7d2e-9a3f-1c2d3e4f5a71",
+  "user_hash": "5d41402abc4b2a76b9719d911017c592",
+  "ip_hash": "37957bf3207ca9bd9c237df1b0dc09a4",
+  "device_id": "",
+  "ua_hash": "9e107d9d372bb682",
+  "outcome": "failure",
+  "pw_fp_hash": "7d793037a0760186",
+  "risk": 82.5,
+  "flags": ["stuffing", "spray"],
+  "action": "block"
+}

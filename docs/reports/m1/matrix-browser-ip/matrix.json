@@ -1,0 +1,3446 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-11-26T16:28:47.085Z",
+    "runId": "93df74",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 10,
+      "den": 30,
+      "pct": 33.33333333333333
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 60,
+      "pct": 0
+    },
+    "challengePassRate": {
+      "num": 5,
+      "den": 5,
+      "pct": 100
+    }
+  },
+  "records": [
+    {
+      "caseId": "t93df74000",
+      "slug": "t93df74000",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 4.742587317756678,
+        "category": "",
+        "signals": [],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 13385
+    },
+    {
+      "caseId": "t93df74001",
+      "slug": "t93df74001",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4553
+    },
+    {
+      "caseId": "t93df74002",
+      "slug": "t93df74002",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3859
+    },
+    {
+      "caseId": "t93df74003",
+      "slug": "t93df74003",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5090
+    },
+    {
+      "caseId": "t93df74004",
+      "slug": "t93df74004",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5097
+    },
+    {
+      "caseId": "t93df74005",
+      "slug": "t93df74005",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4534
+    },
+    {
+      "caseId": "t93df74006",
+      "slug": "t93df74006",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6016
+    },
+    {
+      "caseId": "t93df74007",
+      "slug": "t93df74007",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4680
+    },
+    {
+      "caseId": "t93df74008",
+      "slug": "t93df74008",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5231
+    },
+    {
+      "caseId": "t93df74009",
+      "slug": "t93df74009",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4707
+    },
+    {
+      "caseId": "t93df7400a",
+      "slug": "t93df7400a",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4811
+    },
+    {
+      "caseId": "t93df7400b",
+      "slug": "t93df7400b",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5068
+    },
+    {
+      "caseId": "t93df7400c",
+      "slug": "t93df7400c",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5295
+    },
+    {
+      "caseId": "t93df7400d",
+      "slug": "t93df7400d",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6749
+    },
+    {
+      "caseId": "t93df7400e",
+      "slug": "t93df7400e",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5953
+    },
+    {
+      "caseId": "t93df7400f",
+      "slug": "t93df7400f",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6922
+    },
+    {
+      "caseId": "t93df7400g",
+      "slug": "t93df7400g",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5439
+    },
+    {
+      "caseId": "t93df7400h",
+      "slug": "t93df7400h",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6150
+    },
+    {
+      "caseId": "t93df7400i",
+      "slug": "t93df7400i",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4479
+    },
+    {
+      "caseId": "t93df7400j",
+      "slug": "t93df7400j",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4214
+    },
+    {
+      "caseId": "t93df7400k",
+      "slug": "t93df7400k",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4936
+    },
+    {
+      "caseId": "t93df7400l",
+      "slug": "t93df7400l",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4611
+    },
+    {
+      "caseId": "t93df7400m",
+      "slug": "t93df7400m",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4478
+    },
+    {
+      "caseId": "t93df7400n",
+      "slug": "t93df7400n",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4467
+    },
+    {
+      "caseId": "t93df7400o",
+      "slug": "t93df7400o",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4983
+    },
+    {
+      "caseId": "t93df7400p",
+      "slug": "t93df7400p",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3523
+    },
+    {
+      "caseId": "t93df7400q",
+      "slug": "t93df7400q",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3820
+    },
+    {
+      "caseId": "t93df7400r",
+      "slug": "t93df7400r",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3718
+    },
+    {
+      "caseId": "t93df7400s",
+      "slug": "t93df7400s",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4269
+    },
+    {
+      "caseId": "t93df7400t",
+      "slug": "t93df7400t",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 10.247703344409736,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4614
+    },
+    {
+      "caseId": "t93df7400u",
+      "slug": "t93df7400u",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3854
+    },
+    {
+      "caseId": "t93df7400v",
+      "slug": "t93df7400v",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3625
+    },
+    {
+      "caseId": "t93df7400w",
+      "slug": "t93df7400w",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3306
+    },
+    {
+      "caseId": "t93df7400x",
+      "slug": "t93df7400x",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3744
+    },
+    {
+      "caseId": "t93df7400y",
+      "slug": "t93df7400y",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5254
+    },
+    {
+      "caseId": "t93df7400z",
+      "slug": "t93df7400z",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4169
+    },
+    {
+      "caseId": "t93df74010",
+      "slug": "t93df74010",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4303
+    },
+    {
+      "caseId": "t93df74011",
+      "slug": "t93df74011",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3287
+    },
+    {
+      "caseId": "t93df74012",
+      "slug": "t93df74012",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3440
+    },
+    {
+      "caseId": "t93df74013",
+      "slug": "t93df74013",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4097
+    },
+    {
+      "caseId": "t93df74014",
+      "slug": "t93df74014",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3758
+    },
+    {
+      "caseId": "t93df74015",
+      "slug": "t93df74015",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4025
+    },
+    {
+      "caseId": "t93df74016",
+      "slug": "t93df74016",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3616
+    },
+    {
+      "caseId": "t93df74017",
+      "slug": "t93df74017",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3482
+    },
+    {
+      "caseId": "t93df74018",
+      "slug": "t93df74018",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3246
+    },
+    {
+      "caseId": "t93df74019",
+      "slug": "t93df74019",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3137
+    },
+    {
+      "caseId": "t93df7401a",
+      "slug": "t93df7401a",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3351
+    },
+    {
+      "caseId": "t93df7401b",
+      "slug": "t93df7401b",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3576
+    },
+    {
+      "caseId": "t93df7401c",
+      "slug": "t93df7401c",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3636
+    },
+    {
+      "caseId": "t93df7401d",
+      "slug": "t93df7401d",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3493
+    },
+    {
+      "caseId": "t93df7401e",
+      "slug": "t93df7401e",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4227
+    },
+    {
+      "caseId": "t93df7401f",
+      "slug": "t93df7401f",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3453
+    },
+    {
+      "caseId": "t93df7401g",
+      "slug": "t93df7401g",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3664
+    },
+    {
+      "caseId": "t93df7401h",
+      "slug": "t93df7401h",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3597
+    },
+    {
+      "caseId": "t93df7401i",
+      "slug": "t93df7401i",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5113
+    },
+    {
+      "caseId": "t93df7401j",
+      "slug": "t93df7401j",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3835
+    },
+    {
+      "caseId": "t93df7401k",
+      "slug": "t93df7401k",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3600
+    },
+    {
+      "caseId": "t93df7401l",
+      "slug": "t93df7401l",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3427
+    },
+    {
+      "caseId": "t93df7401m",
+      "slug": "t93df7401m",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3490
+    },
+    {
+      "caseId": "t93df7401n",
+      "slug": "t93df7401n",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 8.24133181279128,
+        "category": "known_bad",
+        "signals": [
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.8,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.asn.mobile",
+            "points": -0.7200000000000001,
+            "detail": "IP belongs to a mobile network"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3391
+    },
+    {
+      "caseId": "t93df7401o",
+      "slug": "t93df7401o",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4016
+    },
+    {
+      "caseId": "t93df7401p",
+      "slug": "t93df7401p",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3027
+    },
+    {
+      "caseId": "t93df7401q",
+      "slug": "t93df7401q",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3276
+    },
+    {
+      "caseId": "t93df7401r",
+      "slug": "t93df7401r",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3248
+    },
+    {
+      "caseId": "t93df7401s",
+      "slug": "t93df7401s",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2921
+    },
+    {
+      "caseId": "t93df7401t",
+      "slug": "t93df7401t",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2830
+    },
+    {
+      "caseId": "t93df7401u",
+      "slug": "t93df7401u",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3802
+    },
+    {
+      "caseId": "t93df7401v",
+      "slug": "t93df7401v",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3705
+    },
+    {
+      "caseId": "t93df7401w",
+      "slug": "t93df7401w",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4077
+    },
+    {
+      "caseId": "t93df7401x",
+      "slug": "t93df7401x",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "decoy",
+        "action": "DECEIVE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3794
+    },
+    {
+      "caseId": "t93df7401y",
+      "slug": "t93df7401y",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_PASSED",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4175
+    },
+    {
+      "caseId": "t93df7401z",
+      "slug": "t93df7401z",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_PASSED",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3916
+    },
+    {
+      "caseId": "t93df74020",
+      "slug": "t93df74020",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_PASSED",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4438
+    },
+    {
+      "caseId": "t93df74021",
+      "slug": "t93df74021",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_PASSED",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3849
+    },
+    {
+      "caseId": "t93df74022",
+      "slug": "t93df74022",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_PASSED",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4086
+    },
+    {
+      "caseId": "t93df74023",
+      "slug": "t93df74023",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3041
+    },
+    {
+      "caseId": "t93df74024",
+      "slug": "t93df74024",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3755
+    },
+    {
+      "caseId": "t93df74025",
+      "slug": "t93df74025",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3315
+    },
+    {
+      "caseId": "t93df74026",
+      "slug": "t93df74026",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4021
+    },
+    {
+      "caseId": "t93df74027",
+      "slug": "t93df74027",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3578
+    },
+    {
+      "caseId": "t93df74028",
+      "slug": "t93df74028",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4221
+    },
+    {
+      "caseId": "t93df74029",
+      "slug": "t93df74029",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3595
+    },
+    {
+      "caseId": "t93df7402a",
+      "slug": "t93df7402a",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3630
+    },
+    {
+      "caseId": "t93df7402b",
+      "slug": "t93df7402b",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2871
+    },
+    {
+      "caseId": "t93df7402c",
+      "slug": "t93df7402c",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3836
+    },
+    {
+      "caseId": "t93df7402d",
+      "slug": "t93df7402d",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3596
+    },
+    {
+      "caseId": "t93df7402e",
+      "slug": "t93df7402e",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3572
+    },
+    {
+      "caseId": "t93df7402f",
+      "slug": "t93df7402f",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3602
+    },
+    {
+      "caseId": "t93df7402g",
+      "slug": "t93df7402g",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3700
+    },
+    {
+      "caseId": "t93df7402h",
+      "slug": "t93df7402h",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 62.48064744684292,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.4615384615384612,
+            "detail": "IP belongs to a datacenter network (AS396982)"
+          },
+          {
+            "id": "l1.ip.flagged",
+            "points": 1.5384615384615383,
+            "detail": "IP was previously flagged as a bot"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3103
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 32 max VUs, 1m30s max duration (incl. graceful stop):
+              * sensor: 32 looping VUs for 1m0s (gracefulStop: 30s)
+
+
+running (0m01.0s), 32/32 VUs, 726 complete and 0 interrupted iterations
+sensor   [   2% ] 32 VUs  0m01.0s/1m0s
+
+running (0m02.0s), 32/32 VUs, 1465 complete and 0 interrupted iterations
+sensor   [   3% ] 32 VUs  0m02.0s/1m0s
+
+running (0m03.0s), 32/32 VUs, 2246 complete and 0 interrupted iterations
+sensor   [   5% ] 32 VUs  0m03.0s/1m0s
+
+running (0m04.0s), 32/32 VUs, 3017 complete and 0 interrupted iterations
+sensor   [   7% ] 32 VUs  0m04.0s/1m0s
+
+running (0m05.0s), 32/32 VUs, 3695 complete and 0 interrupted iterations
+sensor   [   8% ] 32 VUs  0m05.0s/1m0s
+
+running (0m06.0s), 32/32 VUs, 4171 complete and 0 interrupted iterations
+sensor   [  10% ] 32 VUs  0m06.0s/1m0s
+
+running (0m07.0s), 32/32 VUs, 4682 complete and 0 interrupted iterations
+sensor   [  12% ] 32 VUs  0m07.0s/1m0s
+
+running (0m08.0s), 32/32 VUs, 5167 complete and 0 interrupted iterations
+sensor   [  13% ] 32 VUs  0m08.0s/1m0s
+
+running (0m09.0s), 32/32 VUs, 5696 complete and 0 interrupted iterations
+sensor   [  15% ] 32 VUs  0m09.0s/1m0s
+
+running (0m10.0s), 32/32 VUs, 6236 complete and 0 interrupted iterations
+sensor   [  17% ] 32 VUs  0m10.0s/1m0s
+
+running (0m11.0s), 32/32 VUs, 6762 complete and 0 interrupted iterations
+sensor   [  18% ] 32 VUs  0m11.0s/1m0s
+
+running (0m12.0s), 32/32 VUs, 7262 complete and 0 interrupted iterations
+sensor   [  20% ] 32 VUs  0m12.0s/1m0s
+
+running (0m13.0s), 32/32 VUs, 7730 complete and 0 interrupted iterations
+sensor   [  22% ] 32 VUs  0m13.0s/1m0s
+
+running (0m14.0s), 32/32 VUs, 8301 complete and 0 interrupted iterations
+sensor   [  23% ] 32 VUs  0m14.0s/1m0s
+
+running (0m15.0s), 32/32 VUs, 8850 complete and 0 interrupted iterations
+sensor   [  25% ] 32 VUs  0m15.0s/1m0s
+
+running (0m16.0s), 32/32 VUs, 9352 complete and 0 interrupted iterations
+sensor   [  27% ] 32 VUs  0m16.0s/1m0s
+
+running (0m17.0s), 32/32 VUs, 9888 complete and 0 interrupted iterations
+sensor   [  28% ] 32 VUs  0m17.0s/1m0s
+
+running (0m18.0s), 32/32 VUs, 10438 complete and 0 interrupted iterations
+sensor   [  30% ] 32 VUs  0m18.0s/1m0s
+
+running (0m19.0s), 32/32 VUs, 10986 complete and 0 interrupted iterations
+sensor   [  32% ] 32 VUs  0m19.0s/1m0s
+
+running (0m20.0s), 32/32 VUs, 11507 complete and 0 interrupted iterations
+sensor   [  33% ] 32 VUs  0m20.0s/1m0s
+
+running (0m21.0s), 32/32 VUs, 11999 complete and 0 interrupted iterations
+sensor   [  35% ] 32 VUs  0m21.0s/1m0s
+
+running (0m22.0s), 32/32 VUs, 12561 complete and 0 interrupted iterations
+sensor   [  37% ] 32 VUs  0m22.0s/1m0s
+
+running (0m23.0s), 32/32 VUs, 13098 complete and 0 interrupted iterations
+sensor   [  38% ] 32 VUs  0m23.0s/1m0s
+
+running (0m24.0s), 32/32 VUs, 13700 complete and 0 interrupted iterations
+sensor   [  40% ] 32 VUs  0m24.0s/1m0s
+
+running (0m25.0s), 32/32 VUs, 14252 complete and 0 interrupted iterations
+sensor   [  42% ] 32 VUs  0m25.0s/1m0s
+
+running (0m26.0s), 32/32 VUs, 14762 complete and 0 interrupted iterations
+sensor   [  43% ] 32 VUs  0m26.0s/1m0s
+
+running (0m27.0s), 32/32 VUs, 15218 complete and 0 interrupted iterations
+sensor   [  45% ] 32 VUs  0m27.0s/1m0s
+
+running (0m28.0s), 32/32 VUs, 15769 complete and 0 interrupted iterations
+sensor   [  47% ] 32 VUs  0m28.0s/1m0s
+
+running (0m29.0s), 32/32 VUs, 16343 complete and 0 interrupted iterations
+sensor   [  48% ] 32 VUs  0m29.0s/1m0s
+
+running (0m30.0s), 32/32 VUs, 16881 complete and 0 interrupted iterations
+sensor   [  50% ] 32 VUs  0m30.0s/1m0s
+
+running (0m31.0s), 32/32 VUs, 17412 complete and 0 interrupted iterations
+sensor   [  52% ] 32 VUs  0m31.0s/1m0s
+
+running (0m32.0s), 32/32 VUs, 17984 complete and 0 interrupted iterations
+sensor   [  53% ] 32 VUs  0m32.0s/1m0s
+
+running (0m33.0s), 32/32 VUs, 18520 complete and 0 interrupted iterations
+sensor   [  55% ] 32 VUs  0m33.0s/1m0s
+
+running (0m34.0s), 32/32 VUs, 18994 complete and 0 interrupted iterations
+sensor   [  57% ] 32 VUs  0m34.0s/1m0s
+
+running (0m35.0s), 32/32 VUs, 19544 complete and 0 interrupted iterations
+sensor   [  58% ] 32 VUs  0m35.0s/1m0s
+
+running (0m36.0s), 32/32 VUs, 20118 complete and 0 interrupted iterations
+sensor   [  60% ] 32 VUs  0m36.0s/1m0s
+
+running (0m37.0s), 32/32 VUs, 20683 complete and 0 interrupted iterations
+sensor   [  62% ] 32 VUs  0m37.0s/1m0s
+
+running (0m38.0s), 32/32 VUs, 21237 complete and 0 interrupted iterations
+sensor   [  63% ] 32 VUs  0m38.0s/1m0s
+
+running (0m39.0s), 32/32 VUs, 21821 complete and 0 interrupted iterations
+sensor   [  65% ] 32 VUs  0m39.0s/1m0s
+
+running (0m40.0s), 32/32 VUs, 22359 complete and 0 interrupted iterations
+sensor   [  67% ] 32 VUs  0m40.0s/1m0s
+
+running (0m41.0s), 32/32 VUs, 22887 complete and 0 interrupted iterations
+sensor   [  68% ] 32 VUs  0m41.0s/1m0s
+
+running (0m42.0s), 32/32 VUs, 23437 complete and 0 interrupted iterations
+sensor   [  70% ] 32 VUs  0m42.0s/1m0s
+
+running (0m43.0s), 32/32 VUs, 23999 complete and 0 interrupted iterations
+sensor   [  72% ] 32 VUs  0m43.0s/1m0s
+
+running (0m44.0s), 32/32 VUs, 24542 complete and 0 interrupted iterations
+sensor   [  73% ] 32 VUs  0m44.0s/1m0s
+
+running (0m45.0s), 32/32 VUs, 25128 complete and 0 interrupted iterations
+sensor   [  75% ] 32 VUs  0m45.0s/1m0s
+
+running (0m46.0s), 32/32 VUs, 25695 complete and 0 interrupted iterations
+sensor   [  77% ] 32 VUs  0m46.0s/1m0s
+
+running (0m47.0s), 32/32 VUs, 26222 complete and 0 interrupted iterations
+sensor   [  78% ] 32 VUs  0m47.0s/1m0s
+
+running (0m48.0s), 32/32 VUs, 26703 complete and 0 interrupted iterations
+sensor   [  80% ] 32 VUs  0m48.0s/1m0s
+
+running (0m49.0s), 32/32 VUs, 27227 complete and 0 interrupted iterations
+sensor   [  82% ] 32 VUs  0m49.0s/1m0s
+
+running (0m50.0s), 32/32 VUs, 27751 complete and 0 interrupted iterations
+sensor   [  83% ] 32 VUs  0m50.0s/1m0s
+
+running (0m51.0s), 32/32 VUs, 28293 complete and 0 interrupted iterations
+sensor   [  85% ] 32 VUs  0m51.0s/1m0s
+
+running (0m52.0s), 32/32 VUs, 28816 complete and 0 interrupted iterations
+sensor   [  87% ] 32 VUs  0m52.0s/1m0s
+
+running (0m53.0s), 32/32 VUs, 29393 complete and 0 interrupted iterations
+sensor   [  88% ] 32 VUs  0m53.0s/1m0s
+
+running (0m54.0s), 32/32 VUs, 29818 complete and 0 interrupted iterations
+sensor   [  90% ] 32 VUs  0m54.0s/1m0s
+
+running (0m55.0s), 32/32 VUs, 30223 complete and 0 interrupted iterations
+sensor   [  92% ] 32 VUs  0m55.0s/1m0s
+
+running (0m56.0s), 32/32 VUs, 30728 complete and 0 interrupted iterations
+sensor   [  93% ] 32 VUs  0m56.0s/1m0s
+
+running (0m57.0s), 32/32 VUs, 31264 complete and 0 interrupted iterations
+sensor   [  95% ] 32 VUs  0m57.0s/1m0s
+
+running (0m58.0s), 32/32 VUs, 31799 complete and 0 interrupted iterations
+sensor   [  97% ] 32 VUs  0m58.0s/1m0s
+
+running (0m59.0s), 32/32 VUs, 32351 complete and 0 interrupted iterations
+sensor   [  98% ] 32 VUs  0m59.0s/1m0s
+
+running (1m00.0s), 32/32 VUs, 32940 complete and 0 interrupted iterations
+sensor   [ 100% ] 32 VUs  1m00.0s/1m0s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 32972   549.055347/s
+    checks_succeeded...: 100.00% 32972 out of 32972
+    checks_failed......: 0.00%   0 out of 32972
+
+    ✓ collect answered
+
+    CUSTOM
+    ab_collect_ok..................: 32972 549.055347/s
+
+    HTTP
+    http_req_duration..............: avg=26.39ms min=1.4ms  med=14.43ms max=119.05ms p(90)=57.31ms p(95)=61.56ms 
+      { expected_response:true }...: avg=26.39ms min=1.4ms  med=14.43ms max=119.05ms p(90)=57.31ms p(95)=61.56ms 
+    http_req_failed................: 0.00% 0 out of 69185
+    http_reqs......................: 69185 1152.080376/s
+
+    EXECUTION
+    iteration_duration.............: avg=58.19ms min=4.17ms med=62.52ms max=176.48ms p(90)=85.22ms p(95)=101.61ms
+    iterations.....................: 32972 549.055347/s
+    vus............................: 32    min=32         max=32
+    vus_max........................: 32    min=32         max=32
+
+    NETWORK
+    data_received..................: 78 MB 1.3 MB/s
+    data_sent......................: 84 MB 1.4 MB/s
+
+
+
+
+running (1m00.1s), 00/32 VUs, 32972 complete and 0 interrupted iterations
+sensor ✓ [ 100% ] 32 VUs  1m0s

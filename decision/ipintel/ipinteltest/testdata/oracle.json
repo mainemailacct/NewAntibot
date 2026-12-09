@@ -1,0 +1,1 @@
+{"last_updated_timestamp":"2026-11-01T00:00:00","regions":[{"region":"us-phoenix-1","cidrs":[{"cidr":"129.146.0.0/16","tags":["OCI"]},{"cidr":"129.147.0.0/16","tags":["OCI"]}]}]}

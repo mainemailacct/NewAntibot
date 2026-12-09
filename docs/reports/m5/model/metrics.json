@@ -1,0 +1,212 @@
+{
+ "testRows": 618,
+ "testLabels": {
+  "bot": 215,
+  "human": 403
+ },
+ "model": {
+  "rocAuc": 0.8607594206243869,
+  "prAuc": 0.8569233405096582,
+  "recallAtHumanFp1pct": 0.7209302325581395
+ },
+ "ruleScore": {
+  "rocAuc": 0.7369207686537019,
+  "prAuc": 0.6804202928910044,
+  "recallAtHumanFp1pct": 0.2186046511627907
+ },
+ "thresholds": {
+  "strict": {
+   "thresholds": {
+    "challenge": 30.0,
+    "bot": 60.0
+   },
+   "model": {
+    "challenge": {
+     "humanFpRate": 1.0,
+     "botRecall": 1.0
+    },
+    "bot": {
+     "humanFpRate": 0.8784119106699751,
+     "botRecall": 1.0
+    }
+   },
+   "ruleScore": {
+    "challenge": {
+     "humanFpRate": 0.3052109181141439,
+     "botRecall": 0.6139534883720931
+    },
+    "bot": {
+     "humanFpRate": 0.022332506203473945,
+     "botRecall": 0.3302325581395349
+    }
+   }
+  },
+  "balanced": {
+   "thresholds": {
+    "challenge": 45.0,
+    "bot": 80.0
+   },
+   "model": {
+    "challenge": {
+     "humanFpRate": 1.0,
+     "botRecall": 1.0
+    },
+    "bot": {
+     "humanFpRate": 0.8759305210918115,
+     "botRecall": 1.0
+    }
+   },
+   "ruleScore": {
+    "challenge": {
+     "humanFpRate": 0.11910669975186104,
+     "botRecall": 0.413953488372093
+    },
+    "bot": {
+     "humanFpRate": 0.0,
+     "botRecall": 0.17209302325581396
+    }
+   }
+  },
+  "permissive": {
+   "thresholds": {
+    "challenge": 70.0,
+    "bot": 92.0
+   },
+   "model": {
+    "challenge": {
+     "humanFpRate": 0.8759305210918115,
+     "botRecall": 1.0
+    },
+    "bot": {
+     "humanFpRate": 0.8759305210918115,
+     "botRecall": 1.0
+    }
+   },
+   "ruleScore": {
+    "challenge": {
+     "humanFpRate": 0.004962779156327543,
+     "botRecall": 0.2186046511627907
+    },
+    "bot": {
+     "humanFpRate": 0.0,
+     "botRecall": 0.12558139534883722
+    }
+   }
+  }
+ },
+ "perCategoryRecall": {
+  "automation_tool": {
+   "count": 52,
+   "model": 1.0,
+   "ruleScore": 1.0
+  },
+  "click_farm": {
+   "count": 2,
+   "model": 1.0,
+   "ruleScore": 0.0
+  },
+  "headless": {
+   "count": 53,
+   "model": 1.0,
+   "ruleScore": 0.18867924528301888
+  },
+  "none": {
+   "count": 30,
+   "model": 1.0,
+   "ruleScore": 0.0
+  },
+  "unknown_bot": {
+   "count": 78,
+   "model": 1.0,
+   "ruleScore": 0.34615384615384615
+  }
+ },
+ "calibration": {
+  "bins": [
+   {
+    "bin": "0.0-0.1",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.1-0.2",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.2-0.3",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.3-0.4",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.4-0.5",
+    "count": 49,
+    "meanPredicted": 0.49346426129341125,
+    "observedBotRate": 0.0
+   },
+   {
+    "bin": "0.5-0.6",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.6-0.7",
+    "count": 1,
+    "meanPredicted": 0.6749899387359619,
+    "observedBotRate": 0.0
+   },
+   {
+    "bin": "0.7-0.8",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.8-0.9",
+    "count": 0,
+    "meanPredicted": null,
+    "observedBotRate": null
+   },
+   {
+    "bin": "0.9-1.0",
+    "count": 568,
+    "meanPredicted": 0.9956686763276517,
+    "observedBotRate": 0.3785211267605634
+   }
+  ],
+  "ece": 0.6074345419032674
+ },
+ "featureImportanceGain": {
+  "l1.tls.plaintext": 1342.894775390625,
+  "l1.asn.mobile": 408.2095642089844,
+  "l2.headers.order_mismatch": 220.1053466796875,
+  "l3.auto.webdriver": 179.71771240234375,
+  "l6.click.centered": 162.9473876953125,
+  "l2.ua.automation_tool": 145.05833435058594,
+  "l1.tls.automation_lib": 92.4061050415039,
+  "l1.tls.browser_match": 91.12232208251953,
+  "l1.asn.residential": 77.97991943359375,
+  "l1.ip.flagged": 56.12492370605469,
+  "l3.auto.cdp": 50.06427764892578,
+  "l4.device.bad_history": 40.66145324707031,
+  "l1.asn.datacenter": 34.250244140625,
+  "l6.drag.robotic": 31.782495498657227,
+  "l2.h2.fingerprint_mismatch": 22.690628051757812,
+  "l1.tls.ua_mismatch": 3.466571807861328,
+  "l6.events.untrusted": 2.105144500732422
+ },
+ "deployable": false,
+ "notDeployableReasons": [
+  "human FP rate at balanced challenge threshold 100.00% > 1%"
+ ]
+}

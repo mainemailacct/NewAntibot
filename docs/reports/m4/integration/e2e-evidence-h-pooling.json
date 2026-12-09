@@ -1,0 +1,93 @@
+{
+  "startedAt": "2026-12-03T14:27:09.265Z",
+  "edge": "https://127.0.0.1:48443",
+  "steps": {
+    "setup": {
+      "org": "01a23bd7..."
+    },
+    "h3": {
+      "Alt-Svc on the TCP response": "h3=\":48443\"; ma=86400",
+      "check: Alt-Svc advertises h3 on TCP": {
+        "ok": true
+      },
+      "quic-go client response proto": "HTTP/3.0 <!d",
+      "quic-go decisions": [
+        {
+          "transport": "h3",
+          "action": "ALLOW",
+          "risk": 23.1,
+          "signals": [
+            "l1.quic.library"
+          ]
+        }
+      ],
+      "check: quic-go request: transport=h3 in the dev decisions": {
+        "ok": true
+      },
+      "check: quic-go request carries l1.quic.library": {
+        "ok": true
+      },
+      "Chromium response protocols seen by CDP": [],
+      "Chromium decisions": [],
+      "check: forced-QUIC headless Chromium reached the edge over h3 (CDP protocol h3 and transport=h3 decisions)": {
+        "ok": false
+      },
+      "check: ab_edge_requests_total{transport=h3} grew": {
+        "ok": false
+      }
+    },
+    "pooling": {
+      "PATCH /org contribute (org A)": {
+        "status": 200,
+        "body": {
+          "id": "01a23bd7-4cd2-7537-abf7-e78dc20edf5d",
+          "name": "Demo Org",
+          "pooling": "contribute"
+        }
+      },
+      "check: org A is set to contribute through the API": {
+        "ok": true
+      },
+      "ab:orgcfg:pool:<orgA>": "contribute",
+      "consumer before any report": {
+        "sig": null,
+        "risk": 98.92282699548585
+      },
+      "after contributor A flagged the IP": {
+        "sig": null,
+        "risk": 98.92282699548585
+      },
+      "after contributor B flagged the IP": {
+        "sig": null,
+        "risk": 98.92282699548585
+      },
+      "pool keys (no raw ip / hashes of org ids)": {
+        "keys": [
+          "ab:pool:ip:<poolId>",
+          "ab:pool:rl:4HuzDTX45JW:<poolId>",
+          "ab:pool:rl:dIeEAsWlWYc:<poolId>"
+        ],
+        "members": [
+          "4HuzDTX45JW",
+          "dIeEAsWlWYc"
+        ]
+      },
+      "check: org C sees nothing before the threshold": {
+        "ok": true
+      },
+      "check: org C sees l8.pool.flagged once two other orgs flagged the device (threshold AB_POOL_MIN_ORGS)": {
+        "ok": false,
+        "detail": null
+      },
+      "check: the pool holds hashed ids only": {
+        "ok": true
+      }
+    }
+  },
+  "failed": [
+    "h3: forced-QUIC headless Chromium reached the edge over h3 (CDP protocol h3 and transport=h3 decisions)",
+    "h3: ab_edge_requests_total{transport=h3} grew",
+    "pooling: org C sees l8.pool.flagged once two other orgs flagged the device (threshold AB_POOL_MIN_ORGS)"
+  ],
+  "finishedAt": "2026-12-03T14:27:32.702Z"
+}

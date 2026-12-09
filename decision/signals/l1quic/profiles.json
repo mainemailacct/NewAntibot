@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "chromium-159-headless-win",
+      "name": "Chromium 159 (headless shell)",
+      "kind": "browser",
+      "family": "chromium",
+      "ja4q": ["q13d0311h3_55b375c5d22e_653d80c3fe9d"],
+      "qtp": ["a953f7839525"],
+      "version": "159.0.8154.6",
+      "source": "Captured 2026-12-01 with Playwright 1.65 bundled Chromium (chrome-headless-shell, headless: true) 159.0.8154.6 on Windows 11, QUIC forced with --origin-to-force-quic-on to edge/internal/quic/cmd/qcapture; three fresh launches gave identical values (Chromium randomises transport-parameter order, hence the sorted-ID hash)."
+    },
+    {
+      "id": "edge-157-headless-win",
+      "name": "Microsoft Edge 157 (headless)",
+      "kind": "browser",
+      "family": "chromium",
+      "ja4q": ["q13d0311h3_55b375c5d22e_653d80c3fe9d"],
+      "qtp": ["a953f7839525"],
+      "version": "157.0.4341.46",
+      "source": "Captured 2026-12-01 with Playwright channel msedge (headless: true), Edge 157.0.4341.46 on Windows 11, same procedure as the Chromium entry; identical to Chromium because both use the Chromium QUIC stack (quiche + BoringSSL)."
+    },
+    {
+      "id": "firefox-159-win",
+      "name": "Firefox 159",
+      "kind": "browser",
+      "family": "firefox",
+      "ja4q": ["q13d0315h3_55b375c5d22e_dc5437974b47"],
+      "qtp": ["d6724ec3b9e9"],
+      "version": "159.0",
+      "source": "Captured 2026-12-01 from the client Initial packet of Playwright 1.65 headless Firefox 159.0 on Windows 11 (headless: true, network.http.http3.enable and alt-svc-mapping-for-testing prefs); Firefox rejected the endpoint's self-signed certificate and fell back to HTTP/2, which does not change the Initial. Stable over three launches."
+    },
+    {
+      "id": "quic-go-0.66-client",
+      "name": "quic-go 0.66 HTTP/3 client",
+      "kind": "library",
+      "family": "quic-go",
+      "ja4q": ["q13d0313h3_55b375c5d22e_f902b76752af"],
+      "qtp": ["e391fc8a1755"],
+      "version": "0.66.0",
+      "source": "Captured 2026-12-01 with github.com/quic-go/quic-go v0.66.0 http3.Transport (edge/internal/quic/cmd/qlib) built with Go 1.26 on Windows 11. The ClientHello comes from Go crypto/tls, so other quic-go versions share it; transport parameters follow quic.Config defaults and change when an application tunes them."
+    },
+    {
+      "id": "aioquic-1.9.2-client",
+      "name": "aioquic 1.9.2 client",
+      "kind": "library",
+      "family": "aioquic",
+      "ja4q": ["q13d0307h3_55b375c5d22e_1cecd519fee8"],
+      "qtp": ["7d0883651326"],
+      "version": "1.9.2",
+      "source": "Captured 2026-12-01 with aioquic 1.9.2 on Python 3.12.7 (venv; edge/internal/quic/cmd/qcapture/aioquic_client.py) against the local qcapture endpoint."
+    }
+  ]
+}

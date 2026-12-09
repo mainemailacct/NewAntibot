@@ -1,0 +1,43 @@
+{
+  "label": "curl-http2",
+  "client": "curl/8.23.0",
+  "captured_at": "2026-11-24T18:45:47Z",
+  "alpn": "h2",
+  "tls_version": 772,
+  "frames": [
+    {
+      "type": 4,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAMAAABkAAQAAQAAAAIAAAAA"
+    },
+    {
+      "type": 8,
+      "flags": 0,
+      "stream": 0,
+      "payload": "Pn8AAQ=="
+    },
+    {
+      "type": 1,
+      "flags": 5,
+      "stream": 1,
+      "payload": "godBk5zoSvIcnUti5qklsqHRcbfacB8EiGCW2ULTpTWLeogltlDDy4mVwVMDKi8q"
+    }
+  ],
+  "pseudo_order": [
+    ":method",
+    ":scheme",
+    ":authority",
+    ":path"
+  ],
+  "headers": [
+    {
+      "name": "user-agent",
+      "value": "curl/8.23.0"
+    },
+    {
+      "name": "accept",
+      "value": "*/*"
+    }
+  ]
+}

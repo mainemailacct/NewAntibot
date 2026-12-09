@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/link-config.schema.json",
+  "title": "LinkConfig",
+  "description": "Link configuration published by the API to Redis key ab:link:{host}:{slug} and read by the edge.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["v", "id", "orgId", "host", "slug", "destinationUrl", "status", "protection", "paramMode", "updatedAt"],
+  "properties": {
+    "v": { "const": 1 },
+    "id": { "type": "string", "minLength": 1 },
+    "orgId": { "type": "string", "minLength": 1 },
+    "host": { "type": "string", "minLength": 1, "description": "Lowercased host, or \"_default\" for the shared default domain." },
+    "slug": { "type": "string", "minLength": 1 },
+    "destinationUrl": { "type": "string", "format": "uri" },
+    "status": { "enum": ["active", "paused", "disabled", "disabled_abuse"] },
+    "protection": { "$ref": "#/$defs/protection" },
+    "targeting": { "type": ["array", "null"], "items": { "$ref": "#/$defs/targetingRule" } },
+    "geoFence": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/geoFence" }] },
+    "expiresAt": { "type": ["string", "null"], "format": "date-time" },
+    "clickCap": { "type": ["integer", "null"], "minimum": 1 },
+    "paramMode": { "enum": ["destination_wins", "incoming_wins", "drop_incoming"] },
+    "appendParams": { "type": ["object", "null"], "additionalProperties": { "type": "string" } },
+    "fallbackUrl": { "type": ["string", "null"], "format": "uri" },
+    "orgDefaultDecoyUrl": { "type": ["string", "null"], "format": "uri" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "tracking": {
+      "type": "object", "additionalProperties": false,
+      "description": "Click id and landing beacon (architecture 16.6). When clickId or beacon is on, destination redirects carry <clickIdParam>=<cid>.",
+      "properties": {
+        "clickId": { "type": "boolean" },
+        "clickIdParam": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]{0,31}$", "default": "ab_cid" },
+        "beacon": { "type": "boolean" }
+      }
+    },
+    "canary": { "type": "boolean", "description": "Canary link (architecture 16.4): meant to be hidden on the operator's site; any request-phase click is a bot signal." }
+  },
+  "$defs": {
+    "protection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "challengeType", "botAction"],
+      "properties": {
+        "mode": { "enum": ["strict", "balanced", "permissive"] },
+        "challengeType": { "enum": ["none", "invisible", "pow", "interactive", "captcha"], "description": "Escalation for ambiguous visitors (architecture 16.1, 18.2): none, invisible (M1 token page), pow (proof of work), interactive (PoW then puzzle; needs AB_INTERACTIVE_ENABLED=1, never in permissive), captcha (the org's external CAPTCHA provider; pow without a provider, invisible in permissive). New links default to pow (strict/balanced) or invisible (permissive)." },
+        "botAction": { "enum": ["decoy", "tarpit", "block", "notfound"] },
+        "decoyUrl": { "type": ["string", "null"], "format": "uri" },
+        "sensor": { "enum": ["auto", "always", "adaptive", "off"], "description": "Sensor page mode (default auto: strict/balanced -> always, permissive -> adaptive; challengeType none forces off)." },
+        "overrides": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "weights": { "type": "object", "additionalProperties": { "type": "number", "minimum": -5, "maximum": 5 }, "description": "Signal ID -> weight." },
+            "disabled": { "type": "array", "items": { "type": "string" }, "description": "Signal IDs to disable." }
+          }
+        }
+      }
+    },
+    "targetingRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "priority", "match", "destinationUrl"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "priority": { "type": "integer" },
+        "match": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "countries": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } },
+            "devices": { "type": "array", "items": { "enum": ["mobile", "tablet", "desktop", "bot", "unknown"] } },
+            "os": { "type": "array", "items": { "enum": ["ios", "android", "windows", "macos", "linux", "chromeos", "other"] } }
+          }
+        },
+        "destinationUrl": { "type": "string", "format": "uri" }
+      }
+    },
+    "geoFence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "countries"],
+      "properties": {
+        "mode": { "enum": ["allow", "deny"] },
+        "countries": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } }
+      }
+    }
+  }
+}

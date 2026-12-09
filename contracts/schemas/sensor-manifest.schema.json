@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/sensor-manifest.schema.json",
+  "title": "SensorManifest",
+  "description": "sensor/dist/manifest.json. schemaVersion 1 = single bundle (M2); 2 = polymorphic variants + beacon + challenge scripts (architecture 16.3). A v2 manifest without variants behaves as v1.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "buildId",
+    "file",
+    "sri",
+    "schemaVersion",
+    "createdAt"
+  ],
+  "properties": {
+    "buildId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "file": {
+      "type": "string"
+    },
+    "sri": {
+      "type": "string",
+      "pattern": "^sha(256|384|512)-"
+    },
+    "schemaVersion": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "createdAt": {
+      "type": "string"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4095
+          },
+          "file": {
+            "type": "string"
+          },
+          "sri": {
+            "type": "string",
+            "pattern": "^sha(256|384|512)-"
+          }
+        },
+        "required": [
+          "id",
+          "file",
+          "sri"
+        ]
+      }
+    },
+    "beacon": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "sri": {
+          "type": "string",
+          "pattern": "^sha(256|384|512)-"
+        }
+      },
+      "required": [
+        "file",
+        "sri"
+      ]
+    },
+    "challenge": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "sri": {
+          "type": "string",
+          "pattern": "^sha(256|384|512)-"
+        },
+        "worker": {
+          "type": "string"
+        },
+        "workerSri": {
+          "type": "string",
+          "pattern": "^sha(256|384|512)-"
+        }
+      },
+      "required": [
+        "file",
+        "sri",
+        "worker",
+        "workerSri"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Local destination blocklist: one domain per line, `#` starts a comment.
+# A listed domain also blocks all of its subdomains.
+# Test entries (reserved .invalid TLD, never resolvable):
+blocked.invalid
+phishing-test.antibot.invalid
+malware-test.antibot.invalid

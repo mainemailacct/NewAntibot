@@ -1,0 +1,30 @@
+{
+  "captured": "2026-11-24",
+  "tool": "internal/capturetool/main.go (Go TLS server; first ClientHello per label saved)",
+  "clients": [
+    {"file": "go-nethttp.bin", "client": "Go net/http (go1.26)", "os": "Windows 11", "expect_family": "automation:go"},
+    {"file": "curl-schannel-win.bin", "client": "curl.exe 8.19.0 (Schannel)", "os": "Windows 11", "expect_family": "automation:curl-schannel"},
+    {"file": "curl-openssl-linux.bin", "client": "curl 8.23.0 (OpenSSL 3.5.9, docker curlimages/curl)", "os": "Linux musl", "expect_family": "automation:curl-openssl"},
+    {"file": "node-undici-fetch.bin", "client": "Node v26.7.0 global fetch (undici)", "os": "Windows 11", "expect_family": "automation:node"},
+    {"file": "node-https.bin", "client": "Node v26.7.0 https.get", "os": "Windows 11", "expect_family": "automation:node"},
+    {"file": "python-requests.bin", "client": "Python 3.12 requests 2.34.2 (OpenSSL 3.0.15)", "os": "Windows 11", "expect_family": "automation:python"},
+    {"file": "python-urllib.bin", "client": "Python 3.12 urllib.request (OpenSSL 3.0.15)", "os": "Windows 11", "expect_family": "automation:python"},
+    {"file": "java-httpsurlconnection.bin", "client": "Java 21.0.13 HttpsURLConnection (docker eclipse-temurin:21-jdk)", "os": "Linux", "expect_family": "automation:java"},
+    {"file": "gnu-wget.bin", "client": "GNU Wget 1.24.5 (alpine 3.20, OpenSSL)", "os": "Linux musl", "expect_family": "automation:wget"},
+    {"file": "busybox-wget.bin", "client": "BusyBox wget (alpine 3.20)", "os": "Linux musl", "expect_family": "automation:wget"},
+    {"file": "chromium-playwright-headless.bin", "client": "Playwright Chromium headless-shell 159.0.8154.6", "os": "Windows 11", "expect_family": "chromium"},
+    {"file": "chromium-playwright-headed.bin", "client": "Playwright Chromium 159.0.8154.6 (headed)", "os": "Windows 11", "expect_family": "chromium"},
+    {"file": "firefox-playwright.bin", "client": "Playwright Firefox 159.0", "os": "Windows 11", "expect_family": "firefox"},
+    {"file": "edge-host.bin", "client": "Microsoft Edge 157.0.4341.46 (host install)", "os": "Windows 11", "expect_family": "chromium"}
+  ],
+  "foxio_labelled": [
+    {"file": "../ja4/browsers-x509_54524.bin", "basis": "SNI edge.microsoft.com (Chrome/Edge 2023)", "expect_family": "chromium"},
+    {"file": "../ja4/latest_52938.bin", "basis": "SNI app.slack.com (Chromium/Electron)", "expect_family": "chromium"},
+    {"file": "../ja4/tls-handshake_50122.bin", "basis": "SNI lastpass.com push (Chromium extension, ALPS 0x4469)", "expect_family": "chromium"},
+    {"file": "../ja4/tls-handshake_50123.bin", "basis": "SNI mtalk.google.com (Chrome GCM, GREASE+brotli)", "expect_family": "chromium"},
+    {"file": "../ja4/tls-handshake_50153.bin", "basis": "SNI edge-chat.facebook.com (Chromium)", "expect_family": "chromium"},
+    {"file": "../ja4/tls12_36372.bin", "basis": "SNI contile.services.mozilla.com (Firefox)", "expect_family": "firefox"},
+    {"file": "../ja4/macos_tcp_flags_61311.bin", "basis": "macOS Apple TLS stack (Safari-style cipher order, 3DES tail)", "expect_family": "safari_webkit"},
+    {"file": "../ja4/https3-301-get_62599.bin", "basis": "TLS 1.0 hello with no extensions but SNI (legacy)", "expect_family": "unknown"}
+  ]
+}

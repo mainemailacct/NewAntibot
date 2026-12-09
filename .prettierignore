@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-cli
+.next
+coverage
+data
+package-lock.json
+**/src/openapi.ts
+**/src/generated

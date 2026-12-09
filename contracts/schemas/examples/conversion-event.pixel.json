@@ -1,0 +1,11 @@
+{
+  "event_id": "0192f3a4-7b1c-7d2e-9a3f-1c2d3e4f5a6c",
+  "ts": "2026-11-28T10:15:30.123Z",
+  "org_id": "9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10",
+  "link_id": "7d1f0c52-3a8e-4f6b-9a41-2c5e8b0d1e77",
+  "request_id": "0192f3a4-7b1c-7d2e-9a3f-1c2d3e4f5a6b",
+  "conversion_id": "order-10042",
+  "value": 49.9,
+  "currency": "CHF",
+  "source": "pixel"
+}

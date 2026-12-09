@@ -1,0 +1,316 @@
+# ANTIBOT Helm chart values. Every key is documented in docs/deploy.md.
+# Configuration reaches the containers as environment variables with the same names and meaning as .env.example.
+
+nameOverride: ""
+fullnameOverride: ""
+
+image:
+  pullPolicy: IfNotPresent
+  pullSecrets: [] # [{name: regcred}]
+  # Default tag of every ANTIBOT image; "" = chart appVersion.
+  tag: ""
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Environment (ConfigMap): non-secret AB_* settings; .env.example explains each.
+# ---------------------------------------------------------------------------------------------------------------------
+config:
+  # prod | dev. In prod the edge ignores AB_DEV_* switches, the API refuses AB_AUTH_STUB and no longer auto-migrates
+  # (the migration Job does it).
+  env: prod
+  # The edge's public URL as visitors see it (links, STUN advertisement, sensor).
+  publicBaseUrl: "https://antibot.example.com"
+  defaultHosts: "antibot.example.com"
+  defaultDecoyUrl: "https://example.com/"
+  # Origins allowed on state-changing API requests (the dashboard's public URL).
+  allowedOrigins: "https://dashboard.example.com"
+  # URL the dashboard uses to reach the API; "" = the in-cluster Service.
+  apiUrl: ""
+  # CIDRs of trusted reverse proxies in front of the edge (empty = none; the edge uses the TCP peer address).
+  trustedProxies: ""
+  tarpitMax: "500"
+  decisionCollectorTimeoutMs: "25"
+  decisionSensorTimeoutMs: "50"
+  # 1 = SYN fingerprinting; needs CAP_NET_RAW and host-level capture (not available in a plain pod). Keep 0.
+  tcpFpEnabled: "0"
+  rttEnabled: "0"
+  # Milestone 3
+  powAlg: sha256
+  powShaBits: "17-21"
+  powArgonBits: "3-6"
+  interactiveEnabled: "0"
+  botauthTrusted: ""
+  botauthFetch: "1"
+  decoyGenerated: "1"
+  # Opt-in cloaking: "1" answers VERIFIED crawlers / link-preview bots (Googlebot, Slackbot, ...) with a fixed page
+  # instead of the destination. Humans and unverified bots are unaffected. Keep "0" for the default behaviour.
+  cloakVerifiedAgents: "0"
+  # HTML served to a cloaked agent at status 200 (cloakHtmlFile, a path, wins when readable). Both empty = the unknown-slug 404.
+  cloakHtml: ""
+  cloakHtmlFile: ""
+  # "" = unset (mode default). A comma list of signal IDs changes the escalation floor (unknown IDs stop the edge).
+  escalateOn: ""
+  # "" = unset (prod default "max-age=31536000", dev off). "off" disables; any other value is sent as-is on HTTPS/h3 only.
+  edgeHsts: ""
+  # "" = unset (edge default "1"). "0" serves HTTP/3 without QUIC Initial capture (l1.quic.* signals go silent).
+  quicCapture: ""
+  # "" = unset (edge default "1"). "0" disables the interactive step after a solved PoW on automation evidence (18.3).
+  escalateInteractive: ""
+  hibpEnabled: "1"
+  hibpApiBase: "https://api.pwnedpasswords.com"
+  alertsEnabled: "1"
+  alertsIntervalMs: "60000"
+  alertsTimeoutMs: "5000"
+  alertsRetryBaseMs: "1000"
+  urlhausFeed: "0"
+  platformAdminEmails: ""
+  # Dev-only switches, honoured only with config.env=dev. Never on an internet-facing install.
+  devTrustTestHeaders: "0"
+  devDebug: "0"
+  authStub: "0"
+  # Milestone 4 (T-050..T-053). The names are assumptions, see docs/deploy.md.
+  http3Enabled: "1"
+  http3AltPort: "" # public port advertised in Alt-Svc; "" = edge.service.ports.https
+  acmeEnabled: "0"
+  acmeCa: "" # directory URL; "" = the edge default (Let's Encrypt production)
+  acmeEmail: ""
+  acmeAgree: "0" # must be "1" to enable ACME
+  acmeRatePerMin: ""
+  poolMinOrgs: ""
+  poolMaxPerOrgMin: ""
+  # Any further variables, added to every workload that reads the ConfigMap.
+  extra: {}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Secrets: give values (the chart creates a Secret) or point at an existing Secret that holds the same keys.
+#   Required keys: AB_IP_HASH_KEY AB_TOKEN_KEY AB_SESSION_SECRET AB_DATABASE_URL AB_REDIS_URL AB_NATS_URL
+#                  AB_CLICKHOUSE_URL AB_CLICKHOUSE_PASSWORD
+#   Optional keys: AB_FP_HASH_KEY AB_ACME_STORAGE_KEY AB_POOL_KEY AB_PAT_ISSUERS AB_GSB_API_KEY AB_SEED_PASSWORD
+#                  OTEL_EXPORTER_OTLP_HEADERS
+# ---------------------------------------------------------------------------------------------------------------------
+existingSecret: ""
+secrets:
+  ipHashKey: "" # HMAC key of ipHash; rotating it changes every ipHash
+  tokenKey: "" # signs device cookies and tokens
+  sessionSecret: "" # dashboard/API session cookies
+  fpHashKey: "" # device hash HMAC key (empty = derived from tokenKey)
+  acmeStorageKey: "" # 32+ chars; encrypts certificate private keys in Redis (needed with acmeEnabled)
+  poolKey: "" # HMAC key of the cross-site telemetry pool
+  captchaKey: "" # 32+ chars; encrypts org CAPTCHA provider secrets (empty = external CAPTCHA providers cannot be configured)
+  patIssuers: "" # JSON list of Private Access Token issuers
+  gsbApiKey: ""
+  seedPassword: ""
+  otlpHeaders: "" # e.g. "authorization=Bearer ..."
+
+# External data services (ignored when dev.enabled). URLs may carry credentials, so they live in the Secret.
+externalServices:
+  postgres:
+    url: "" # postgres://user:pass@host:5432/antibot
+  redis:
+    url: "" # redis://:pass@host:6379/0
+  nats:
+    url: "" # nats://host:4222 (JetStream enabled)
+  clickhouse:
+    url: "" # http://host:8123
+    database: antibot
+    user: antibot
+    password: ""
+
+observability:
+  otel:
+    endpoint: "" # OTLP endpoint; empty = tracing off
+    sampleRatio: "0.01"
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Edge
+# ---------------------------------------------------------------------------------------------------------------------
+edge:
+  image:
+    repository: ghcr.io/YOUR-ORG/antibot/edge
+    tag: ""
+  replicas: 2
+  # Container ports (a non-root process cannot bind 443). The same number serves TCP HTTPS and UDP HTTP/3.
+  httpsPort: 8443
+  httpPort: 8088
+  metricsPort: 9100
+  stunPort: 3478
+  service:
+    type: LoadBalancer
+    # Local keeps the client IP (traffic reaches only nodes that run an edge pod).
+    externalTrafficPolicy: Local
+    annotations: {}
+    loadBalancerIP: ""
+    loadBalancerSourceRanges: []
+    healthCheckNodePort: null
+    # Public port numbers.
+    ports:
+      https: 443 # TCP (HTTPS, TLS-ALPN-01) and UDP (HTTP/3)
+      http: 80 # TCP (HTTP-01 challenges, redirects)
+      stun: 3478 # UDP
+    http3: true # also expose UDP on the https port
+    stun: true # expose the STUN responder (AB_EDGE_STUN_ADDR)
+  tls:
+    # kubernetes.io/tls Secret (tls.crt, tls.key) with the default certificate. Required unless dev.enabled
+    # (a self-signed certificate is generated).
+    existingSecret: ""
+  models:
+    # PVC with ML models (AB_MODEL_DIR/<version>/model.json), mounted read-only. "" = an empty directory.
+    existingClaim: ""
+  autoscaling:
+    enabled: true
+    minReplicas: 2
+    maxReplicas: 10
+    targetCPUUtilizationPercentage: 70
+  pdb:
+    enabled: true
+    minAvailable: 1
+  resources:
+    requests: { cpu: 250m, memory: 128Mi }
+    limits: { memory: 512Mi }
+  terminationGracePeriodSeconds: 30
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  podAnnotations: {}
+  podLabels: {}
+  extraEnv: []
+
+# ---------------------------------------------------------------------------------------------------------------------
+# API
+# ---------------------------------------------------------------------------------------------------------------------
+api:
+  image:
+    repository: ghcr.io/YOUR-ORG/antibot/api
+    tag: ""
+  replicas: 2
+  port: 4000
+  service:
+    type: ClusterIP
+    annotations: {}
+  pdb:
+    enabled: true
+    minAvailable: 1
+  # T-053: the API serves /metrics on its own private listener (AB_API_METRICS_ADDR, never the public port); on by default.
+  metrics:
+    scrape: true
+    port: 9465
+    path: /metrics
+  resources:
+    requests: { cpu: 100m, memory: 192Mi }
+    limits: { memory: 512Mi }
+  terminationGracePeriodSeconds: 30
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  podAnnotations: {}
+  podLabels: {}
+  extraEnv: []
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Ingest worker (the api image with the command "ingest")
+# ---------------------------------------------------------------------------------------------------------------------
+ingest:
+  image:
+    repository: "" # "" = the api image
+    tag: ""
+  replicas: 1
+  metricsPort: 9464
+  batchSize: ""
+  flushMs: ""
+  resources:
+    requests: { cpu: 100m, memory: 192Mi }
+    limits: { memory: 512Mi }
+  terminationGracePeriodSeconds: 30
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  podAnnotations: {}
+  podLabels: {}
+  extraEnv: []
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+dashboard:
+  image:
+    repository: ghcr.io/YOUR-ORG/antibot/dashboard
+    tag: ""
+  replicas: 2
+  port: 3000
+  # Images from before M4 baked the API rewrite target (http://api:4000) at build time. For those, enable this ExternalName Service
+  # named "api" so that name resolves to the release's API Service. Current images read AB_API_URL at run time, so it is off by default.
+  apiAlias:
+    enabled: false
+    name: api
+  service:
+    type: ClusterIP
+    annotations: {}
+  pdb:
+    enabled: true
+    minAvailable: 1
+  resources:
+    requests: { cpu: 50m, memory: 128Mi }
+    limits: { memory: 384Mi }
+  terminationGracePeriodSeconds: 30
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  topologySpreadConstraints: []
+  podAnnotations: {}
+  podLabels: {}
+  extraEnv: []
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Migrations: Postgres (drizzle) first, then ClickHouse (one-shot, exactly-once rollup backfill).
+#   hook - pre-install/pre-upgrade Helm hooks (default). On upgrade, ingest is first scaled to 0 (pre-upgrade, weight -20),
+#          the migration Job runs (weight -10), and ingest is scaled back up (post-upgrade/post-rollback, weight 10).
+#   job  - an ordinary Job per revision that runs next to the Deployments. Used automatically with dev.enabled, because the
+#          in-chart databases do not exist yet while pre-install hooks run. The Job retries until the databases answer.
+#   off  - you run `migrate` and `ch-migrate` yourself (docs/deploy.md).
+# ---------------------------------------------------------------------------------------------------------------------
+migration:
+  mode: hook
+  retries: 60 # attempts per step, 3 s apart (waits for the databases)
+  backoffLimit: 1
+  activeDeadlineSeconds: 1800
+  scaleIngest:
+    enabled: true # pause/resume ingest around the ClickHouse step on upgrades (needs a namespaced Role)
+    kubectlImage: registry.k8s.io/kubectl:v1.33.0
+  resources:
+    requests: { cpu: 50m, memory: 128Mi }
+    limits: { memory: 384Mi }
+
+# ---------------------------------------------------------------------------------------------------------------------
+# NetworkPolicies (optional): default-deny ingress for the release's pods plus the flows the platform needs.
+# ---------------------------------------------------------------------------------------------------------------------
+networkPolicy:
+  enabled: false
+  dashboardFrom: [] # NetworkPolicyPeer list; empty = anywhere (e.g. your ingress controller's namespace)
+  metricsFrom: [] # peers allowed to scrape metrics; empty = anywhere in the cluster
+  apiFrom: [] # extra peers on the API port (the dashboard is always allowed)
+
+serviceAccount:
+  create: true
+  name: ""
+  annotations: {}
+
+# Containers run non-root with a read-only root filesystem; writable paths are emptyDirs.
+podSecurityContext:
+  seccompProfile: { type: RuntimeDefault }
+
+# ---------------------------------------------------------------------------------------------------------------------
+# In-chart single-replica databases for smoke tests (kind). NEVER for production: no replication, no backups.
+# ---------------------------------------------------------------------------------------------------------------------
+dev:
+  enabled: false
+  persistence:
+    enabled: false # false = emptyDir
+    size: 1Gi
+    storageClassName: ""
+  images:
+    postgres: postgres:17
+    redis: redis:7-alpine
+    nats: nats:2-alpine
+    clickhouse: clickhouse/clickhouse-server:24.8
+  resources: {}

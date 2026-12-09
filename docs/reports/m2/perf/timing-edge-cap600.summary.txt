@@ -1,0 +1,12 @@
+{"kind":"cold","browser":"edge","slug":"t27b-b95ac987","outcome":"dest","spawnToHit":1878,"pageToRedirect":757,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":2,"sensorMs":611,"dh":"","
+{"kind":"warm","browser":"edge","slug":"t27b-0d58c465","outcome":"dest","spawnToHit":857,"pageToRedirect":742,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":13.2,"sensorMs":627,"dh":"y
+{"kind":"cold","browser":"edge","slug":"t27b-503d82f2","outcome":"dest","spawnToHit":2193,"pageToRedirect":1204,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":8.1,"sensorMs":1081,"dh":
+{"kind":"warm","browser":"edge","slug":"t27b-9d5ce1ad","outcome":"dest","spawnToHit":676,"pageToRedirect":516,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":3,"risk":12.5,"sensorMs":292,"dh":"y",
+{"kind":"cold","browser":"edge","slug":"t27b-825bef24","outcome":"dest","spawnToHit":3009,"pageToRedirect":1441,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":1.9,"sensorMs":1198,"dh":
+{"kind":"warm","browser":"edge","slug":"t27b-ccea57c1","outcome":"dest","spawnToHit":2117,"pageToRedirect":768,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":8.1,"sensorMs":568,"dh":"y
+{"kind":"cold","browser":"edge","slug":"t27b-84a34954","outcome":"dest","spawnToHit":2474,"pageToRedirect":865,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":14.9,"sensorMs":663,"dh":"
+{"kind":"warm","browser":"edge","slug":"t27b-28d9dd34","outcome":"dest","spawnToHit":1153,"pageToRedirect":827,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":8.1,"sensorMs":547,"dh":"y
+{"kind":"cold","browser":"edge","slug":"t27b-daae5545","outcome":"dest","spawnToHit":2653,"pageToRedirect":952,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":17,"sensorMs":676,"dh":"y"
+{"kind":"warm","browser":"edge","slug":"t27b-c4877479","outcome":"dest","spawnToHit":1067,"pageToRedirect":753,"reqAction":"ALLOW","reqOutcome":"sensor","reqRisk":1.9,"risk":13.2,"sensorMs":552,"dh":"
+{"SUMMARY":"cold","n":20,"dest":20,"decoy":0,"none":0,"p50":769,"p95":1441,"sensorMsP50":611,"noDeviceHash":2,"signalCounts":{"l4.device.many_ips":18,"l1.tls.browser_match":20,"l5.lang.geo_mismatch":1
+{"SUMMARY":"warm","n":20,"dest":20,"decoy":0,"none":0,"p50":351,"p95":827,"sensorMsP50":235,"noDeviceHash":0,"signalCounts":{"l4.device.many_ips":20,"l4.device.ip_crowded":13,"l1.asn.residential":19,"

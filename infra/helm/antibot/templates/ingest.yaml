@@ -1,0 +1,109 @@
+{{- $full := include "antibot.fullname" . -}}
+{{- $i := .Values.ingest -}}
+{{- $apiSecrets := list "AB_IP_HASH_KEY" "AB_TOKEN_KEY" "AB_SESSION_SECRET" "AB_DATABASE_URL" "AB_REDIS_URL" "AB_NATS_URL" "AB_CLICKHOUSE_URL" "AB_CLICKHOUSE_PASSWORD" -}}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $full }}-ingest
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+    app.kubernetes.io/component: ingest
+spec:
+  replicas: {{ $i.replicas }}
+  revisionHistoryLimit: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  selector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" . "component" "ingest") | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "antibot.selector" (dict "root" . "component" "ingest") | nindent 8 }}
+        {{- with $i.podLabels }}{{ toYaml . | nindent 8 }}{{ end }}
+      annotations:
+        checksum/config: {{ include "antibot.configData" . | sha256sum }}
+        {{- if not .Values.existingSecret }}
+        checksum/secret: {{ include "antibot.secretData" . | sha256sum }}
+        {{- end }}
+        prometheus.io/scrape: "true"
+        prometheus.io/port: {{ $i.metricsPort | quote }}
+        prometheus.io/path: /metrics
+        {{- with $i.podAnnotations }}{{ toYaml . | nindent 8 }}{{ end }}
+    spec:
+      serviceAccountName: {{ include "antibot.serviceAccountName" . }}
+      automountServiceAccountToken: false
+      terminationGracePeriodSeconds: {{ $i.terminationGracePeriodSeconds }}
+      securityContext:
+        {{- include "antibot.podSecurityContext" (dict "root" . "uid" 1000) | nindent 8 }}
+      {{- include "antibot.pullSecrets" . | nindent 6 }}
+      {{- include "antibot.scheduling" (dict "c" $i) | nindent 6 }}
+      containers:
+        - name: ingest
+          image: {{ include "antibot.image" (dict "root" . "image" $i.image "fallback" .Values.api.image) | quote }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          args: ["ingest"]
+          securityContext:
+            {{- include "antibot.containerSecurityContext" 1000 | nindent 12 }}
+          envFrom:
+            - configMapRef:
+                name: {{ $full }}-config
+          env:
+            - name: AB_INGEST_METRICS_ADDR
+              value: {{ printf ":%v" $i.metricsPort | quote }}
+            {{- with $i.batchSize }}
+            - name: AB_INGEST_BATCH_SIZE
+              value: {{ . | quote }}
+            {{- end }}
+            {{- with $i.flushMs }}
+            - name: AB_INGEST_FLUSH_MS
+              value: {{ . | quote }}
+            {{- end }}
+            {{- include "antibot.secretEnv" (dict "root" . "required" $apiSecrets "optional" (list "AB_FP_HASH_KEY" "OTEL_EXPORTER_OTLP_HEADERS")) | nindent 12 }}
+            {{- include "antibot.otelEnv" (dict "root" . "service" "ingest") | nindent 12 }}
+            {{- with $i.extraEnv }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+          ports:
+            - { name: metrics, containerPort: {{ $i.metricsPort }}, protocol: TCP }
+          startupProbe:
+            httpGet: { path: /metrics, port: metrics }
+            periodSeconds: 3
+            failureThreshold: 40
+          readinessProbe:
+            httpGet: { path: /metrics, port: metrics }
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            httpGet: { path: /metrics, port: metrics }
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 6
+          resources:
+            {{- toYaml $i.resources | nindent 12 }}
+          volumeMounts:
+            - { name: tmp, mountPath: /tmp }
+            - { name: data, mountPath: /data }
+      volumes:
+        - name: tmp
+          emptyDir: { sizeLimit: 64Mi }
+        - name: data
+          emptyDir: { sizeLimit: 64Mi }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $full }}-ingest-metrics
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+    app.kubernetes.io/component: ingest
+spec:
+  type: ClusterIP
+  selector:
+    {{- include "antibot.selector" (dict "root" . "component" "ingest") | nindent 4 }}
+  ports:
+    - { name: metrics, port: {{ $i.metricsPort }}, targetPort: metrics, protocol: TCP }

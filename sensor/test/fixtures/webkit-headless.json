@@ -1,0 +1,64 @@
+{
+  "l4": {
+    "hw": {
+      "cores": 8,
+      "touch": 0,
+      "platform": "Win32",
+      "battery": false
+    },
+    "screen": {
+      "w": 1280,
+      "h": 720,
+      "aw": 1280,
+      "ah": 720,
+      "dpr": 1,
+      "cd": 24,
+      "iw": 1280,
+      "ih": 720,
+      "ow": 1296,
+      "oh": 759
+    }
+  },
+  "l3": {
+    "headless": {
+      "outerZero": false,
+      "chromeObj": false,
+      "plugins": 5,
+      "mimeTypes": 2,
+      "hasFocus": true,
+      "visibility": "visible",
+      "permNotif": "default",
+      "permQuery": "prompt"
+    },
+    "webdriver": true,
+    "webcrypto": true,
+    "autoGlobals": [],
+    "wasm": {
+      "ok": true,
+      "t": 193,
+      "fpDrift": false
+    },
+    "cdp": true,
+    "nativeTamper": []
+  },
+  "l5": {
+    "rtt": [
+      1,
+      1,
+      1
+    ]
+  },
+  "v": 1,
+  "build": "11264a1d0708",
+  "dur": 286,
+  "err": [
+    "audio:error",
+    "rtt:timeout",
+    "mq:skipped",
+    "l5basic:skipped",
+    "webgl:skipped",
+    "canvas:skipped",
+    "fonts:skipped",
+    "iframe:skipped"
+  ]
+}

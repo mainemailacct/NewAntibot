@@ -1,0 +1,223 @@
+
+> @antibot/sensor@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m<repo>/sensor[39m
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless
+[22m[39mCOLD chromium headless dur=614 err=["webgpu:timeout","rtt:timeout","key:timeout","webgl:skipped","canvas:skipped","fonts:skipped","hw:skipped","audio:skipped","webrtc:skipped"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG chromium headless dur=188 err=["hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"chromium headless","dur":188,"postDelay":219,"wallMs":240,"err":["hw:timeout"],"bytes":3929,"webdriver":true,"autoGlobals":[],"cdp":true,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":0,"mimeTypes":0,"hasFocus":true,"visibility":"visible","permNotif":"denied","permQuery":"prompt"},"iframe":{"match":true,"diff":[]},"wasm":{"ok":true,"t":30.2,"fpDrift":false},"webgl":{"vendor":"Google Inc. (Google)","renderer":"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)","ext":35},"canvasNoise":false,"fonts":17,"hw":{"cores":8,"mem":16,"touch":10,"platform":"Win32","battery":true},"rtt":[4.9,0.6,1.6]}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless
+[22m[39mCOLD firefox headless dur=525 err=["headless:timeout","rtt:timeout","hw:skipped","audio:skipped","webrtc:skipped"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG firefox headless dur=673 err=["headless:timeout","rtt:timeout","key:timeout","webgl:skipped","canvas:skipped","fonts:skipped","hw:skipped","audio:skipped","webrtc:skipped"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"firefox headless","dur":673,"postDelay":749,"wallMs":850,"err":["headless:timeout","rtt:timeout","key:timeout","webgl:skipped","canvas:skipped","fonts:skipped","hw:skipped","audio:skipped","webrtc:skipped"],"bytes":2493,"webdriver":true,"autoGlobals":[],"cdp":false,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":0,"mimeTypes":0,"hasFocus":true,"visibility":"visible","permNotif":"default"},"iframe":{"match":true,"diff":[]},"wasm":{"ok":true,"t":638,"fpDrift":false}}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless
+[22m[39mCOLD webkit headless dur=250 err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG webkit headless dur=173 err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"webkit headless","dur":173,"postDelay":214,"wallMs":262,"err":["audio:error"],"bytes":3485,"webdriver":true,"autoGlobals":[],"cdp":true,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":5,"mimeTypes":2,"hasFocus":true,"visibility":"visible","permNotif":"default","permQuery":"prompt"},"iframe":{"match":false,"diff":["screen"]},"wasm":{"ok":true,"t":32,"fpDrift":false},"webgl":{"vendor":"Apple Inc.","renderer":"Apple GPU","ext":33},"canvasNoise":false,"fonts":18,"hw":{"cores":8,"touch":0,"platform":"Win32","battery":false},"rtt":[1,15,16]}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection chromium headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL chromium headless total=100 cost={"key":19.3,"webdriver":19.3,"autoGlobals":19.3,"cdp":18.4,"nativeTamper":0.6,"screen":0,"mq":0,"l5basic":0.1,"tz":0.1,"iframe":12.7,"headless":13.8,"wasm":13.6,"webgl":5,"canvas":2.3,"fonts":1.9,"webrtc":0,"webgpu":26.2,"audio":2.9,"rtt":28.3} err=["hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection firefox headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL firefox headless total=78 cost={"key":6,"webdriver":6,"autoGlobals":6,"cdp":6,"nativeTamper":1,"webgpu":0,"screen":0,"mq":0,"l5basic":0,"tz":0,"iframe":16,"webgl":5,"canvas":2,"fonts":3,"wasm":31,"headless":31,"webrtc":0,"audio":3,"rtt":50} err=["hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection webkit headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL webkit headless total=71 cost={"key":9,"webdriver":9,"autoGlobals":9,"cdp":9,"nativeTamper":1,"webgpu":0,"screen":1,"mq":0,"l5basic":0,"tz":1,"iframe":9,"webgl":3,"canvas":4,"fonts":1,"hw":0,"audio":0,"headless":30,"wasm":29,"webrtc":0,"rtt":62} err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mWebRTC probe (unobfuscated bundle, long deadline)[2m > [22m[2mchromium: reports srflx IPs only and hasLocal, never host addresses
+[22m[39mWEBRTC chromium {"done":true,"publicIps":1,"hasLocal":true}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mWebRTC probe (unobfuscated bundle, long deadline)[2m > [22m[2mfirefox: reports srflx IPs only and hasLocal, never host addresses
+[22m[39mWEBRTC firefox {"done":true,"publicIps":1,"hasLocal":true}
+
+ [32m✓[39m test/browser/sensor.browser.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 27236[2mms[22m[39m
+   [33m[2m✓[22m[39m chromium headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m329[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m1357[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mraises no securitypolicyviolation events (instrumented page) [33m1288[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mretries the POST once after a failure [33m1245[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mfalls back to /__ab/s/nojs?t=...&e=1 when the POST keeps failing [33m817[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m840[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mraises no securitypolicyviolation events (instrumented page) [33m407[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mretries the POST once after a failure [33m609[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mfalls back to /__ab/s/nojs?t=...&e=1 when the POST keeps failing [33m408[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection chromium headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m917[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection firefox headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m3912[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection webkit headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m1468[2mms[22m[39m
+   [33m[2m✓[22m[39m WebRTC probe (unobfuscated bundle, long deadline)[2m > [22mchromium: reports srflx IPs only and hasLocal, never host addresses [33m820[2mms[22m[39m
+   [33m[2m✓[22m[39m WebRTC probe (unobfuscated bundle, long deadline)[2m > [22mfirefox: reports srflx IPs only and hasLocal, never host addresses [33m3512[2mms[22m[39m
+ [32m✓[39m test/unit/behavior.test.ts [2m([22m[2m17 tests[22m[2m)[22m[90m 108[2mms[22m[39m
+ [32m✓[39m test/unit/core.test.ts [2m([22m[2m20 tests[22m[2m)[22m[33m 896[2mms[22m[39m
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon chromium (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON chromium bytes=776 dwellMs=660 origin=http://localhost:54510 types=["pointermove","pointerdown","pointerup","click"]
+
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon firefox (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON firefox bytes=773 dwellMs=2898 origin=http://localhost:54510 types=["pointermove","pointerdown","pointerup","click"]
+
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon webkit (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON webkit bytes=771 dwellMs=637 origin=http://localhost:54510 types=["pointermove","pointerdown","pointerup","click"]
+
+ [32m✓[39m test/browser/beacon.browser.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 18546[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon chromium (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m1108[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon chromium (headless)[2m > [22mdoes nothing without a click id [33m694[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m4402[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mdoes nothing without a click id [33m2987[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mreads the click id from the parameter named by data-param [33m2525[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m1134[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mdoes nothing without a click id [33m797[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mreads the click id from the parameter named by data-param [33m562[2mms[22m[39m
+ [32m✓[39m test/unit/build.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 16592[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22memits a valid manifest and bundle within the size budget; two builds differ [33m2693[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mkeeps only the latest bundle in the output dir [33m3214[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mbundle is CSP-clean and privacy-clean (no eval, storage, cookies) [33m412[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mbeacon bundle uses no storage, cookies, eval or globals [33m1439[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22memits N variants with SRI, server-only maps/programs, distinct structure; the largest stays under 30 KB gzip [33m3122[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22mtwo polymorphic builds are never byte-identical [33m4203[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22mchallenge script and worker are CSP-clean (no eval) and small [33m1493[2mms[22m[39m
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR chromium mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":441.826,"straightness":1,"speedCv":0.079,"accelCv":0.877,"jerk":0.429,"curvatureEntropy":0.887,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[3,0]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR chromium mouse steps=1 {"pointer":{"n":4,"pathLen":1440.622,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":2,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0.1]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR chromium keys+wheel {"keys":{"n":12,"dwellCv":0.289,"flightCv":0.301,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR chromium untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR firefox mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":425.239,"straightness":1,"speedCv":1.084,"accelCv":1.718,"jerk":1.68,"curvatureEntropy":0.918,"overshoots":0,"teleports":0,"idleMs":162,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[17,3]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR firefox mouse steps=1 {"pointer":{"n":4,"pathLen":1896.693,"straightness":0.281,"speedCv":1.431,"accelCv":0,"jerk":1.903,"curvatureEntropy":0,"overshoots":0,"teleports":3,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[13]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR firefox keys+wheel {"keys":{"n":12,"dwellCv":0.311,"flightCv":0.102,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[14]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR firefox untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR webkit mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":441.882,"straightness":1,"speedCv":1.052,"accelCv":2.406,"jerk":0.514,"curvatureEntropy":0.932,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[4,0]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR webkit mouse steps=1 {"pointer":{"n":4,"pathLen":1440.622,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":2,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR webkit keys+wheel {"keys":{"n":12,"dwellCv":0.237,"flightCv":0.234,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR webkit untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior touch chromium (headless)[2m > [22m[2mtouch taps are recorded without teleports
+[22m[39mBEHAVIOR chromium touch {"events":{"n":9,"trusted":9,"untrusted":0,"types":["pointerdown","pointerup","click"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"touch":{"n":3,"radiusVar":0,"forceVar":0},"clicks":{"n":3,"centerDist":[0.916,0.658,0.474],"dwellMs":[0.7,0.1,0]},"seq":{"ok":true,"firstType":"pointerdown","violations":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior touch webkit (headless)[2m > [22m[2mtouch taps are recorded without teleports
+[22m[39mBEHAVIOR webkit touch {"events":{"n":8,"trusted":8,"untrusted":0,"types":["pointerdown","pointerup","click"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"touch":{"n":3,"radiusVar":0,"forceVar":0},"clicks":{"n":2,"centerDist":[0.942,0.474],"dwellMs":[3,0,1]},"seq":{"ok":true,"firstType":"pointerdown","violations":0}}
+
+ [32m✓[39m test/browser/behavior.browser.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 12848[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior chromium (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m668[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior chromium (headless)[2m > [22mlocator click, keyboard and wheel input [33m796[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m1991[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mprotocol-driven mouse without steps teleports [33m596[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mlocator click, keyboard and wheel input [33m1203[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mscript-dispatched events are counted as untrusted and never aggregated [33m382[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mstop() detaches the listeners [33m681[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m720[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mprotocol-driven mouse without steps teleports [33m521[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mlocator click, keyboard and wheel input [33m933[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior touch chromium (headless)[2m > [22mtouch taps are recorded without teleports [33m750[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior touch webkit (headless)[2m > [22mtouch taps are recorded without teleports [33m521[2mms[22m[39m
+ [2m[90m↓[39m[22m test/browser/perf.browser.test.ts [2m([22m[2m1 test[22m[2m | [22m[33m1 skipped[39m[2m)[22m
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key chromium (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY chromium probe ms per load: [87.6,87.6,66.2,63.2]
+
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key firefox (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY firefox probe ms per load: [147,147,157,690]
+
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key webkit (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY webkit probe ms per load: [212,212,124,68]
+
+ [31m❯[39m test/browser/key.browser.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 19882[2mms[22m[39m
+   [33m[2m✓[22m[39m device key chromium (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable [33m1633[2mms[22m[39m
+   [33m[2m✓[22m[39m device key chromium (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m848[2mms[22m[39m
+[31m   [31m×[31m device key firefox (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable[33m 6616[2mms[22m[31m[39m
+[31m     → expected undefined to be defined[39m
+   [33m[2m✓[22m[39m device key firefox (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m4767[2mms[22m[39m
+   [33m[2m✓[22m[39m device key webkit (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable [33m2821[2mms[22m[39m
+   [33m[2m✓[22m[39m device key webkit (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m1127[2mms[22m[39m
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP chromium (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS chromium n=17 h=3a2e8ca39a851f23 ms={"canvasCold":79.1,"domWarm":38.2,"canvasWarm":2.1,"domWarm2":2.5}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP chromium (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP chromium {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":true,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":true,"violations":["worker-src"]}}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP firefox (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS firefox n=17 h=3a2e8ca39a851f23 ms={"canvasCold":33,"domWarm":9,"canvasWarm":3,"domWarm2":5}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP firefox (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP firefox {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":true,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":true,"violations":["worker-src"]}}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP webkit (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS webkit n=18 h=98c3c5892d0f484a ms={"canvasCold":18,"domWarm":10,"canvasWarm":1,"domWarm2":3}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP webkit (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP webkit {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":false,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":false,"violations":["worker-src"]}}
+
+ [32m✓[39m test/browser/fonts.browser.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 15968[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP chromium (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m426[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP chromium (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m424[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP firefox (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m5927[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP firefox (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m7675[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP webkit (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m448[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP webkit (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m1027[2mms[22m[39m
+ [32m✓[39m test/unit/poly.test.ts [2m([22m[2m10 tests[22m[2m)[22m[90m 154[2mms[22m[39m
+ [32m✓[39m test/unit/beacon.test.ts [2m([22m[2m5 tests[22m[2m)[22m[90m 87[2mms[22m[39m
+ [32m✓[39m test/unit/envelope.test.ts [2m([22m[2m17 tests[22m[2m)[22m[90m 55[2mms[22m[39m
+ [32m✓[39m test/unit/wasm.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 1335[2mms[22m[39m
+ [32m✓[39m test/unit/key.test.ts [2m([22m[2m3 tests[22m[2m)[22m[90m 60[2mms[22m[39m
+ [32m✓[39m test/unit/pow-kernel.test.ts [2m([22m[2m3 tests[22m[2m)[22m[90m 253[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[1m[7m Failed Tests 1 [27m[22m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[31m[1m[7m FAIL [27m[22m[39m test/browser/key.browser.test.ts[2m > [22mdevice key firefox (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[31m[1mAssertionError[22m: expected undefined to be defined[39m
+[36m [2m❯[22m test/browser/key.browser.test.ts:[2m52:25[22m[39m
+    [90m 50| [39m        console[33m.[39m[34mlog[39m([32m`KEY [39m[36m${[39mname[36m}[39m[32m probe ms per load: [39m[36m${[39m[33mJSON[39m[33m.[39m[34mstringify[39m(t…
+    [90m 51| [39m        [35mfor[39m ([35mconst[39m v [35mof[39m [first[33m,[39m second[33m,[39m third]) {
+    [90m 52| [39m          [34mexpect[39m(v[33m.[39mkey)[33m.[39m[34mtoBeDefined[39m()[33m;[39m
+    [90m   | [39m                        [31m^[39m
+    [90m 53| [39m          [34mexpect[39m(v[33m.[39mkey[33m![39m[33m.[39mkid)[33m.[39m[34mtoMatch[39m([36m/^[A-Za-z0-9_-]{22}$/[39m)[33m;[39m
+    [90m 54| [39m          [34mexpect[39m([35mawait[39m [34mverifyKeySignature[39m(v[33m.[39mkey[33m![39m[33m.[39mjwk[33m,[39m v[33m.[39mtid[33m,[39m v[33m.[39mkey[33m![39m[33m.[39msi…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m13 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (15)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m145 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (147)[39m
+[2m   Start at [22m 16:07:26
+[2m   Duration [22m 122.02s[2m (transform 540ms, setup 0ms, collect 4.89s, tests 114.02s, environment 2ms, prepare 1.00s)[22m
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path <repo>\sensor
+npm error workspace @antibot/sensor@0.1.0
+npm error location <repo>\sensor
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vitest run

@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "t": "eyJjaWQiOiJZMmxrTFRBeE1qTTBOVFkzT0RsaFlnIiwicmlkIjoicmVxLTAwMDEiLCJsaWQiOiIzZjZjMWYwZS01YTRiLTRjMWUtOWQxYS0wYjZhN2UyYjlhMDEiLCJpcGgiOiIzNzk1N2JmMzIwN2NhOWJkOWMyMzdkZjFiMGRjMDlhNCIsImV4cCI6MTc5NTYwMDEyMCwiYWxnIjoic2hhMjU2IiwiYml0cyI6MTgsInNlZWQiOiJBQUVDQXdRRkJnY0lDUW9MREEwT0R3In0.q3qW9OwKwF72AExBlNB5_7sn_cCcjWP4syGPB9WhCfw",
+  "a": {
+    "x": 142
+  },
+  "ms": 3100,
+  "l6": {
+    "durMs": 3100,
+    "drag": {
+      "n": 1,
+      "pathLen": 188,
+      "straightness": 0.91,
+      "speedCv": 0.7,
+      "overshoots": 1,
+      "durMs": 1400
+    }
+  }
+}

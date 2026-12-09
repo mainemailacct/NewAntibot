@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/sensor-envelope.schema.json",
+  "title": "SensorEnvelope",
+  "description": "Body of POST /__ab/s/collect (architecture 15.4), at most 32 KB. Encrypted form: AES-256-GCM (key = HMAC-SHA256(AB_TOKEN_KEY, \"ab-sensor-k1|\"+tid), AAD = tid, ct includes the 16-byte tag), standard base64. Unencrypted form (no WebCrypto): enc = \"none\" and p carries the payload.",
+  "oneOf": [
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["v", "t", "iv", "ct"],
+      "properties": {
+        "v": { "const": 1 },
+        "t": { "type": "string", "minLength": 3, "description": "Ticket." },
+        "iv": { "type": "string", "pattern": "^[A-Za-z0-9+/]{16}$", "description": "base64 of 12 random bytes." },
+        "ct": { "type": "string", "pattern": "^[A-Za-z0-9+/]+={0,2}$", "maxLength": 32768 }
+      }
+    },
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["v", "t", "enc", "p"],
+      "properties": {
+        "v": { "const": 1 },
+        "t": { "type": "string", "minLength": 3 },
+        "enc": { "const": "none" },
+        "p": { "$ref": "sensor-payload.schema.json" }
+      }
+    }
+  ]
+}

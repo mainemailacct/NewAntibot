@@ -1,0 +1,12 @@
+ab_edge_decision_seconds_bucket{le="0.0005"} 33448
+ab_edge_decision_seconds_bucket{le="0.001"} 45650
+ab_edge_decision_seconds_bucket{le="0.0025"} 61059
+ab_edge_decision_seconds_bucket{le="0.005"} 70897
+ab_edge_decision_seconds_bucket{le="0.01"} 80662
+ab_edge_decision_seconds_bucket{le="0.025"} 92950
+ab_edge_decision_seconds_bucket{le="0.05"} 99130
+ab_edge_decision_seconds_bucket{le="0.1"} 100078
+ab_edge_decision_seconds_bucket{le="0.25"} 100154
+ab_edge_decision_seconds_bucket{le="+Inf"} 100155
+ab_edge_decision_seconds_sum 606.5953656010033
+ab_edge_decision_seconds_count 100155

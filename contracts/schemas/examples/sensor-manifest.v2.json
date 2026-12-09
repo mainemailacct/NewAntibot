@@ -1,0 +1,18 @@
+{
+  "buildId": "c4d5e6",
+  "schemaVersion": 2,
+  "createdAt": "2026-11-28T09:00:00Z",
+  "file": "sensor.c4d5e6.js",
+  "sri": "sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC",
+  "variants": [
+    { "id": 0, "file": "sensor.c4d5e6.0.js", "sri": "sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC" },
+    { "id": 1, "file": "sensor.c4d5e6.1.js", "sri": "sha384-ybhy/6KNnAz5h5ZSe3k6gDn1Y3Z0b7ijRaVYPqFvC8KfM8cYk1m7p0lS4o1J2yq3" }
+  ],
+  "beacon": { "file": "beacon.c4d5e6.js", "sri": "sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC" },
+  "challenge": {
+    "file": "challenge.c4d5e6.js",
+    "sri": "sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC",
+    "worker": "pow.c4d5e6.worker.js",
+    "workerSri": "sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC"
+  }
+}

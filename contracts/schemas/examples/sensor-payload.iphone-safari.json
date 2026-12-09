@@ -1,0 +1,25 @@
+{
+  "v": 1, "build": "b1a2c3", "dur": 211,
+  "l3": {
+    "webdriver": false, "autoGlobals": [], "cdp": false, "nativeTamper": [],
+    "headless": { "outerZero": false, "chromeObj": false, "plugins": 0, "mimeTypes": 0, "permNotif": "default", "hasFocus": true, "visibility": "visible" },
+    "iframe": { "match": true, "diff": [] },
+    "wasm": { "ok": true, "t": 5.8, "fpDrift": false },
+    "webcrypto": true
+  },
+  "l4": {
+    "canvas": { "h": "17c0ab9e3d5528f4", "noise": false },
+    "webgl": { "vendor": "Apple Inc.", "renderer": "Apple GPU", "h": "e08d12f4a7b6935c", "ext": 28 },
+    "audio": { "h": "7a3e55c0d91b24f8" },
+    "fonts": { "h": "92b4d60e1fa83c57", "n": 9, "found": ["Helvetica Neue", "Menlo", "Avenir"] },
+    "hw": { "cores": 6, "touch": 5, "platform": "iPhone" },
+    "screen": { "w": 390, "h": 844, "aw": 390, "ah": 844, "dpr": 3, "cd": 24, "iw": 390, "ih": 664, "ow": 390, "oh": 844 },
+    "mq": { "dark": true, "pointer": "coarse", "hover": false, "gamut": "p3", "reduced": false },
+    "webrtc": { "done": true, "publicIps": ["198.51.100.23"], "hasLocal": false }
+  },
+  "l5": {
+    "tz": "Europe/Paris", "tzOffset": -60, "lang": "fr-FR", "langs": ["fr-FR", "fr"],
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+    "rtt": [48.2, 41.9, 44.0]
+  }
+}

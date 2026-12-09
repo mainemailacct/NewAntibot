@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "id": "7d1f0c52-3a8e-4f6b-9a41-2c5e8b0d1e78",
+  "orgId": "9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10",
+  "host": "_default",
+  "slug": "m3trk1",
+  "destinationUrl": "https://shop.example.com/p?aff=123",
+  "status": "active",
+  "protection": {
+    "mode": "balanced",
+    "challengeType": "interactive",
+    "botAction": "decoy",
+    "decoyUrl": null,
+    "sensor": "always"
+  },
+  "targeting": [],
+  "geoFence": null,
+  "expiresAt": null,
+  "clickCap": null,
+  "paramMode": "destination_wins",
+  "appendParams": null,
+  "fallbackUrl": null,
+  "orgDefaultDecoyUrl": "https://example.com/",
+  "updatedAt": "2026-11-24T18:00:00Z",
+  "tracking": {
+    "clickId": true,
+    "clickIdParam": "ab_cid",
+    "beacon": true
+  }
+}

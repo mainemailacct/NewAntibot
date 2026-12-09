@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795546038545,
+      "tag": "0000_ambitious_synch",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795764892761,
+      "tag": "0001_t024a_platform_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796123850790,
+      "tag": "0002_t038_alerts",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796300000000,
+      "tag": "0003_t052_pooling",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796400000000,
+      "tag": "0004_t061_captcha",
+      "breakpoints": true
+    }
+  ]
+}

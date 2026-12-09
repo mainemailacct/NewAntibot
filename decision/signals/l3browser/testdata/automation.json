@@ -1,0 +1,360 @@
+{
+ "webdriver-flag": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": true,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "veto"
+ },
+ "playwright-globals": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [
+     "__playwright__binding__",
+     "__pwInitScripts"
+    ],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "veto"
+ },
+ "selenium-cdc": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [
+     "cdc_adoQpoasnfa76pfcZLmcfl_Array"
+    ],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "veto"
+ },
+ "phantom": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [
+     "callPhantom"
+    ],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "veto"
+ },
+ "cdp-only": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [],
+    "cdp": true,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "cdp"
+ },
+ "headless-chrome-artifacts": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": true,
+     "chromeObj": false,
+     "plugins": 0,
+     "mimeTypes": 0,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "denied",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "headless"
+ },
+ "iframe-spoof": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": false,
+     "diff": [
+      "navigator",
+      "screen",
+      "webgl"
+     ]
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "iframe"
+ },
+ "wasm-drift": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": true
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "wasm"
+ },
+ "stealth-patch": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "browser": "chrome",
+  "os": "windows",
+  "type": "desktop",
+  "inApp": "",
+  "payload": {
+   "v": 1,
+   "build": "t",
+   "dur": 180,
+   "l3": {
+    "webdriver": false,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [
+     "a",
+     "b",
+     "c"
+    ],
+    "headless": {
+     "outerZero": false,
+     "chromeObj": true,
+     "plugins": 5,
+     "mimeTypes": 2,
+     "hasFocus": true,
+     "visibility": "visible",
+     "permNotif": "default",
+     "permQuery": "prompt"
+    },
+    "iframe": {
+     "match": true
+    },
+    "wasm": {
+     "ok": true,
+     "t": 4.1,
+     "fpDrift": false
+    },
+    "webcrypto": true
+   }
+  },
+  "expect": "tamper"
+ }
+}

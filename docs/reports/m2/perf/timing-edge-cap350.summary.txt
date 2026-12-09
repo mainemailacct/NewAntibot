@@ -1,0 +1,2 @@
+{"SUMMARY":"cold","n":20,"p50":592,"p95":1025,"sensorMsP50":447,"noDeviceHash":19}
+{"SUMMARY":"warm","n":20,"p50":470,"p95":575,"sensorMsP50":350,"noDeviceHash":0}

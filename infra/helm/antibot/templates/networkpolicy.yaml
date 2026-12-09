@@ -1,0 +1,142 @@
+{{- /*
+Optional (networkPolicy.enabled): ingress allow-lists only. Egress is left open because the services reach external
+databases, the ACME CA, the HIBP API and OTLP collectors; restrict it with your CNI's own policy if you need to.
+*/ -}}
+{{- if .Values.networkPolicy.enabled -}}
+{{- $full := include "antibot.fullname" . -}}
+{{- $np := .Values.networkPolicy -}}
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-default-deny
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/instance: {{ .Release.Name }}
+      app.kubernetes.io/name: {{ include "antibot.name" . }}
+  policyTypes: ["Ingress"]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-edge
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" . "component" "edge") | nindent 6 }}
+  policyTypes: ["Ingress"]
+  ingress:
+    # Visitors (any source, so the preserved client IPs of externalTrafficPolicy=Local are admitted), TCP and UDP.
+    - ports:
+        - { port: {{ .Values.edge.httpsPort }}, protocol: TCP }
+        - { port: {{ .Values.edge.httpsPort }}, protocol: UDP }
+        - { port: {{ .Values.edge.httpPort }}, protocol: TCP }
+        - { port: {{ .Values.edge.stunPort }}, protocol: UDP }
+    - ports:
+        - { port: {{ .Values.edge.metricsPort }}, protocol: TCP }
+      {{- with $np.metricsFrom }}
+      from:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-api
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" . "component" "api") | nindent 6 }}
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              {{- include "antibot.selector" (dict "root" . "component" "dashboard") | nindent 14 }}
+        {{- with $np.apiFrom }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+      ports:
+        - { port: {{ .Values.api.port }}, protocol: TCP }
+    {{- if .Values.api.metrics.scrape }}
+    - ports:
+        - { port: {{ .Values.api.metrics.port }}, protocol: TCP }
+      {{- with $np.metricsFrom }}
+      from:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+    {{- end }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-ingest
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" . "component" "ingest") | nindent 6 }}
+  policyTypes: ["Ingress"]
+  ingress:
+    - ports:
+        - { port: {{ .Values.ingest.metricsPort }}, protocol: TCP }
+      {{- with $np.metricsFrom }}
+      from:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-dashboard
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" . "component" "dashboard") | nindent 6 }}
+  policyTypes: ["Ingress"]
+  ingress:
+    - ports:
+        - { port: {{ .Values.dashboard.port }}, protocol: TCP }
+      {{- with $np.dashboardFrom }}
+      from:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+{{- if .Values.dev.enabled }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $full }}-dev-databases
+  labels:
+    {{- include "antibot.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchExpressions:
+      - key: app.kubernetes.io/component
+        operator: In
+        values: [dev-postgres, dev-redis, dev-nats, dev-clickhouse]
+      - key: app.kubernetes.io/instance
+        operator: In
+        values: [{{ .Release.Name | quote }}]
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - podSelector:
+            matchExpressions:
+              - key: app.kubernetes.io/component
+                operator: In
+                values: [edge, api, ingest, migrate]
+              - key: app.kubernetes.io/instance
+                operator: In
+                values: [{{ .Release.Name | quote }}]
+{{- end }}
+{{- end }}

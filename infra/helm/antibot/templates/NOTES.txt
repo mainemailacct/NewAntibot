@@ -1,0 +1,18 @@
+ANTIBOT {{ .Chart.AppVersion }} installed as release "{{ .Release.Name }}" in namespace "{{ .Release.Namespace }}".
+
+Edge Service : {{ include "antibot.fullname" . }}-edge ({{ .Values.edge.service.type }}; TCP {{ .Values.edge.service.ports.https }}/{{ .Values.edge.service.ports.http }}{{ if .Values.edge.service.http3 }}, UDP {{ .Values.edge.service.ports.https }} for HTTP/3{{ end }})
+  kubectl -n {{ .Release.Namespace }} get svc {{ include "antibot.fullname" . }}-edge
+Dashboard    : {{ include "antibot.fullname" . }}-dashboard (ClusterIP, port {{ .Values.dashboard.port }})
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "antibot.fullname" . }}-dashboard {{ .Values.dashboard.port }}:{{ .Values.dashboard.port }}
+Migrations   : mode "{{ include "antibot.migrationMode" . }}"
+{{- if eq (include "antibot.migrationMode" .) "off" }}
+  Run them yourself before the first start: see docs/deploy.md ("Upgrade procedure").
+{{- end }}
+{{- if .Values.dev.enabled }}
+
+dev.enabled=true: in-chart single-replica databases with dev-only credentials. Smoke tests only, never production.
+{{- end }}
+{{- if ne .Values.config.env "prod" }}
+
+WARNING: config.env={{ .Values.config.env }}. Never expose this release to the internet.
+{{- end }}

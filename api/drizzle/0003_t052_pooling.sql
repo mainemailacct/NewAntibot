@@ -1,0 +1,1 @@
+ALTER TABLE "orgs" ADD COLUMN IF NOT EXISTS "pooling" text DEFAULT 'consume' NOT NULL;

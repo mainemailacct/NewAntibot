@@ -1,0 +1,39 @@
+{
+  "name": "@antibot/harness",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Synthetic bot/human test harness and matrix report",
+  "scripts": {
+    "matrix": "tsx src/cli.ts matrix",
+    "setup": "tsx src/cli.ts setup",
+    "mock-edge": "tsx src/mock-edge.ts",
+    "selftest": "tsx src/selftest.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@antibot/contracts": "*",
+    "@puppeteer/browsers": "^2.4.0",
+    "axios": "^1.7.0",
+    "ioredis": "^5.4.0",
+    "maxmind": "^4.3.0",
+    "playwright": "^1.49.0",
+    "puppeteer-core": "^23.0.0",
+    "selfsigned": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0"
+  },
+  "optionalDependencies": {
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

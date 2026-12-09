@@ -1,0 +1,156 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 32 max VUs, 1m0s max duration (incl. graceful stop):
+              * default: 32 looping VUs for 30s (gracefulStop: 30s)
+
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:13:44Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+
+running (0m01.0s), 32/32 VUs, 2459 complete and 0 interrupted iterations
+default   [   3% ] 32 VUs  01.0s/30s
+
+running (0m02.0s), 32/32 VUs, 4793 complete and 0 interrupted iterations
+default   [   7% ] 32 VUs  02.0s/30s
+
+running (0m03.0s), 32/32 VUs, 8019 complete and 0 interrupted iterations
+default   [  10% ] 32 VUs  03.0s/30s
+
+running (0m04.0s), 32/32 VUs, 10057 complete and 0 interrupted iterations
+default   [  13% ] 32 VUs  04.0s/30s
+
+running (0m05.0s), 32/32 VUs, 11493 complete and 0 interrupted iterations
+default   [  17% ] 32 VUs  05.0s/30s
+
+running (0m06.0s), 32/32 VUs, 12857 complete and 0 interrupted iterations
+default   [  20% ] 32 VUs  06.0s/30s
+
+running (0m07.0s), 32/32 VUs, 14224 complete and 0 interrupted iterations
+default   [  23% ] 32 VUs  07.0s/30s
+
+running (0m08.0s), 32/32 VUs, 15503 complete and 0 interrupted iterations
+default   [  27% ] 32 VUs  08.0s/30s
+
+running (0m09.0s), 32/32 VUs, 16680 complete and 0 interrupted iterations
+default   [  30% ] 32 VUs  09.0s/30s
+
+running (0m10.0s), 32/32 VUs, 17946 complete and 0 interrupted iterations
+default   [  33% ] 32 VUs  10.0s/30s
+
+running (0m11.0s), 32/32 VUs, 19278 complete and 0 interrupted iterations
+default   [  37% ] 32 VUs  11.0s/30s
+
+running (0m12.0s), 32/32 VUs, 21194 complete and 0 interrupted iterations
+default   [  40% ] 32 VUs  12.0s/30s
+
+running (0m13.0s), 32/32 VUs, 23027 complete and 0 interrupted iterations
+default   [  43% ] 32 VUs  13.0s/30s
+
+running (0m14.0s), 32/32 VUs, 25025 complete and 0 interrupted iterations
+default   [  47% ] 32 VUs  14.0s/30s
+
+running (0m15.0s), 32/32 VUs, 27049 complete and 0 interrupted iterations
+default   [  50% ] 32 VUs  15.0s/30s
+
+running (0m16.0s), 32/32 VUs, 28797 complete and 0 interrupted iterations
+default   [  53% ] 32 VUs  16.0s/30s
+
+running (0m17.0s), 32/32 VUs, 30787 complete and 0 interrupted iterations
+default   [  57% ] 32 VUs  17.0s/30s
+
+running (0m18.0s), 32/32 VUs, 32772 complete and 0 interrupted iterations
+default   [  60% ] 32 VUs  18.0s/30s
+
+running (0m19.0s), 32/32 VUs, 34528 complete and 0 interrupted iterations
+default   [  63% ] 32 VUs  19.0s/30s
+
+running (0m20.0s), 32/32 VUs, 36327 complete and 0 interrupted iterations
+default   [  67% ] 32 VUs  20.0s/30s
+
+running (0m21.0s), 32/32 VUs, 38017 complete and 0 interrupted iterations
+default   [  70% ] 32 VUs  21.0s/30s
+
+running (0m22.0s), 32/32 VUs, 39492 complete and 0 interrupted iterations
+default   [  73% ] 32 VUs  22.0s/30s
+
+running (0m23.0s), 32/32 VUs, 41020 complete and 0 interrupted iterations
+default   [  77% ] 32 VUs  23.0s/30s
+
+running (0m24.0s), 32/32 VUs, 43002 complete and 0 interrupted iterations
+default   [  80% ] 32 VUs  24.0s/30s
+
+running (0m25.0s), 32/32 VUs, 44608 complete and 0 interrupted iterations
+default   [  83% ] 32 VUs  25.0s/30s
+
+running (0m26.0s), 32/32 VUs, 46476 complete and 0 interrupted iterations
+default   [  87% ] 32 VUs  26.0s/30s
+
+running (0m27.0s), 32/32 VUs, 48322 complete and 0 interrupted iterations
+default   [  90% ] 32 VUs  27.0s/30s
+
+running (0m28.0s), 32/32 VUs, 50342 complete and 0 interrupted iterations
+default   [  93% ] 32 VUs  28.0s/30s
+
+running (0m29.0s), 32/32 VUs, 52375 complete and 0 interrupted iterations
+default   [  97% ] 32 VUs  29.0s/30s
+
+running (0m30.0s), 32/32 VUs, 54373 complete and 0 interrupted iterations
+default   [ 100% ] 32 VUs  30.0s/30s
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=16.96ms med=14.8ms  p(90)=29.61ms p(95)=36.12ms p(99)=51.29ms max=111.23ms
+      { expected_response:true }...: avg=16.97ms med=14.81ms p(90)=29.61ms p(95)=36.12ms p(99)=51.29ms max=111.23ms
+    http_req_failed................: 0.04%  26 out of 54416
+    http_reqs......................: 54416  1813.292054/s
+
+    EXECUTION
+    iteration_duration.............: avg=17.54ms med=15.33ms p(90)=30.51ms p(95)=37ms    p(99)=52.88ms max=140.07ms
+    iterations.....................: 54416  1813.292054/s
+    vus............................: 32     min=32          max=32
+    vus_max........................: 32     min=32          max=32
+
+    NETWORK
+    data_received..................: 12 MB  391 kB/s
+    data_sent......................: 2.0 MB 67 kB/s
+
+
+
+
+running (0m30.0s), 00/32 VUs, 54416 complete and 0 interrupted iterations
+default ✓ [ 100% ] 32 VUs  30s

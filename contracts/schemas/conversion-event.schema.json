@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/conversion-event.schema.json",
+  "title": "ConversionEvent",
+  "description": "Published on NATS ab.events.conversion.v1 (architecture 16.6). Dedupe key (org_id, request_id, conversion_id).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "ts",
+    "org_id",
+    "link_id",
+    "request_id",
+    "conversion_id",
+    "source"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "org_id": {
+      "type": "string"
+    },
+    "link_id": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "conversion_id": {
+      "type": "string",
+      "maxLength": 128,
+      "description": "Caller-supplied id or the request id when absent."
+    },
+    "value": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^([A-Z]{3})?$"
+    },
+    "source": {
+      "enum": [
+        "pixel",
+        "postback"
+      ]
+    }
+  }
+}

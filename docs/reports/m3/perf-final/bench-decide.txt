@@ -1,0 +1,62 @@
+goos: windows
+goarch: amd64
+pkg: antibot/decision/engine
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkDecide-8              	   55250	     26228 ns/op	    6936 B/op	      53 allocs/op
+BenchmarkDecide-8              	   44725	     26093 ns/op	    6936 B/op	      53 allocs/op
+BenchmarkDecide-8              	   38181	     27180 ns/op	    6936 B/op	      53 allocs/op
+BenchmarkDecide-8              	   46509	     26620 ns/op	    6936 B/op	      53 allocs/op
+BenchmarkDecide-8              	   45865	     27588 ns/op	    6936 B/op	      53 allocs/op
+BenchmarkDecideModelActive/model-off-8         	   31736	     40897 ns/op	   11920 B/op	      70 allocs/op
+BenchmarkDecideModelActive/model-off-8         	   31658	     38366 ns/op	   11920 B/op	      70 allocs/op
+BenchmarkDecideModelActive/model-off-8         	   28525	     41120 ns/op	   11920 B/op	      70 allocs/op
+BenchmarkDecideModelActive/model-off-8         	   29115	     42083 ns/op	   11920 B/op	      70 allocs/op
+BenchmarkDecideModelActive/model-off-8         	   28896	     39124 ns/op	   11920 B/op	      70 allocs/op
+BenchmarkDecideModelActive/model-active-8      	   25586	     43251 ns/op	   12011 B/op	      73 allocs/op
+BenchmarkDecideModelActive/model-active-8      	   27382	     44313 ns/op	   12011 B/op	      73 allocs/op
+BenchmarkDecideModelActive/model-active-8      	   27596	     43159 ns/op	   12011 B/op	      73 allocs/op
+BenchmarkDecideModelActive/model-active-8      	   27602	     47604 ns/op	   12010 B/op	      73 allocs/op
+BenchmarkDecideModelActive/model-active-8      	   27661	     44596 ns/op	   12011 B/op	      73 allocs/op
+BenchmarkDecideSensorPhase-8                   	   57535	     19877 ns/op	    9736 B/op	      47 allocs/op
+BenchmarkDecideSensorPhase-8                   	   61335	     19694 ns/op	    9736 B/op	      47 allocs/op
+BenchmarkDecideSensorPhase-8                   	   58633	     20655 ns/op	    9736 B/op	      47 allocs/op
+BenchmarkDecideSensorPhase-8                   	   51920	     20878 ns/op	    9736 B/op	      47 allocs/op
+BenchmarkDecideSensorPhase-8                   	   63128	     20189 ns/op	    9736 B/op	      47 allocs/op
+PASS
+ok  	antibot/decision/engine	31.142s
+goos: windows
+goarch: amd64
+pkg: antibot/edge/internal/wire
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkDecide-8                 	   85864	     17311 ns/op	    8880 B/op	      39 allocs/op
+BenchmarkDecide-8                 	   69247	     19404 ns/op	    8880 B/op	      39 allocs/op
+BenchmarkDecide-8                 	   57523	     22825 ns/op	    8880 B/op	      39 allocs/op
+BenchmarkDecide-8                 	   51730	     23014 ns/op	    8880 B/op	      39 allocs/op
+BenchmarkDecide-8                 	   57204	     24875 ns/op	    8880 B/op	      39 allocs/op
+BenchmarkDecideSensorPhase-8      	   54561	     20988 ns/op	   10616 B/op	      48 allocs/op
+BenchmarkDecideSensorPhase-8      	   55960	     21538 ns/op	   10616 B/op	      48 allocs/op
+BenchmarkDecideSensorPhase-8      	   52722	     23296 ns/op	   10616 B/op	      48 allocs/op
+BenchmarkDecideSensorPhase-8      	   53720	     21634 ns/op	   10616 B/op	      48 allocs/op
+BenchmarkDecideSensorPhase-8      	   53924	     21777 ns/op	   10616 B/op	      48 allocs/op
+BenchmarkDecideRealCollectors-8   	   52118	     24623 ns/op	    6784 B/op	      42 allocs/op
+BenchmarkDecideRealCollectors-8   	   45603	     24989 ns/op	    6784 B/op	      42 allocs/op
+BenchmarkDecideRealCollectors-8   	   45571	     24617 ns/op	    6784 B/op	      42 allocs/op
+BenchmarkDecideRealCollectors-8   	   50090	     25145 ns/op	    6784 B/op	      42 allocs/op
+BenchmarkDecideRealCollectors-8   	   44706	     25345 ns/op	    6784 B/op	      42 allocs/op
+BenchmarkDecideTracing/off-8      	   43710	     26487 ns/op	    9568 B/op	      41 allocs/op
+BenchmarkDecideTracing/off-8      	   42268	     27465 ns/op	    9568 B/op	      41 allocs/op
+BenchmarkDecideTracing/off-8      	   43209	     28094 ns/op	    9568 B/op	      41 allocs/op
+BenchmarkDecideTracing/off-8      	   43221	     27871 ns/op	    9568 B/op	      41 allocs/op
+BenchmarkDecideTracing/off-8      	   42340	     26807 ns/op	    9568 B/op	      41 allocs/op
+BenchmarkDecideTracing/ratio0-8   	   42199	     31779 ns/op	   10424 B/op	      53 allocs/op
+BenchmarkDecideTracing/ratio0-8   	   40969	     31561 ns/op	   10424 B/op	      53 allocs/op
+BenchmarkDecideTracing/ratio0-8   	   40063	     29284 ns/op	   10424 B/op	      53 allocs/op
+BenchmarkDecideTracing/ratio0-8   	   38756	     30504 ns/op	   10424 B/op	      53 allocs/op
+BenchmarkDecideTracing/ratio0-8   	   37359	     29964 ns/op	   10424 B/op	      53 allocs/op
+BenchmarkDecideTracing/ratio1-8   	   34148	     36853 ns/op	   13705 B/op	      65 allocs/op
+BenchmarkDecideTracing/ratio1-8   	   29803	     36286 ns/op	   13705 B/op	      65 allocs/op
+BenchmarkDecideTracing/ratio1-8   	   31832	     37572 ns/op	   13705 B/op	      65 allocs/op
+BenchmarkDecideTracing/ratio1-8   	   29032	     36427 ns/op	   13705 B/op	      65 allocs/op
+BenchmarkDecideTracing/ratio1-8   	   35876	     35375 ns/op	   13705 B/op	      65 allocs/op
+PASS
+ok  	antibot/edge/internal/wire	45.205s

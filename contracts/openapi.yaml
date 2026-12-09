@@ -1,0 +1,2556 @@
+openapi: 3.1.0
+info:
+  title: ANTIBOT API
+  version: 1.0.0
+  description: >
+    REST contract for the ANTIBOT control plane. Cookie session `ab_session`, or `Authorization: Bearer ab_<prefix>_<secret>` API keys within their scopes (never accepted on /auth/*, /api-keys, /org/* and /admin/*; the per-key rate limit answers 429).
+    State-changing requests require `Content-Type: application/json` and an allowed `Origin`.
+    Lists use `?limit=&cursor=` and return `{items, nextCursor}`.
+  license:
+    name: Proprietary
+    identifier: LicenseRef-Proprietary
+servers:
+  - url: http://localhost:4000/v1
+    description: Local development
+security:
+  - cookieAuth: []
+  - bearerAuth: []
+tags:
+  - name: auth
+    description: Registration, login and session
+  - name: links
+    description: Redirect links
+  - name: domains
+    description: Custom domains
+  - name: whitelist
+    description: Global IP whitelist
+  - name: analytics
+    description: Analytics and decision log
+  - name: stream
+    description: Live decision stream (SSE)
+  - name: abuse
+    description: Abuse reports and takedown
+  - name: privacy
+    description: Privacy and data deletion
+  - name: audit
+    description: Audit log
+  - name: health
+    description: Health
+  - name: org
+    description: Organisation members and invites
+  - name: totp
+    description: TOTP two-factor authentication
+  - name: apikeys
+    description: API keys (bearer authentication)
+  - name: admin
+    description: Platform administration (platformRole admin)
+  - name: detection
+    description: Signal catalogue, signal analytics and ground-truth labels
+  - name: conversions
+    description: Click-id conversions (postback) and conversion analytics
+  - name: credential-abuse
+    description: Login-risk scoring for the operator's own logins
+  - name: alerts
+    description: Alert rules, channels and history
+  - name: models
+    description: ML model registry (platform admin)
+
+paths:
+  /healthz:
+    get:
+      tags: [health]
+      operationId: getHealth
+      summary: Liveness and dependency status (always 200; `status` is `degraded` when a dependency is down)
+      security: []
+      responses:
+        "200":
+          description: Service is up
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Health" }
+              example: { status: ok, deps: { postgres: ok, redis: ok, clickhouse: ok, nats: ok } }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /auth/register:
+    post:
+      tags: [auth]
+      operationId: register
+      summary: Register a user and create an organisation
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/RegisterRequest" }
+            example: { email: alice@example.com, password: correct-horse-battery, name: Alice, orgName: Acme }
+      responses:
+        "201":
+          description: Registered; session cookie set
+          headers:
+            Set-Cookie: { $ref: "#/components/headers/SetSession" }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Me" }
+        "400": { $ref: "#/components/responses/BadRequestPassword" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /auth/login:
+    post:
+      tags: [auth]
+      operationId: login
+      summary: Log in (answers `totpRequired` + `loginTicket` instead of a session when TOTP is enabled)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LoginRequest" }
+            example: { email: alice@example.com, password: correct-horse-battery }
+      responses:
+        "200":
+          description: Logged in (session cookie set), or TOTP required (no cookie)
+          headers:
+            Set-Cookie: { $ref: "#/components/headers/SetSession" }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LoginResponse" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /auth/logout:
+    post:
+      tags: [auth]
+      operationId: logout
+      summary: Log out (clears the session cookie)
+      responses:
+        "204": { description: Logged out }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /auth/me:
+    get:
+      tags: [auth]
+      operationId: getMe
+      summary: Current user, organisation and role
+      responses:
+        "200":
+          description: Current identity
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Me" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /links:
+    get:
+      tags: [links]
+      operationId: listLinks
+      summary: List links
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+        - { name: status, in: query, schema: { $ref: "#/components/schemas/LinkStatus" } }
+        - { name: q, in: query, description: "Free-text search over slug, title and destination", schema: { type: string } }
+        - { name: tag, in: query, description: "Only links carrying this exact tag", schema: { type: string, maxLength: 40 } }
+      responses:
+        "200":
+          description: A page of links
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LinkPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    post:
+      tags: [links]
+      operationId: createLink
+      summary: Create a link
+      description: "422 `unknown_signal` (details.signals) when `protection.overrides` names a signal that is not in GET /signals."
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LinkCreate" }
+            example:
+              destinationUrl: https://shop.example.com/p?aff=123
+              slug: abc123
+              title: Spring campaign
+              protection: { mode: balanced, challengeType: invisible, botAction: decoy }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Link" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "422": { $ref: "#/components/responses/Unprocessable" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /links/{id}:
+    parameters:
+      - { $ref: "#/components/parameters/LinkId" }
+    get:
+      tags: [links]
+      operationId: getLink
+      summary: Get a link
+      responses:
+        "200":
+          description: The link
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Link" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    patch:
+      tags: [links]
+      operationId: updateLink
+      summary: Update a link
+      description: "Omitted `protection.sensor` / `protection.overrides` keep their value. 422 `unknown_signal` (details.signals) for unknown override IDs."
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LinkUpdate" }
+            example: { status: paused }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Link" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "422": { $ref: "#/components/responses/Unprocessable" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+    delete:
+      tags: [links]
+      operationId: deleteLink
+      summary: Delete a link
+      responses:
+        "204": { description: Deleted }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /links/{id}/qr:
+    parameters:
+      - { $ref: "#/components/parameters/LinkId" }
+    get:
+      tags: [links]
+      operationId: getLinkQr
+      summary: QR code for the link's short URL
+      parameters:
+        - { name: format, in: query, schema: { type: string, enum: [png, svg], default: png } }
+        - { name: size, in: query, schema: { type: integer, minimum: 64, maximum: 2048, default: 256 } }
+      responses:
+        "200":
+          description: QR image
+          content:
+            image/png:
+              schema: { type: string, contentEncoding: base64 }
+            image/svg+xml:
+              schema: { type: string }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /domains:
+    get:
+      tags: [domains]
+      operationId: listDomains
+      summary: List custom domains
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of domains
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DomainPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    post:
+      tags: [domains]
+      operationId: createDomain
+      summary: Add a custom domain (starts in `pending`)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/DomainCreate" }
+            example: { host: go.brand.example }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Domain" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /domains/{id}/verify:
+    post:
+      tags: [domains]
+      operationId: verifyDomain
+      summary: Check the DNS TXT record and mark the domain verified
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200":
+          description: Verification result (status `verified` or `failed`)
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Domain" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /domains/{id}:
+    delete:
+      tags: [domains]
+      operationId: deleteDomain
+      summary: Remove a domain
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "204": { description: Deleted }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "409": { $ref: "#/components/responses/Conflict" }
+
+  /whitelist:
+    get:
+      tags: [whitelist]
+      operationId: listWhitelist
+      summary: List whitelisted CIDRs
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of entries
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/WhitelistPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    post:
+      tags: [whitelist]
+      operationId: createWhitelistEntry
+      summary: Whitelist an IP or CIDR (always passes, regardless of signals)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/WhitelistCreate" }
+            example: { cidr: 203.0.113.0/24, note: Office }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/WhitelistEntry" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /whitelist/{id}:
+    delete:
+      tags: [whitelist]
+      operationId: deleteWhitelistEntry
+      summary: Remove a whitelist entry
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "204": { description: Deleted }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /analytics/overview:
+    get:
+      tags: [analytics]
+      operationId: getAnalyticsOverview
+      summary: Totals for a period
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: Overview
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Overview" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /analytics/timeseries:
+    get:
+      tags: [analytics]
+      operationId: getAnalyticsTimeseries
+      summary: Bucketed time series
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { name: interval, in: query, required: true, schema: { type: string, enum: [minute, hour, day] } }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: Points
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items: { $ref: "#/components/schemas/TimeseriesPoint" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /analytics/breakdown:
+    get:
+      tags: [analytics]
+      operationId: getAnalyticsBreakdown
+      summary: Breakdown by a dimension
+      parameters:
+        - name: dimension
+          in: query
+          required: true
+          schema: { type: string, enum: [country, device_type, os, browser, category, asn_class, action] }
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: Rows
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items: { $ref: "#/components/schemas/BreakdownRow" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /analytics/decisions:
+    get:
+      tags: [analytics]
+      operationId: listDecisions
+      summary: Decision log with signals (explainability)
+      description: >
+        One entry per request: the request-phase event with its sensor-phase event merged (final verdict; phase-1 and sensor-phase signals separately).
+        `action`/`category` filters match the final verdict and are applied while scanning, so a page can hold fewer than `limit` items while `nextCursor` is set.
+        Without `from` the lookback is 30 days.
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+        - { name: action, in: query, schema: { $ref: "#/components/schemas/DecisionAction" } }
+        - { name: category, in: query, schema: { type: string } }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of decisions
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DecisionLogPage" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /analytics/export:
+    get:
+      tags: [analytics]
+      operationId: exportAnalytics
+      summary: Export decision events
+      parameters:
+        - { name: format, in: query, required: true, schema: { type: string, enum: [csv, json] } }
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: Export file
+          content:
+            text/csv:
+              schema: { type: string }
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/DecisionLogEntry" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /stream/decisions:
+    get:
+      tags: [stream]
+      operationId: streamDecisions
+      summary: Live decisions (Server-Sent Events, org-scoped)
+      description: Event name `decision`, data is a DecisionLogEntry JSON. Heartbeat comment every 15 s.
+      responses:
+        "200":
+          description: SSE stream
+          content:
+            text/event-stream:
+              schema: { type: string }
+              example: "event: decision\ndata: {\"event_id\":\"…\"}\n\n"
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /abuse/reports:
+    post:
+      tags: [abuse]
+      operationId: createAbuseReport
+      summary: Report an abusive link (public, rate-limited)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AbuseReportCreate" }
+            example: { url: "https://go.example/abc123", reason: phishing, details: Pretends to be a bank }
+      responses:
+        "201":
+          description: Report received
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AbuseReport" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+    get:
+      tags: [abuse]
+      operationId: listAbuseReports
+      summary: List abuse reports (admin)
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+        - { name: status, in: query, schema: { $ref: "#/components/schemas/AbuseStatus" } }
+      responses:
+        "200":
+          description: A page of reports
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AbuseReportPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /abuse/reports/{id}:
+    patch:
+      tags: [abuse]
+      operationId: updateAbuseReport
+      summary: Action or dismiss a report (admin; `actioned` disables the link)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { $ref: "#/components/schemas/AbuseStatus" }
+            example: { status: actioned }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AbuseReport" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /privacy/delete:
+    post:
+      tags: [privacy]
+      operationId: privacyDelete
+      summary: Delete all analytics events for an IP hash
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              minProperties: 1
+              properties:
+                ip: { type: string, description: Raw IP (hashed server-side; never stored) }
+                ipHash: { type: string, pattern: "^[0-9a-f]{32}$" }
+            example: { ipHash: 37957bf3207ca9bd9c237df1b0dc09a4 }
+      responses:
+        "202":
+          description: Deletion scheduled
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ipHash]
+                properties:
+                  ipHash: { type: string }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /audit-log:
+    get:
+      tags: [audit]
+      operationId: listAuditLog
+      summary: Audit log of configuration changes
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of entries
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AuditPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /auth/totp/setup:
+    post:
+      tags: [totp]
+      operationId: totpSetup
+      summary: Start TOTP enrolment (RFC 6238, SHA-1, 6 digits, 30 s). Returns a fresh secret; 2FA stays off until enabled
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: Secret and provisioning data
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/TotpSetup" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /auth/totp/enable:
+    post:
+      tags: [totp]
+      operationId: totpEnable
+      summary: Enable TOTP after verifying a code; returns the ten recovery codes (shown once)
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/TotpCode" }
+            example: { code: "123456" }
+      responses:
+        "200":
+          description: TOTP enabled
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/TotpEnabled" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /auth/totp/disable:
+    post:
+      tags: [totp]
+      operationId: totpDisable
+      summary: Disable TOTP (requires a valid authenticator code or an unused recovery code)
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/TotpDisableRequest" }
+            examples:
+              code: { value: { code: "123456" } }
+              recoveryCode: { value: { recoveryCode: "abcd-efgh-ijkl" } }
+      responses:
+        "204": { description: TOTP disabled }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /auth/login/totp:
+    post:
+      tags: [totp]
+      operationId: loginTotp
+      summary: Complete a login that returned `totpRequired` (code or recovery code; a used TOTP step is refused)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LoginTotpRequest" }
+            example: { loginTicket: "eyJ...", code: "123456" }
+      responses:
+        "200":
+          description: Logged in; session cookie set
+          headers:
+            Set-Cookie: { $ref: "#/components/headers/SetSession" }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Me" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /auth/accept-invite:
+    post:
+      tags: [org]
+      operationId: acceptInvite
+      summary: Accept an organisation invite (single-use token, 72 h) and set a password
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AcceptInviteRequest" }
+      responses:
+        "200":
+          description: Invite accepted; session cookie set
+          headers:
+            Set-Cookie: { $ref: "#/components/headers/SetSession" }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Me" }
+        "400": { $ref: "#/components/responses/BadRequestPassword" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /org:
+    get:
+      tags: [org]
+      operationId: getOrg
+      summary: The caller's organisation, including its cross-site pooling mode
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: The organisation
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrgDetail" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    patch:
+      tags: [org]
+      operationId: updateOrg
+      summary: Change the organisation's cross-site pooling mode and/or external CAPTCHA provider (owner/admin, audit-logged)
+      description: |
+        Either field can be patched alone. `captcha` configures the opt-in external CAPTCHA provider (architecture 18.2): the secret is
+        write-only (stored AES-256-GCM encrypted, never returned, `secretSet` tells whether one exists), a provider other than `none`
+        needs a site key and a secret, switching to `none` deletes the secret; audited as `org.captcha_change` without the secret.
+        Answers `409 captcha_key_missing` when the installation has no `AB_CAPTCHA_KEY`.
+        `pooling` controls the cross-site telemetry pool (architecture 17.3). `consume` (default) uses the pool's
+        verdicts about other organisations' traffic and shares nothing; `contribute` also shares keyed, irreversible
+        pool identifiers of bot verdicts (never raw IPs, device hashes or keys); `off` neither reads nor shares.
+        The change is audited (`org.pooling_change`) and published to the edge within seconds.
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/OrgUpdateRequest" }
+            example: { pooling: contribute }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrgDetail" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /org/members:
+    get:
+      tags: [org]
+      operationId: listMembers
+      summary: List organisation members
+      security:
+        - cookieAuth: []
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of members
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MemberPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+    post:
+      tags: [org]
+      operationId: inviteMember
+      summary: Invite a member (owner/admin). No e-mail is sent; the single-use invite link is returned once
+      description: |
+        Invites are for **new e-mail addresses only**: an e-mail that already has an account (in this or any other
+        organisation) is refused with `409` and error code `already_registered`. A pending invite is not a member: the
+        invitee has no access, does not count towards the "an org always keeps at least one owner" rule and is listed by
+        `GET /org/members` with `status: invited` until the invite is accepted (`POST /auth/accept-invite`).
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/MemberInviteRequest" }
+            example: { email: bob@example.com, name: Bob, role: member }
+      responses:
+        "201":
+          description: Member created (pending) with an invite link valid 72 h
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MemberInvite" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "409": { description: "`already_registered`: that e-mail already has an account", content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } } }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /org/members/{userId}:
+    patch:
+      tags: [org]
+      operationId: updateMember
+      summary: Change a member's role (an org always keeps at least one owner)
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: userId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [role]
+              properties:
+                role: { $ref: "#/components/schemas/Role" }
+            example: { role: admin }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Member" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+    delete:
+      tags: [org]
+      operationId: removeMember
+      summary: Remove a member (an org always keeps at least one owner)
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: userId, in: path, required: true, schema: { type: string } }
+      responses:
+        "204": { description: Removed }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+
+  /api-keys:
+    get:
+      tags: [apikeys]
+      operationId: listApiKeys
+      summary: List API keys (secrets are never returned)
+      security:
+        - cookieAuth: []
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of keys
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ApiKeyPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+    post:
+      tags: [apikeys]
+      operationId: createApiKey
+      summary: Create an API key. The full key `ab_<8-char prefix>_<32-char secret>` is returned once and stored as SHA-256
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ApiKeyCreate" }
+            example: { name: CI, scopes: ["links:read", "analytics:read"] }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ApiKeyCreated" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /api-keys/{id}:
+    delete:
+      tags: [apikeys]
+      operationId: revokeApiKey
+      summary: Revoke an API key
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "204": { description: Revoked }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /admin/abuse/reports:
+    get:
+      tags: [admin]
+      operationId: adminListAbuseReports
+      summary: List abuse reports across all organisations (platform admin only)
+      security:
+        - cookieAuth: []
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+        - { name: status, in: query, schema: { $ref: "#/components/schemas/AbuseStatus" } }
+        - name: host
+          in: query
+          description: Only reports whose reported URL has this host (case-insensitive exact match, the port is ignored)
+          schema: { type: string, pattern: "^[A-Za-z0-9.-]{1,253}$" }
+      responses:
+        "200":
+          description: A page of reports (with the owning organisation and link when the reported URL resolved to one)
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminAbuseReportPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /admin/abuse/reports/{id}:
+    patch:
+      tags: [admin]
+      operationId: adminUpdateAbuseReport
+      summary: Action or dismiss a report (platform admin only); `actioned` sets the reported link to `disabled_abuse` in any org
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { $ref: "#/components/schemas/AbuseStatus" }
+            example: { status: actioned }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminAbuseReport" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /signals:
+    get:
+      tags: [detection]
+      operationId: listSignals
+      summary: Signal catalogue (contracts/signal-catalog.json), sorted by ID
+      description: Served with an `ETag`; `If-None-Match` revalidation answers 304.
+      responses:
+        "304": { description: Not modified }
+        "200":
+          description: All registered signal definitions
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/SignalDef" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
+  /analytics/signals:
+    get:
+      tags: [analytics, detection]
+      operationId: getAnalyticsSignals
+      summary: Per-signal hit statistics for a period (final-verdict events)
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: One row per signal that fired
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/SignalStat" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /analytics/labels:
+    post:
+      tags: [analytics, detection]
+      operationId: createDecisionLabel
+      summary: Record a manual ground-truth label for a request (stored in antibot.decision_labels, source `manual`)
+      description: "404 when the request ID does not exist in the caller's org. Role member or higher. With an API key only the dev-only scope `labels:harness` is accepted on this route."
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/DecisionLabelCreate" }
+            example: { requestId: req-0001, label: bot, note: Confirmed click farm }
+      responses:
+        "201":
+          description: Label stored
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DecisionLabel" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /conversions:
+    post:
+      tags: [conversions]
+      operationId: createConversion
+      summary: Server postback for a conversion (links it to a click through the click id)
+      description: >
+        API key scope `conversions:write` (or a session, role member or higher). `clickId` is the `ab_cid` value the visitor carried to the destination.
+        Idempotent per `(org, request, conversionId)`: re-posting the same `conversionId` is accepted and stored once.
+        Publishes a `ConversionEvent` (source `postback`).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ConversionCreate" }
+            example: { clickId: "MDE5MmYz.QUJDREVGR0hJSktMTU5P", value: 49.9, currency: CHF, conversionId: order-10042 }
+      responses:
+        "202":
+          description: Accepted
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ConversionAccepted" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "422": { $ref: "#/components/responses/Unprocessable", description: "Unknown click id (error code `unknown_click_id`): malformed, forged, expired, unknown or of another org - indistinguishable on purpose" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "503": { description: "The conversion pipeline (NATS) is unavailable (error code `unavailable`)", content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } } }
+
+  /analytics/conversions:
+    get:
+      tags: [conversions]
+      operationId: getAnalyticsConversions
+      summary: Conversions joined to each request's final verdict (conversion rate human vs bot)
+      description: Bot conversions are a fraud signal. Without `from` the lookback is 30 days.
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { $ref: "#/components/parameters/LinkIdQuery" }
+      responses:
+        "200":
+          description: Totals and a row per final verdict
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ConversionStats" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /risk/login:
+    post:
+      tags: [credential-abuse]
+      operationId: scoreLogin
+      summary: Score a login attempt of the operator's own site (credential stuffing, password spray, velocity)
+      description: >
+        API key scope `risk:write`. `username` is HMAC'd per org on arrival and never stored raw; `passwordFingerprint` is an opaque operator-side keyed hash
+        (never the password). Supply `ip` or `ipHash`. Publishes a `LoginRiskEvent`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LoginRiskRequest" }
+            example: { username: alice@example.com, ip: 203.0.113.7, outcome: failure, passwordFingerprint: 7d793037a0760186 }
+      responses:
+        "200":
+          description: Risk verdict
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LoginRiskResponse" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /analytics/login-risk:
+    get:
+      tags: [credential-abuse]
+      operationId: getAnalyticsLoginRisk
+      summary: Login-risk statistics (attempts, failures, flags, actions)
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+      responses:
+        "200":
+          description: Totals, flag counts and a time series
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LoginRiskStats" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /alerts/rules:
+    get:
+      tags: [alerts]
+      operationId: listAlertRules
+      summary: List alert rules
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of rules
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertRulePage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+    post:
+      tags: [alerts]
+      operationId: createAlertRule
+      summary: Create an alert rule (role admin or higher; API key scope `alerts:write`)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AlertRuleCreate" }
+            example: { name: Bot spike, type: bot_rate_spike, threshold: { rate: 0.4, minClicks: 100 }, windowSeconds: 900, cooldownSeconds: 3600, channelIds: ["ch_1"] }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertRule" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /alerts/rules/{id}:
+    patch:
+      tags: [alerts]
+      operationId: updateAlertRule
+      summary: Update an alert rule
+      parameters:
+        - { $ref: "#/components/parameters/LinkId" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AlertRuleUpdate" }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertRule" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+    delete:
+      tags: [alerts]
+      operationId: deleteAlertRule
+      summary: Delete an alert rule
+      parameters:
+        - { $ref: "#/components/parameters/LinkId" }
+      responses:
+        "204": { description: Deleted }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /alerts/channels:
+    get:
+      tags: [alerts]
+      operationId: listAlertChannels
+      summary: List alert channels (secrets and tokens are never returned)
+      parameters:
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of channels
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertChannelPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+    post:
+      tags: [alerts]
+      operationId: createAlertChannel
+      summary: Create an alert channel (webhook or telegram); secrets are encrypted at rest
+      description: Webhook URLs must be HTTPS (except localhost in dev). Webhook deliveries carry `X-Antibot-Signature` (`t=<unix>,v1=<hex HMAC-SHA256(secret, t + "." + body)>`).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AlertChannelCreate" }
+            example: { type: webhook, name: Ops webhook, url: "https://hooks.example.com/antibot", secret: whsec_0123456789abcdef }
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertChannel" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "422": { $ref: "#/components/responses/Unprocessable", description: "Webhook URL refused (error code `invalid_webhook_url`, `details.reason`: https_required, blocked_address, credentials_in_url, invalid_url)" }
+
+  /alerts/channels/{id}:
+    patch:
+      tags: [alerts]
+      operationId: updateAlertChannel
+      summary: Update an alert channel
+      parameters:
+        - { $ref: "#/components/parameters/LinkId" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/AlertChannelUpdate" }
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertChannel" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+        "422": { $ref: "#/components/responses/Unprocessable", description: "Webhook URL refused (error code `invalid_webhook_url`)" }
+    delete:
+      tags: [alerts]
+      operationId: deleteAlertChannel
+      summary: Delete an alert channel (removed from every rule)
+      parameters:
+        - { $ref: "#/components/parameters/LinkId" }
+      responses:
+        "204": { description: Deleted }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /alerts/channels/{id}/test:
+    post:
+      tags: [alerts]
+      operationId: testAlertChannel
+      summary: Send a test notification through a channel and record the delivery
+      parameters:
+        - { $ref: "#/components/parameters/LinkId" }
+      responses:
+        "200":
+          description: Delivery result (a failed delivery is still a 200 with `status` failed)
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertDelivery" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+
+  /alerts/events:
+    get:
+      tags: [alerts]
+      operationId: listAlertEvents
+      summary: Alert history with delivery results
+      parameters:
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+        - { name: ruleId, in: query, schema: { type: string } }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Cursor" }
+      responses:
+        "200":
+          description: A page of fired alerts
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AlertEventPage" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /models:
+    get:
+      tags: [models]
+      operationId: listModels
+      summary: ML models in the registry (platform admin only; models are global)
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: Models, newest first
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Model" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+
+  /models/{version}/activate:
+    post:
+      tags: [models]
+      operationId: activateModel
+      summary: Activate a model in shadow or active mode (platform admin only)
+      description: In mode `active`, orgs not listed in `activeOrgs` keep running the model in shadow. Publishes `model.changed`.
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: version, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ModelActivate" }
+            example: { mode: active, activeOrgs: ["9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10"] }
+      responses:
+        "200":
+          description: Activated
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Model" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "415": { $ref: "#/components/responses/UnsupportedMediaType" }
+
+  /models/{version}/shadow-metrics:
+    get:
+      tags: [models]
+      operationId: getModelShadowMetrics
+      summary: Shadow vs rule-only metrics of a model (platform admin only)
+      security:
+        - cookieAuth: []
+      parameters:
+        - { name: version, in: path, required: true, schema: { type: string } }
+        - { $ref: "#/components/parameters/From" }
+        - { $ref: "#/components/parameters/To" }
+      responses:
+        "200":
+          description: Agreement and flip statistics
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ModelShadowMetrics" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+components:
+  securitySchemes:
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: ab_session
+      description: HttpOnly, SameSite=Lax session cookie (Secure in prod).
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: "ab_<8-char prefix>_<32-char secret>"
+      description: >
+        API key. Scopes `links:read`, `links:write`, `analytics:read`, `whitelist:write`, `conversions:write`, `risk:write`, `alerts:write`; a key used outside its scope gets 403.
+        Rate limited per key (429). Use is audit-logged.
+
+  headers:
+    SetSession:
+      description: Sets the `ab_session` cookie.
+      schema: { type: string }
+
+  parameters:
+    Limit:
+      name: limit
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 200, default: 50 }
+    Cursor:
+      name: cursor
+      in: query
+      description: Opaque cursor from a previous `nextCursor`.
+      schema: { type: string }
+    From:
+      name: from
+      in: query
+      description: Start of period (inclusive, RFC 3339).
+      schema: { type: string, format: date-time }
+    To:
+      name: to
+      in: query
+      description: End of period (exclusive, RFC 3339).
+      schema: { type: string, format: date-time }
+    LinkIdQuery:
+      name: linkId
+      in: query
+      schema: { type: string }
+    LinkId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string }
+
+  responses:
+    BadRequest:
+      description: Invalid request
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: bad_request, message: Invalid body, details: {} } }
+    BadRequestPassword:
+      description: Invalid request. Error code `breached_password` when the password appears in a known breach (HIBP k-anonymity check; network errors fail open)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: breached_password, message: This password appeared in a data breach, details: {} } }
+    Unauthorized:
+      description: Not authenticated
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: unauthorized, message: Authentication required, details: {} } }
+    Forbidden:
+      description: Not allowed
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: forbidden, message: Insufficient role, details: {} } }
+    NotFound:
+      description: Not found
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: not_found, message: Not found, details: {} } }
+    Conflict:
+      description: Conflict
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: conflict, message: Already exists, details: {} } }
+    Unprocessable:
+      description: Semantically invalid (e.g. destination rejected by screening)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: destination_rejected, message: Destination is blocked, details: {} } }
+    UnsupportedMediaType:
+      description: Request body is not application/json
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: unsupported_media_type, message: Content-Type must be application/json, details: {} } }
+    TooManyRequests:
+      description: Rate limited
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+          example: { error: { code: rate_limited, message: Too many requests, details: {} } }
+
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            details: { type: object, additionalProperties: true }
+
+    Health:
+      type: object
+      required: [status, deps]
+      properties:
+        status: { type: string, enum: [ok, degraded] }
+        deps:
+          type: object
+          required: [postgres, redis, clickhouse, nats]
+          properties:
+            postgres: { $ref: "#/components/schemas/DepStatus" }
+            redis: { $ref: "#/components/schemas/DepStatus" }
+            clickhouse: { $ref: "#/components/schemas/DepStatus" }
+            nats: { $ref: "#/components/schemas/DepStatus" }
+    DepStatus:
+      type: string
+      enum: [ok, down]
+
+    User:
+      type: object
+      required: [id, email, name, createdAt]
+      properties:
+        id: { type: string }
+        email: { type: string, format: email }
+        name: { type: string }
+        createdAt: { type: string, format: date-time }
+    Org:
+      type: object
+      required: [id, name]
+      properties:
+        id: { type: string }
+        name: { type: string }
+    Role:
+      type: string
+      enum: [owner, admin, member, viewer]
+    Me:
+      type: object
+      required: [user, org, role, totpEnabled]
+      properties:
+        user: { $ref: "#/components/schemas/User" }
+        org: { $ref: "#/components/schemas/Org" }
+        role: { $ref: "#/components/schemas/Role" }
+        platformRole: { type: [string, "null"], enum: [admin, null], description: "Platform administrator flag (granted by AB_PLATFORM_ADMIN_EMAILS)" }
+        totpEnabled: { type: boolean, description: "Whether two-step verification (TOTP) is enabled for this user" }
+    RegisterRequest:
+      type: object
+      required: [email, password, name, orgName]
+      properties:
+        email: { type: string, format: email }
+        password: { type: string, minLength: 10 }
+        name: { type: string, minLength: 1 }
+        orgName: { type: string, minLength: 1 }
+    LoginRequest:
+      type: object
+      required: [email, password]
+      properties:
+        email: { type: string, format: email }
+        password: { type: string }
+
+    LinkStatus:
+      type: string
+      enum: [active, paused, disabled, disabled_abuse]
+    Mode:
+      type: string
+      enum: [strict, balanced, permissive]
+    ChallengeType:
+      type: string
+      enum: [none, invisible, pow, interactive, captcha]
+      description: >
+        Escalation for ambiguous visitors (architecture 16.1). `invisible` = M1 token page; `pow` = proof-of-work page; `interactive` = PoW then a puzzle
+        (needs AB_INTERACTIVE_ENABLED=1; never in permissive mode, where it behaves as `invisible`); `none` = never challenge; `captcha` = the org's external CAPTCHA provider page directly (architecture 18.2; behaves as `pow` when the org has no provider and as `invisible` in permissive mode).
+        New links created without `challengeType` default to `pow` (strict/balanced) or `invisible` (permissive); stored links keep their explicit value.
+    BotAction:
+      type: string
+      enum: [decoy, tarpit, block, notfound]
+      description: >
+        What a detected bot receives. `notfound` answers with the same 404 page as a link that does not exist (architecture 18.1).
+    ParamMode:
+      type: string
+      enum: [destination_wins, incoming_wins, drop_incoming]
+    Protection:
+      type: object
+      required: [mode, challengeType, botAction]
+      properties:
+        mode: { $ref: "#/components/schemas/Mode" }
+        challengeType: { $ref: "#/components/schemas/ChallengeType" }
+        botAction: { $ref: "#/components/schemas/BotAction" }
+        decoyUrl: { type: [string, "null"], format: uri }
+        sensor: { $ref: "#/components/schemas/SensorMode" }
+        overrides: { $ref: "#/components/schemas/ProtectionOverrides" }
+    TargetingRule:
+      type: object
+      required: [id, priority, match, destinationUrl]
+      properties:
+        id: { type: string }
+        priority: { type: integer }
+        match:
+          type: object
+          properties:
+            countries: { type: array, items: { type: string, pattern: "^[A-Z]{2}$" } }
+            devices:
+              type: array
+              items: { type: string, enum: [mobile, tablet, desktop, bot, unknown] }
+            os:
+              type: array
+              items: { type: string, enum: [ios, android, windows, macos, linux, chromeos, other] }
+        destinationUrl: { type: string, format: uri }
+    GeoFence:
+      type: object
+      required: [mode, countries]
+      properties:
+        mode: { type: string, enum: [allow, deny] }
+        countries: { type: array, items: { type: string, pattern: "^[A-Z]{2}$" } }
+    Link:
+      type: object
+      required: [id, orgId, host, slug, shortUrl, destinationUrl, title, tags, status, protection, targeting, paramMode, clickCount, createdAt, updatedAt]
+      properties:
+        id: { type: string }
+        orgId: { type: string }
+        host: { type: string, description: 'Host of the short URL, or "_default"' }
+        slug: { type: string }
+        shortUrl: { type: string, format: uri }
+        destinationUrl: { type: string, format: uri }
+        title: { type: string }
+        tags: { type: array, items: { type: string } }
+        status: { $ref: "#/components/schemas/LinkStatus" }
+        protection: { $ref: "#/components/schemas/Protection" }
+        targeting: { type: array, items: { $ref: "#/components/schemas/TargetingRule" } }
+        geoFence: { oneOf: [{ type: "null" }, { $ref: "#/components/schemas/GeoFence" }] }
+        expiresAt: { type: [string, "null"], format: date-time }
+        clickCap: { type: [integer, "null"], minimum: 1 }
+        clickCount: { type: integer, minimum: 0 }
+        paramMode: { $ref: "#/components/schemas/ParamMode" }
+        appendParams: { type: [object, "null"], additionalProperties: { type: string } }
+        fallbackUrl: { type: [string, "null"], format: uri }
+        tracking: { $ref: "#/components/schemas/Tracking" }
+        canary: { type: boolean, default: false, description: "Canary link, meant to be hidden on the operator's site: any request-phase click is a bot signal" }
+        createdAt: { type: string, format: date-time }
+        updatedAt: { type: string, format: date-time }
+      example:
+        id: 3f6c1f0e-5a4b-4c1e-9d1a-0b6a7e2b9a01
+        orgId: 9b2f7d54-1c3e-4f6a-8a55-2f1d4b7c6e10
+        host: _default
+        slug: abc123
+        shortUrl: https://localhost:8443/abc123
+        destinationUrl: https://shop.example.com/p?aff=123
+        title: Spring campaign
+        tags: [spring]
+        status: active
+        protection: { mode: balanced, challengeType: invisible, botAction: decoy, decoyUrl: null }
+        targeting: []
+        geoFence: null
+        expiresAt: null
+        clickCap: null
+        clickCount: 42
+        paramMode: destination_wins
+        appendParams: null
+        fallbackUrl: null
+        createdAt: "2026-11-24T18:00:00Z"
+        updatedAt: "2026-11-24T18:00:00Z"
+    LinkCreate:
+      type: object
+      required: [destinationUrl]
+      properties:
+        host: { type: string, description: Custom (verified) domain host; default shared domain if omitted }
+        slug: { type: string, pattern: "^[A-Za-z0-9_-]{3,64}$", description: Generated when omitted }
+        destinationUrl: { type: string, format: uri }
+        title: { type: string }
+        tags: { type: array, items: { type: string } }
+        protection: { $ref: "#/components/schemas/Protection" }
+        targeting: { type: array, items: { $ref: "#/components/schemas/TargetingRule" } }
+        geoFence: { oneOf: [{ type: "null" }, { $ref: "#/components/schemas/GeoFence" }] }
+        expiresAt: { type: [string, "null"], format: date-time }
+        clickCap: { type: [integer, "null"], minimum: 1 }
+        paramMode: { $ref: "#/components/schemas/ParamMode" }
+        appendParams: { type: [object, "null"], additionalProperties: { type: string } }
+        fallbackUrl: { type: [string, "null"], format: uri }
+        tracking: { $ref: "#/components/schemas/Tracking" }
+        canary: { type: boolean }
+    LinkUpdate:
+      type: object
+      minProperties: 1
+      properties:
+        destinationUrl: { type: string, format: uri }
+        title: { type: string }
+        tags: { type: array, items: { type: string } }
+        status: { $ref: "#/components/schemas/LinkStatus" }
+        protection: { $ref: "#/components/schemas/Protection" }
+        targeting: { type: array, items: { $ref: "#/components/schemas/TargetingRule" } }
+        geoFence: { oneOf: [{ type: "null" }, { $ref: "#/components/schemas/GeoFence" }] }
+        expiresAt: { type: [string, "null"], format: date-time }
+        clickCap: { type: [integer, "null"], minimum: 1 }
+        paramMode: { $ref: "#/components/schemas/ParamMode" }
+        appendParams: { type: [object, "null"], additionalProperties: { type: string } }
+        fallbackUrl: { type: [string, "null"], format: uri }
+        tracking: { $ref: "#/components/schemas/Tracking" }
+        canary: { type: boolean }
+    LinkPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/Link" } }
+        nextCursor: { type: [string, "null"] }
+
+    Domain:
+      type: object
+      required: [id, host, status, verification, createdAt]
+      properties:
+        id: { type: string }
+        host: { type: string }
+        status: { type: string, enum: [pending, verified, failed] }
+        verification:
+          type: object
+          required: [recordName, recordType, recordValue]
+          properties:
+            recordName: { type: string }
+            recordType: { type: string, const: TXT }
+            recordValue: { type: string }
+        defaultDecoyUrl: { type: [string, "null"], format: uri }
+        createdAt: { type: string, format: date-time }
+        verifiedAt: { type: [string, "null"], format: date-time }
+        tls:
+          description: >-
+            On-demand TLS certificate status written by the edge (architecture 17.2); null when the edge has not
+            attempted issuance for this host (ACME disabled, domain unverified, or not yet requested).
+          oneOf:
+            - $ref: "#/components/schemas/DomainTls"
+            - type: "null"
+    DomainTls:
+      type: object
+      required: [state, notAfter, lastError, updatedAt]
+      properties:
+        state: { type: string, enum: [pending, valid, failed] }
+        notAfter: { type: [string, "null"], format: date-time, description: Expiry of the installed certificate }
+        lastError: { type: [string, "null"], description: Last issuance error (truncated) }
+        updatedAt: { type: string, format: date-time }
+    DomainCreate:
+      type: object
+      required: [host]
+      properties:
+        host: { type: string }
+        defaultDecoyUrl: { type: [string, "null"], format: uri }
+    DomainPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/Domain" } }
+        nextCursor: { type: [string, "null"] }
+
+    WhitelistEntry:
+      type: object
+      required: [id, cidr, createdAt, createdBy]
+      properties:
+        id: { type: string }
+        cidr: { type: string, description: "IPv4/IPv6 address or CIDR, e.g. 1.2.3.4/32" }
+        note: { type: [string, "null"] }
+        createdAt: { type: string, format: date-time }
+        createdBy: { type: string }
+    WhitelistCreate:
+      type: object
+      required: [cidr]
+      properties:
+        cidr: { type: string }
+        note: { type: [string, "null"] }
+    WhitelistPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/WhitelistEntry" } }
+        nextCursor: { type: [string, "null"] }
+
+    AbuseStatus:
+      type: string
+      enum: [open, actioned, dismissed]
+    AbuseReport:
+      type: object
+      required: [id, url, reason, status, createdAt]
+      properties:
+        id: { type: string }
+        url: { type: string }
+        reason: { type: string }
+        details: { type: [string, "null"] }
+        status: { $ref: "#/components/schemas/AbuseStatus" }
+        createdAt: { type: string, format: date-time }
+    AdminAbuseReport:
+      description: An abuse report as seen by the platform admin
+      allOf:
+        - { $ref: "#/components/schemas/AbuseReport" }
+        - type: object
+          required: [orgId, linkId]
+          properties:
+            orgId: { type: [string, "null"], description: Organisation owning the reported link; null when the URL did not resolve to a link }
+            linkId: { type: [string, "null"], description: Reported link; null when the URL did not resolve to a link }
+    AdminAbuseReportPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AdminAbuseReport" } }
+        nextCursor: { type: [string, "null"] }
+    AbuseReportCreate:
+      type: object
+      required: [url, reason]
+      properties:
+        url: { type: string }
+        reason: { type: string }
+        details: { type: string }
+    AbuseReportPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AbuseReport" } }
+        nextCursor: { type: [string, "null"] }
+
+    AuditEntry:
+      type: object
+      required: [id, actorId, action, entityType, entityId, createdAt]
+      properties:
+        id: { type: string }
+        actorId: { type: string }
+        action: { type: string }
+        entityType: { type: string }
+        entityId: { type: string }
+        diff: { type: [object, "null"], additionalProperties: true }
+        createdAt: { type: string, format: date-time }
+    AuditPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AuditEntry" } }
+        nextCursor: { type: [string, "null"] }
+
+    DecisionAction:
+      type: string
+      enum: [ALLOW, CHALLENGE, BLOCK, DECEIVE, WHITELIST, NONE]
+    Overview:
+      type: object
+      required: [from, to, totals, botsByCategory, humanRate]
+      properties:
+        from: { type: string, format: date-time }
+        to: { type: string, format: date-time }
+        totals:
+          type: object
+          required: [clicks, human, bots, challenged, whitelisted, verifiedAgents, unresolved, sensorChecked]
+          properties:
+            clicks: { type: integer, description: "Decision events (one per visit); a challenge pass is not an extra click" }
+            human: { type: integer, description: "Human-verified: allowed/whitelisted humans plus challenged visitors who passed" }
+            bots: { type: integer }
+            challenged: { type: integer, description: "Visits that were challenged (includes those that later passed)" }
+            challengedPassed: { type: integer, description: "Challenged visitors who passed (challenge_pass events); already counted in challenged and human" }
+            whitelisted: { type: integer }
+            verifiedAgents: { type: integer }
+            unresolved: { type: integer, description: "Requests whose latest event served an interstitial page and got no final verdict: sensor page without sensor-phase event after 60 s, PoW/puzzle page without challenge-phase event after 120 s; counted neither human nor bot" }
+            sensorChecked: { type: integer, description: "Requests that were served the sensor page" }
+            challengeServed: { type: integer, description: "Requests that were served the PoW page (request- or sensor-phase outcome pow)" }
+            challengePassed: { type: integer, description: "Challenge-phase passes (PoW or puzzle)" }
+            challengePassRate: { type: number, minimum: 0, maximum: 1, description: "challengePassed / challengeServed, 0 when no page was served (abandoned pages count against it)" }
+            honeypotHits: { type: integer, description: "Honeypot events" }
+            canaryHits: { type: integer, description: "Request-phase events with the signal l8.canary.hit" }
+            clickQuality:
+              description: "Distribution of the beacon behaviour scores of requests with a human final verdict; null without beacons"
+              oneOf:
+                - { type: "null" }
+                - type: object
+                  required: [beacons, mean, p50, p90, buckets]
+                  properties:
+                    beacons: { type: integer }
+                    mean: { type: number }
+                    p50: { type: number }
+                    p90: { type: number }
+                    buckets:
+                      type: array
+                      items:
+                        type: object
+                        required: [from, to, count]
+                        properties:
+                          from: { type: number }
+                          to: { type: [number, "null"], description: "Exclusive upper bound, null = open" }
+                          count: { type: integer }
+        botsByCategory:
+          type: object
+          additionalProperties: { type: integer }
+        humanRate: { type: number, minimum: 0, maximum: 1 }
+      example:
+        from: "2026-11-23T00:00:00Z"
+        to: "2026-11-24T00:00:00Z"
+        totals: { clicks: 1000, human: 800, bots: 150, challenged: 40, challengedPassed: 30, whitelisted: 5, verifiedAgents: 5 }
+        botsByCategory: { datacenter: 90, headless: 40, tor: 20 }
+        humanRate: 0.8
+    TimeseriesPoint:
+      type: object
+      required: [t, total, human, bot, challenged]
+      properties:
+        t: { type: string, format: date-time }
+        total: { type: integer }
+        human: { type: integer }
+        bot: { type: integer }
+        challenged: { type: integer }
+        challengedPassed: { type: integer, description: "challenge_pass events in the bucket (also counted in human)" }
+    BreakdownRow:
+      type: object
+      required: [key, total, human, bot]
+      properties:
+        key: { type: string }
+        total: { type: integer }
+        human: { type: integer }
+        bot: { type: integer }
+    DecisionSignal:
+      type: object
+      required: [id, layer, score, conf, weight, points]
+      properties:
+        id: { type: string }
+        layer: { type: integer, minimum: 1, maximum: 8 }
+        score: { type: number }
+        conf: { type: number }
+        weight: { type: number }
+        points: { type: number }
+    DecisionLogEntry:
+      type: object
+      description: Subset of the decision event (see contracts/schemas/decision-event.schema.json).
+      required: [event_id, event_type, ts, request_id, link_id, action, outcome, risk, category, is_human, signals]
+      properties:
+        event_id: { type: string }
+        event_type: { type: string, enum: [decision, challenge_pass, challenge_fail, behavior, honeypot] }
+        ts: { type: string, format: date-time }
+        request_id: { type: string }
+        link_id: { type: string }
+        slug: { type: string }
+        action: { $ref: "#/components/schemas/DecisionAction" }
+        outcome: { type: string }
+        dest_host: { type: string }
+        risk: { type: number }
+        log_odds: { type: number }
+        mode: { type: string }
+        category: { type: string }
+        is_human: { type: boolean }
+        verified_agent: { type: boolean }
+        whitelisted: { type: boolean }
+        country: { type: string }
+        asn: { type: integer }
+        asn_class: { type: string }
+        device_type: { type: string }
+        os: { type: string }
+        browser: { type: string }
+        ip_hash: { type: string }
+        ja4: { type: string }
+        phase: { type: string, enum: [request, sensor, challenge, beacon], description: "Phase of the event; in the decision log the phase of the final-verdict event" }
+        device_hash: { type: string }
+        sensor_ms: { type: integer }
+        sensor_build: { type: string }
+        kid: { type: string, description: "Device key id (architecture 16.3), empty when absent" }
+        model_log_odds: { type: number, description: "ML log-odds adjustment (16.5); 0 without a model" }
+        model_version: { type: string }
+        model_applied: { oneOf: [{ type: boolean }, { type: integer, enum: [0, 1] }], description: "true/1 when the adjustment was added to the score (active), false/0 in shadow (events export 0/1, the log may use either)" }
+        pow_ms: { type: integer, description: "Server-side PoW issue-to-verify time, 0 when none" }
+        variant: { type: integer, description: "Sensor variant id, -1 = none" }
+        degraded: { type: array, items: { type: string } }
+        signals: { type: array, items: { $ref: "#/components/schemas/DecisionSignal" } }
+        request_action: { $ref: "#/components/schemas/DecisionAction", description: "Decision log only, when a sensor-phase event exists: the phase-1 action (action/risk/signals are then the final sensor-phase verdict)" }
+        request_risk: { type: number, description: "Decision log only, with a sensor-phase event: the phase-1 risk" }
+        request_signals: { type: array, description: "Decision log only: signals of the request-phase decision", items: { $ref: "#/components/schemas/DecisionSignal" } }
+        sensor_signals: { type: array, description: "Decision log only: signals that first appeared in the sensor phase (empty without a sensor-phase event)", items: { $ref: "#/components/schemas/DecisionSignal" } }
+        sensor_event_id: { type: string, description: "Decision log only: event_id of the merged sensor-phase event" }
+        challenge_signals: { type: array, description: "Decision log only: signals that first appeared in the challenge phase (empty without a challenge-phase event)", items: { $ref: "#/components/schemas/DecisionSignal" } }
+        challenge_event_id: { type: string, description: "Decision log only: event_id of the latest challenge-phase decision event" }
+        phases:
+          type: array
+          description: "Decision log only: every event of the request in time order (request / sensor / challenge / beacon / honeypot)"
+          items:
+            type: object
+            required: [ts, event_id, event_type, phase, action, outcome, risk]
+            properties:
+              ts: { type: string, format: date-time }
+              event_id: { type: string }
+              event_type: { type: string }
+              phase: { type: string, enum: [request, sensor, challenge, beacon] }
+              action: { $ref: "#/components/schemas/DecisionAction" }
+              outcome: { type: string }
+              risk: { type: number }
+        beacon:
+          description: "Decision log only: the post-hoc landing-page behaviour event of the request (never changes the verdict), null without a beacon"
+          oneOf:
+            - { type: "null" }
+            - type: object
+              required: [event_id, ts, risk, signals]
+              properties:
+                event_id: { type: string }
+                ts: { type: string, format: date-time }
+                risk: { type: number, description: Behaviour score }
+                signals: { type: array, items: { $ref: "#/components/schemas/DecisionSignal" } }
+        honeypot_hits: { type: integer, minimum: 0, description: "Decision log only: honeypot events of the request" }
+    DecisionLogPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/DecisionLogEntry" } }
+        nextCursor: { type: [string, "null"] }
+
+    TotpSetup:
+      type: object
+      required: [secret, otpauthUrl, qrSvg]
+      properties:
+        secret: { type: string, description: Base32 secret }
+        otpauthUrl: { type: string }
+        qrSvg: { type: string, description: SVG markup of the QR code }
+    TotpCode:
+      type: object
+      required: [code]
+      properties:
+        code: { type: string, pattern: "^[0-9]{6}$" }
+    TotpDisableRequest:
+      type: object
+      description: Exactly one of `code` (6-digit authenticator code) or `recoveryCode`; both or neither is a 400.
+      properties:
+        code: { type: string, pattern: "^[0-9]{6}$" }
+        recoveryCode: { type: string, minLength: 8, maxLength: 40 }
+    TotpEnabled:
+      type: object
+      required: [recoveryCodes]
+      properties:
+        recoveryCodes: { type: array, minItems: 10, maxItems: 10, items: { type: string }, description: Shown once }
+    LoginResponse:
+      description: Session established (Me) or a second step is needed (TotpRequired)
+      oneOf:
+        - { $ref: "#/components/schemas/Me" }
+        - { $ref: "#/components/schemas/TotpRequired" }
+    TotpRequired:
+      type: object
+      required: [totpRequired, loginTicket]
+      properties:
+        totpRequired: { type: boolean, const: true }
+        loginTicket: { type: string, description: Short-lived ticket to pass to POST /auth/login/totp }
+    LoginTotpRequest:
+      type: object
+      required: [loginTicket]
+      properties:
+        loginTicket: { type: string }
+        code: { type: string, pattern: "^[0-9]{6}$" }
+        recoveryCode: { type: string }
+      description: Exactly one of `code` or `recoveryCode`.
+    AcceptInviteRequest:
+      type: object
+      required: [token, password, name]
+      properties:
+        token: { type: string }
+        password: { type: string, minLength: 10 }
+        name: { type: string, minLength: 1 }
+
+    PoolingMode:
+      type: string
+      enum: [off, consume, contribute]
+      description: Cross-site telemetry pooling (architecture 17.3)
+    CaptchaProvider:
+      type: string
+      enum: [none, turnstile, hcaptcha, recaptcha_v2, recaptcha_v3]
+      description: External CAPTCHA provider of the organisation (architecture 18.2); `none` = the built-in challenges only.
+    CaptchaSettings:
+      type: object
+      required: [provider, siteKey, secretSet, minScore, useForInteractive]
+      properties:
+        provider: { $ref: "#/components/schemas/CaptchaProvider" }
+        siteKey: { type: [string, "null"] }
+        secretSet: { type: boolean, description: Read-only; the secret itself is never returned. }
+        minScore: { type: number, minimum: 0, maximum: 1, description: reCAPTCHA v3 only (default 0.5). }
+        useForInteractive: { type: boolean, description: Use the provider page instead of the built-in puzzle as the interactive step (default true). }
+    CaptchaUpdate:
+      type: object
+      additionalProperties: false
+      required: [provider]
+      properties:
+        provider: { $ref: "#/components/schemas/CaptchaProvider" }
+        siteKey: { type: [string, "null"], maxLength: 200 }
+        secret: { type: string, minLength: 1, maxLength: 500, writeOnly: true, description: Write-only; omit to keep the stored secret. }
+        minScore: { type: number, minimum: 0, maximum: 1 }
+        useForInteractive: { type: boolean }
+    OrgDetail:
+      type: object
+      required: [id, name, pooling, captcha]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        pooling: { $ref: "#/components/schemas/PoolingMode" }
+        captcha: { $ref: "#/components/schemas/CaptchaSettings" }
+    OrgUpdateRequest:
+      type: object
+      additionalProperties: false
+      minProperties: 1
+      properties:
+        pooling: { $ref: "#/components/schemas/PoolingMode" }
+        captcha: { $ref: "#/components/schemas/CaptchaUpdate" }
+
+    Member:
+      type: object
+      required: [userId, email, name, role, status, createdAt]
+      properties:
+        userId: { type: string }
+        email: { type: string, format: email }
+        name: { type: string }
+        role: { $ref: "#/components/schemas/Role" }
+        status: { type: string, enum: [active, invited] }
+        createdAt: { type: string, format: date-time }
+    MemberPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/Member" } }
+        nextCursor: { type: [string, "null"] }
+    MemberInviteRequest:
+      type: object
+      required: [email, name, role]
+      properties:
+        email: { type: string, format: email }
+        name: { type: string, minLength: 1 }
+        role: { $ref: "#/components/schemas/Role" }
+    MemberInvite:
+      type: object
+      required: [member, inviteUrl]
+      properties:
+        member: { $ref: "#/components/schemas/Member" }
+        inviteUrl: { type: string, description: Single-use invite link valid 72 h (shown once) }
+
+    ApiKeyScope:
+      type: string
+      enum: ["links:read", "links:write", "analytics:read", "whitelist:write", "conversions:write", "risk:write", "alerts:write", "labels:harness"]
+      description: "`labels:harness` is dev-only: it can be granted only when AB_ENV=dev (422 harness_scope_dev_only otherwise) and only allows POST /analytics/labels"
+    ApiKey:
+      type: object
+      required: [id, name, prefix, scopes, createdAt, lastUsedAt]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        prefix: { type: string, description: The 8-character public prefix of the key }
+        scopes: { type: array, items: { $ref: "#/components/schemas/ApiKeyScope" } }
+        createdAt: { type: string, format: date-time }
+        lastUsedAt: { type: [string, "null"], format: date-time }
+        expiresAt: { type: [string, "null"], format: date-time }
+    ApiKeyCreate:
+      type: object
+      required: [name, scopes]
+      properties:
+        name: { type: string, minLength: 1 }
+        scopes: { type: array, minItems: 1, items: { $ref: "#/components/schemas/ApiKeyScope" } }
+        expiresAt: { type: [string, "null"], format: date-time }
+    ApiKeyCreated:
+      type: object
+      required: [apiKey, key]
+      properties:
+        apiKey: { $ref: "#/components/schemas/ApiKey" }
+        key: { type: string, pattern: "^ab_[A-Za-z0-9]{8}_[A-Za-z0-9]{32}$", description: Full key (shown once) }
+    ApiKeyPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/ApiKey" } }
+        nextCursor: { type: [string, "null"] }
+
+    SensorMode:
+      type: string
+      enum: [auto, always, adaptive, off]
+      description: >
+        Sensor page mode. `auto` resolves by mode (strict/balanced -> always, permissive -> adaptive);
+        `challengeType: none` forces off.
+    ProtectionOverrides:
+      type: object
+      properties:
+        weights:
+          type: object
+          description: Signal ID -> weight, validated against GET /signals; each in [-5, 5]
+          additionalProperties: { type: number, minimum: -5, maximum: 5 }
+        disabled:
+          type: array
+          description: Signal IDs to disable (validated against GET /signals)
+          items: { type: string }
+
+    SignalDef:
+      type: object
+      required: [id, layer, defaultWeight, category, description, veto]
+      properties:
+        id: { type: string }
+        layer: { type: integer, minimum: 1, maximum: 8 }
+        defaultWeight: { type: number }
+        category: { type: string }
+        description: { type: string }
+        veto: { type: string, enum: [none, allow, bot] }
+    SignalStat:
+      type: object
+      required: [signalId, layer, hits, hitRate, avgPoints, byAction]
+      properties:
+        signalId: { type: string }
+        layer: { type: integer, minimum: 1, maximum: 8 }
+        hits: { type: integer, minimum: 0 }
+        hitRate: { type: number, minimum: 0, maximum: 1 }
+        avgPoints: { type: number }
+        byAction:
+          type: object
+          additionalProperties: { type: integer }
+        byPhase:
+          type: object
+          description: Hits by the phase of the counted event (request | sensor | challenge for final-verdict events, beacon for post-hoc behaviour events)
+          additionalProperties: { type: integer }
+    DecisionLabelCreate:
+      type: object
+      required: [requestId, label]
+      properties:
+        requestId: { type: string }
+        label: { type: string, enum: [human, bot] }
+        note: { type: string, maxLength: 1000 }
+        source:
+          type: string
+          enum: [manual, harness]
+          default: manual
+          description: "`harness` (dev ground truth) is accepted only when AB_ENV=dev and the caller used an API key with scope `labels:harness` (403 otherwise)"
+    DecisionLabel:
+      type: object
+      required: [requestId, label, source, ts]
+      properties:
+        requestId: { type: string }
+        label: { type: string, enum: [human, bot] }
+        source: { type: string, enum: [manual, harness, honeypot, conversion] }
+        note: { type: [string, "null"] }
+        ts: { type: string, format: date-time }
+
+    # ---- Milestone 3 (architecture 16) ----
+    Tracking:
+      type: object
+      description: Click id and landing beacon (architecture 16.6). When `clickId` or `beacon` is on, destination redirects carry `<clickIdParam>=<cid>` (never added to decoy URLs).
+      properties:
+        clickId: { type: boolean, default: false }
+        clickIdParam: { type: string, pattern: "^[a-z][a-z0-9_]{1,31}$", default: ab_cid }
+        beacon: { type: boolean, default: false, description: "Operator adds `<script src=\"/__ab/b.js\">` to the landing page; post-hoc behaviour scoring, never changes a redirect" }
+    ConversionCreate:
+      type: object
+      required: [clickId]
+      properties:
+        clickId: { type: string, description: The `ab_cid` value }
+        value: { type: number, minimum: 0 }
+        currency: { type: string, pattern: "^[A-Z]{3}$" }
+        conversionId: { type: string, maxLength: 128, description: Idempotency key; defaults to the request id }
+        ts: { type: string, format: date-time, description: Conversion time; defaults to now }
+    ConversionAccepted:
+      type: object
+      required: [requestId, conversionId]
+      properties:
+        requestId: { type: string }
+        conversionId: { type: string }
+    ConversionStats:
+      type: object
+      required: [totals, byVerdict]
+      properties:
+        totals:
+          type: object
+          required: [clicks, conversions, value, botConversions]
+          properties:
+            clicks: { type: integer }
+            conversions: { type: integer }
+            value: { type: number }
+            botConversions: { type: integer, description: Conversions of requests whose final verdict is bot (fraud signal) }
+        byVerdict:
+          type: array
+          items:
+            type: object
+            required: [verdict, clicks, conversions, conversionRate, value]
+            properties:
+              verdict: { type: string, enum: [human, bot, unresolved] }
+              clicks: { type: integer }
+              conversions: { type: integer }
+              conversionRate: { type: number, minimum: 0, maximum: 1, description: "Converting requests / clicks of the verdict" }
+              value: { type: number }
+        byLink:
+          type: array
+          items:
+            type: object
+            required: [linkId, clicks, conversions, value, botConversions]
+            properties:
+              linkId: { type: string }
+              clicks: { type: integer }
+              conversions: { type: integer }
+              value: { type: number }
+              botConversions: { type: integer }
+        botConversionList:
+          type: array
+          description: Latest 100 conversions of requests with a bot final verdict
+          items:
+            type: object
+            required: [requestId, linkId, conversionId, value, currency, ts, source]
+            properties:
+              requestId: { type: string }
+              linkId: { type: string }
+              conversionId: { type: string }
+              value: { type: number }
+              currency: { type: string }
+              ts: { type: string, format: date-time }
+              source: { type: string, enum: [pixel, postback] }
+    LoginRiskRequest:
+      type: object
+      required: [username, outcome]
+      properties:
+        username: { type: string, minLength: 1, maxLength: 320 }
+        ip: { type: string, description: "Client IP (hashed on arrival, never stored)" }
+        ipHash: { type: string, description: "Alternative to `ip`: the operator's own hash" }
+        outcome: { type: string, enum: [attempt, success, failure] }
+        passwordFingerprint: { type: string, maxLength: 128, description: "Opaque operator-side keyed hash of the password (never the password)" }
+        deviceId: { type: string, maxLength: 128 }
+        userAgent: { type: string, maxLength: 512 }
+    LoginRiskResponse:
+      type: object
+      required: [risk, flags, action, requestId]
+      properties:
+        risk: { type: number, minimum: 0, maximum: 100 }
+        flags: { type: array, items: { type: string, enum: [stuffing, spray, velocity, new_device] } }
+        action: { type: string, enum: [allow, challenge, block] }
+        requestId: { type: string }
+    LoginRiskStats:
+      type: object
+      required: [totals, flags, series]
+      properties:
+        totals:
+          type: object
+          required: [attempts, failures, successes, challenged, blocked]
+          properties:
+            attempts: { type: integer }
+            failures: { type: integer }
+            successes: { type: integer }
+            challenged: { type: integer }
+            blocked: { type: integer }
+        flags:
+          type: array
+          items:
+            type: object
+            required: [flag, count]
+            properties:
+              flag: { type: string }
+              count: { type: integer }
+        series:
+          type: array
+          items:
+            type: object
+            required: [ts, attempts, failures, blocked]
+            properties:
+              ts: { type: string, format: date-time }
+              attempts: { type: integer }
+              failures: { type: integer }
+              blocked: { type: integer }
+    AlertRuleType:
+      type: string
+      enum: [bot_rate_spike, traffic_spike, new_asn_flood, honeypot_hits, canary_hits, challenge_fail_spike, credential_stuffing, verified_agent_drop, bot_conversions]
+    AlertRule:
+      type: object
+      required: [id, name, type, threshold, windowSeconds, cooldownSeconds, enabled, channelIds, createdAt, updatedAt]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        type: { $ref: "#/components/schemas/AlertRuleType" }
+        threshold: { type: object, additionalProperties: true, description: "Rule-specific thresholds: counts, rates, minimum volumes" }
+        windowSeconds: { type: integer, minimum: 60 }
+        cooldownSeconds: { type: integer, minimum: 60 }
+        enabled: { type: boolean }
+        channelIds: { type: array, items: { type: string } }
+        linkId: { type: [string, "null"], description: Restrict to one link }
+        lastFiredAt: { type: [string, "null"], format: date-time }
+        createdAt: { type: string, format: date-time }
+        updatedAt: { type: string, format: date-time }
+    AlertRuleCreate:
+      type: object
+      required: [name, type, threshold]
+      properties:
+        name: { type: string, minLength: 1, maxLength: 120 }
+        type: { $ref: "#/components/schemas/AlertRuleType" }
+        threshold: { type: object, additionalProperties: true }
+        windowSeconds: { type: integer, minimum: 60, default: 900 }
+        cooldownSeconds: { type: integer, minimum: 60, default: 3600 }
+        enabled: { type: boolean, default: true }
+        channelIds: { type: array, items: { type: string }, default: [] }
+        linkId: { type: [string, "null"] }
+    AlertRuleUpdate:
+      type: object
+      minProperties: 1
+      properties:
+        name: { type: string, minLength: 1, maxLength: 120 }
+        threshold: { type: object, additionalProperties: true }
+        windowSeconds: { type: integer, minimum: 60 }
+        cooldownSeconds: { type: integer, minimum: 60 }
+        enabled: { type: boolean }
+        channelIds: { type: array, items: { type: string } }
+        linkId: { type: [string, "null"] }
+    AlertRulePage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AlertRule" } }
+        nextCursor: { type: [string, "null"] }
+    AlertChannelType:
+      type: string
+      enum: [webhook, telegram]
+    AlertChannel:
+      type: object
+      required: [id, type, name, enabled, secretSet, createdAt]
+      properties:
+        id: { type: string }
+        type: { $ref: "#/components/schemas/AlertChannelType" }
+        name: { type: string }
+        enabled: { type: boolean }
+        url: { type: [string, "null"], format: uri, description: Webhook URL (webhook channels) }
+        chatId: { type: [string, "null"], description: Telegram chat id (telegram channels) }
+        secretSet: { type: boolean, description: A webhook secret / bot token is stored (never returned) }
+        secret: { type: string, description: "Only in the 201 response of a webhook channel created without `secret`: the generated signing secret, shown exactly once" }
+        createdAt: { type: string, format: date-time }
+    AlertChannelCreate:
+      type: object
+      required: [type, name]
+      properties:
+        type: { $ref: "#/components/schemas/AlertChannelType" }
+        name: { type: string, minLength: 1, maxLength: 120 }
+        enabled: { type: boolean, default: true }
+        url: { type: string, format: uri, description: "Required for webhook; HTTPS only (localhost allowed in dev)" }
+        secret: { type: string, minLength: 16, description: Webhook signing secret }
+        botToken: { type: string, description: Required for telegram }
+        chatId: { type: string, description: Required for telegram }
+    AlertChannelUpdate:
+      type: object
+      minProperties: 1
+      properties:
+        name: { type: string, minLength: 1, maxLength: 120 }
+        enabled: { type: boolean }
+        url: { type: string, format: uri }
+        secret: { type: string, minLength: 16 }
+        botToken: { type: string }
+        chatId: { type: string }
+    AlertChannelPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AlertChannel" } }
+        nextCursor: { type: [string, "null"] }
+    AlertDelivery:
+      type: object
+      required: [channelId, status, attempts, ts]
+      properties:
+        channelId: { type: string }
+        status: { type: string, enum: [delivered, failed] }
+        attempts: { type: integer, minimum: 1, maximum: 3 }
+        httpStatus: { type: [integer, "null"] }
+        error: { type: [string, "null"] }
+        ts: { type: string, format: date-time }
+    AlertEvent:
+      type: object
+      required: [id, ruleId, ruleType, ts, summary, payload, deliveries]
+      properties:
+        id: { type: string }
+        ruleId: { type: string }
+        ruleType: { $ref: "#/components/schemas/AlertRuleType" }
+        ts: { type: string, format: date-time }
+        summary: { type: string, description: "No IPs, user agents or PII" }
+        payload: { type: object, additionalProperties: true }
+        deliveries: { type: array, items: { $ref: "#/components/schemas/AlertDelivery" } }
+    AlertEventPage:
+      type: object
+      required: [items, nextCursor]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AlertEvent" } }
+        nextCursor: { type: [string, "null"] }
+    Model:
+      type: object
+      required: [version, sha256, file, createdAt, active, mode, activeOrgs]
+      properties:
+        version: { type: string }
+        sha256: { type: string, pattern: "^[0-9a-f]{64}$" }
+        file: { type: string }
+        createdAt: { type: string, format: date-time }
+        active: { type: boolean, description: This version is the one in `ab:model:active` }
+        mode: { type: [string, "null"], enum: [shadow, active, null] }
+        activeOrgs: { type: array, items: { type: string } }
+        deployable: { type: [boolean, "null"], description: "meta.json deployability gate result (null = not stated); `false` models can only run in shadow" }
+        synthetic: { type: [boolean, "null"], description: "meta.json marks the model as trained on synthetic data (null = not stated)" }
+        metrics: { type: [object, "null"], additionalProperties: true, description: Training metrics copied from meta.json (free-form; null = absent) }
+    ModelActivate:
+      type: object
+      required: [mode]
+      properties:
+        mode: { type: string, enum: [shadow, active] }
+        activeOrgs: { type: array, items: { type: string }, description: "With mode `active`: orgs that apply the model; others run shadow" }
+    ModelShadowMetrics:
+      type: object
+      required: [version, events, agreementRate, meanAbsLogOdds, flipsToBot, flipsToHuman]
+      properties:
+        version: { type: string }
+        events: { type: integer }
+        agreementRate: { type: number, minimum: 0, maximum: 1, description: Share of events where the model verdict equals the rule-only verdict }
+        meanAbsLogOdds: { type: number }
+        flipsToBot: { type: integer }
+        flipsToHuman: { type: integer }
+        labelled:
+          type: object
+          description: Against ground-truth labels, when present
+          properties:
+            events: { type: integer }
+            ruleAccuracy: { type: number }
+            modelAccuracy: { type: number }
+        humans: { type: integer, description: Events of requests with a human final verdict }
+        bots: { type: integer, description: Events of requests with a bot final verdict }
+        agreementWithFinal:
+          type: object
+          description: Share of human/bot-verdict events whose flag (risk >= challenge threshold of the event's mode) matches the final verdict
+          properties:
+            model: { type: number }
+            rule: { type: number }
+        byMode:
+          type: object
+          description: Would-be human false positives and bot recall at the fixed thresholds of each mode
+          additionalProperties:
+            type: object
+            properties:
+              thresholds: { type: object, properties: { challenge: { type: number }, bot: { type: number } } }
+              humanFpRate: { $ref: "#/components/schemas/ModelRatePair" }
+              botRecall: { $ref: "#/components/schemas/ModelRatePair" }
+              botLevelRecall: { $ref: "#/components/schemas/ModelRatePair" }
+    ModelRatePair:
+      type: object
+      required: [model, rule]
+      properties:
+        model: { type: number, minimum: 0, maximum: 1 }
+        rule: { type: number, minimum: 0, maximum: 1 }

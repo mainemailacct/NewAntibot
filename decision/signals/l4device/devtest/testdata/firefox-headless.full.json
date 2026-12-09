@@ -1,0 +1,114 @@
+{
+  "l4": {
+    "hw": {
+      "cores": 8,
+      "touch": 0,
+      "platform": "Win32",
+      "battery": false,
+      "media": {
+        "audioin": 1,
+        "videoin": 1,
+        "audioout": 0
+      }
+    },
+    "screen": {
+      "w": 1366,
+      "h": 768,
+      "aw": 1366,
+      "ah": 720,
+      "dpr": 1,
+      "cd": 24,
+      "iw": 1280,
+      "ih": 720,
+      "ow": 1280,
+      "oh": 805
+    },
+    "mq": {
+      "dark": false,
+      "pointer": "fine",
+      "hover": true,
+      "gamut": "srgb",
+      "reduced": false
+    },
+    "webgl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) HD Graphics Direct3D11 vs_5_0 ps_5_0), or similar",
+      "h": "9832db78c9edb631",
+      "ext": 31
+    },
+    "canvas": {
+      "h": "68a3cd793c6ba2e6",
+      "noise": false
+    },
+    "audio": {
+      "h": "30507aae614963d2"
+    },
+    "fonts": {
+      "h": "3a2e8ca39a851f23",
+      "n": 17,
+      "found": [
+        "Segoe UI",
+        "Calibri",
+        "Cambria",
+        "Consolas",
+        "Tahoma",
+        "Verdana",
+        "Trebuchet MS",
+        "Arial",
+        "Times New Roman",
+        "Courier New",
+        "Georgia",
+        "Impact",
+        "Comic Sans MS",
+        "Lucida Console",
+        "Segoe UI Emoji",
+        "Microsoft YaHei",
+        "Helvetica"
+      ]
+    }
+  },
+  "l3": {
+    "headless": {
+      "outerZero": false,
+      "chromeObj": false,
+      "plugins": 0,
+      "mimeTypes": 0,
+      "hasFocus": true,
+      "visibility": "visible",
+      "permNotif": "default",
+      "permQuery": "prompt"
+    },
+    "webdriver": true,
+    "webcrypto": true,
+    "autoGlobals": [],
+    "cdp": false,
+    "nativeTamper": [],
+    "iframe": {
+      "match": true,
+      "diff": []
+    },
+    "wasm": {
+      "ok": true,
+      "t": 97,
+      "fpDrift": false
+    }
+  },
+  "l5": {
+    "tzOffset": -60,
+    "lang": "en-US",
+    "langs": [
+      "en-US",
+      "en"
+    ],
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+    "tz": "Africa/Lagos",
+    "rtt": [
+      48,
+      221,
+      131
+    ]
+  },
+  "v": 1,
+  "build": "fulltest",
+  "dur": 400
+}

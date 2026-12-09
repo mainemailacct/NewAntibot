@@ -1,0 +1,840 @@
+== gofmt ==
+== go vet ==
+== go test ==
+ok  	antibot/decision/botauth	(cached)
+ok  	antibot/decision/cmd/catalog	(cached)
+ok  	antibot/decision/devhist	(cached)
+ok  	antibot/decision/engine	(cached)
+?   	antibot/decision/engine/enginetest	[no test files]
+ok  	antibot/decision/enrich	(cached)
+ok  	antibot/decision/fingerprint/h2fp	(cached)
+?   	antibot/decision/fingerprint/h2fp/cmd/h2capture	[no test files]
+?   	antibot/decision/fingerprint/h2fp/h2fptest	[no test files]
+ok  	antibot/decision/fingerprint/tcpfp	(cached)
+ok  	antibot/decision/fingerprint/tlsfp	(cached)
+ok  	antibot/decision/ipintel	(cached)
+?   	antibot/decision/ipintel/cmd/asncheck	[no test files]
+?   	antibot/decision/ipintel/ipinteltest	[no test files]
+ok  	antibot/decision/keyhist	(cached)
+ok  	antibot/decision/model	(cached)
+ok  	antibot/decision/model/registry	(cached)
+ok  	antibot/decision/pat	(cached)
+?   	antibot/decision/pat/testissuer	[no test files]
+ok  	antibot/decision/pool	(cached)
+ok  	antibot/decision/signal	(cached)
+ok  	antibot/decision/signals/l1ip	(cached)
+ok  	antibot/decision/signals/l1proxy	(cached)
+ok  	antibot/decision/signals/l1quic	(cached)
+ok  	antibot/decision/signals/l1tcp	(cached)
+ok  	antibot/decision/signals/l1tls	(cached)
+ok  	antibot/decision/signals/l2http	(cached)
+ok  	antibot/decision/signals/l2session	(cached)
+ok  	antibot/decision/signals/l3browser	(cached)
+ok  	antibot/decision/signals/l4device	(cached)
+ok  	antibot/decision/signals/l4device/claim	(cached)
+?   	antibot/decision/signals/l4device/devtest	[no test files]
+ok  	antibot/decision/signals/l4history	(cached)
+ok  	antibot/decision/signals/l5consistency	(cached)
+ok  	antibot/decision/signals/l6behavior	(cached)
+ok  	antibot/decision/signals/l7botauth	(cached)
+ok  	antibot/decision/signals/l7challenge	(cached)
+ok  	antibot/decision/signals/l7keyhist	(cached)
+ok  	antibot/decision/signals/l8nav	(cached)
+ok  	antibot/decision/signals/l8pool	(cached)
+ok  	antibot/decision/signals/l8trap	(cached)
+?   	antibot/edge/cmd/edge	[no test files]
+ok  	antibot/edge/internal/acme	(cached)
+ok  	antibot/edge/internal/capture/syn	(cached)
+ok  	antibot/edge/internal/challenge	(cached)
+ok  	antibot/edge/internal/config	(cached)
+ok  	antibot/edge/internal/decoy	(cached)
+ok  	antibot/edge/internal/events	(cached)
+ok  	antibot/edge/internal/pool	(cached)
+ok  	antibot/edge/internal/quic	(cached)
+?   	antibot/edge/internal/quic/cmd/qcapture	[no test files]
+?   	antibot/edge/internal/quic/cmd/qlib	[no test files]
+ok  	antibot/edge/internal/server	(cached)
+ok  	antibot/edge/internal/stun	(cached)
+ok  	antibot/edge/internal/telemetry	(cached)
+ok  	antibot/edge/internal/transport	(cached)
+ok  	antibot/edge/internal/variant	(cached)
+ok  	antibot/edge/internal/wire	(cached)
+ok  	antibot/internal/contract	(cached)
+?   	antibot/scripts/m3-pat	[no test files]
+== npm lint ==
+
+> antibot@0.1.0 lint
+> eslint . && npm run lint --workspaces --if-present
+
+
+<repo>\scripts\m2-payload-peek.mjs
+  1:1  warning  Unused eslint-disable directive (no problems were reported from 'no-undef')
+
+<repo>\scripts\m3-e2e.mjs
+    9:22   warning  'createPrivateKey' is defined but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+   11:50   warning  'existsSync' is defined but never used. Allowed unused vars must match /^_/u        @typescript-eslint/no-unused-vars
+  172:11   warning  't0' is assigned a value but never used. Allowed unused vars must match /^_/u       @typescript-eslint/no-unused-vars
+  251:11   warning  'man' is assigned a value but never used. Allowed unused vars must match /^_/u      @typescript-eslint/no-unused-vars
+  262:112  warning  't0' is assigned a value but never used. Allowed unused vars must match /^_/u       @typescript-eslint/no-unused-vars
+
+<repo>\scripts\m4-e2e.mjs
+    9:22   warning  'createPrivateKey' is defined but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+   11:10   warning  'readFileSync' is defined but never used. Allowed unused vars must match /^_/u      @typescript-eslint/no-unused-vars
+   11:50   warning  'existsSync' is defined but never used. Allowed unused vars must match /^_/u        @typescript-eslint/no-unused-vars
+  173:11   warning  't0' is assigned a value but never used. Allowed unused vars must match /^_/u       @typescript-eslint/no-unused-vars
+  262:112  warning  't0' is assigned a value but never used. Allowed unused vars must match /^_/u       @typescript-eslint/no-unused-vars
+  482:9    warning  'alt' is assigned a value but never used. Allowed unused vars must match /^_/u      @typescript-eslint/no-unused-vars
+  494:9    warning  'm0' is assigned a value but never used. Allowed unused vars must match /^_/u       @typescript-eslint/no-unused-vars
+  534:9    warning  'human' is assigned a value but never used. Allowed unused vars must match /^_/u    @typescript-eslint/no-unused-vars
+
+✖ 14 problems (0 errors, 14 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
+
+> @antibot/contracts@0.1.0 lint
+> eslint .
+
+
+> @antibot/api@0.1.0 lint
+> eslint .
+
+
+> @antibot/dashboard@0.1.0 lint
+> eslint .
+
+
+> @antibot/harness@0.1.0 lint
+> eslint .
+
+
+> @antibot/sensor@0.1.0 lint
+> eslint .
+
+== npm typecheck ==
+
+> antibot@0.1.0 typecheck
+> npm run typecheck --workspaces --if-present
+
+
+> @antibot/contracts@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @antibot/api@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @antibot/dashboard@0.1.0 typecheck
+> tsc --noEmit
+
+
+> @antibot/harness@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @antibot/sensor@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+== npm test ==
+
+> antibot@0.1.0 test
+> npm test --workspaces --if-present
+
+
+> @antibot/contracts@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m<repo>/contracts/ts[39m
+
+ [32m✓[39m test/contracts.test.ts [2m([22m[2m50 tests[22m[2m)[22m[90m 266[2mms[22m[39m
+ [32m✓[39m test/m3.test.ts [2m([22m[2m42 tests[22m[2m)[22m[90m 92[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m92 passed[39m[22m[90m (92)[39m
+[2m   Start at [22m 16:29:03
+[2m   Duration [22m 1.06s[2m (transform 153ms, setup 0ms, collect 921ms, tests 358ms, environment 1ms, prepare 253ms)[22m
+
+
+> @antibot/api@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m<repo>/api[39m
+
+ [32m✓[39m test/t038-alerts.test.ts [2m([22m[2m60 tests[22m[2m)[22m[33m 10145[2mms[22m[39m
+   [33m[2m✓[22m[39m cooldown, atomic claim, worker lock[2m > [22mfires once, stays quiet during the cooldown even though the condition holds, fires again after it [33m1249[2mms[22m[39m
+   [33m[2m✓[22m[39m cooldown, atomic claim, worker lock[2m > [22mtwo concurrent runners can never fire the same rule twice (atomic claim) [33m470[2mms[22m[39m
+   [33m[2m✓[22m[39m cooldown, atomic claim, worker lock[2m > [22ma disabled rule is not evaluated; re-enabling it makes it fire [33m875[2mms[22m[39m
+   [33m[2m✓[22m[39m cooldown, atomic claim, worker lock[2m > [22mthe Redis lock admits one runner per interval across replicas [33m457[2mms[22m[39m
+   [33m[2m✓[22m[39m Telegram delivery (fake Bot API) and secrets at rest[2m > [22mcreates a Telegram channel, never returns or logs the token, stores it encrypted, and sends sendMessage on fire [33m566[2mms[22m[39m
+   [33m[2m✓[22m[39m test-send and delivery history[2m > [22mGET /alerts/events lists fired alerts with deliveries, filters by rule/time, and paginates [33m912[2mms[22m[39m
+ [32m✓[39m test/two-phase.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 12166[2mms[22m[39m
+   [33m[2m✓[22m[39m two-phase analytics[2m > [22moverview, timeseries, breakdown and per-link are exact - raw path [33m723[2mms[22m[39m
+   [33m[2m✓[22m[39m two-phase analytics[2m > [22moverview, timeseries, breakdown and per-link are exact - rollup path [33m377[2mms[22m[39m
+   [33m[2m✓[22m[39m two-phase analytics[2m > [22mdecision log groups both phases by request and keeps their signals apart [33m1324[2mms[22m[39m
+   [33m[2m✓[22m[39m two-phase analytics[2m > [22mml/export_dataset.py exports one row per request with final verdict and label [33m6413[2mms[22m[39m
+   [33m[2m✓[22m[39m migration on an existing Milestone 1 database[2m > [22mapplies on top of M1, backfills the rollup once, drops the old views and keeps M1 numbers [33m1357[2mms[22m[39m
+[90mstdout[2m | test/pipeline.test.ts[2m > [22m[2manalytics pipeline (integration)[2m > [22m[2mingests 5000 events (correctness) and the DLQ receives the invalid one
+[22m[39mpipeline test seed 718772469
+
+[90mstdout[2m | test/pipeline.test.ts[2m > [22m[2manalytics pipeline (integration)[2m > [22m[2mingests 5000 events within the latency budget (5 s)
+[22m[39mingest of 5000 events took 378 ms
+
+ [32m✓[39m test/pipeline.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 11124[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22mingests 5000 events (correctness) and the DLQ receives the invalid one [33m1158[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22moverview/timeseries/breakdown match direct counts - raw path (last 24 h) [33m819[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22moverview/timeseries/breakdown match direct counts - rollup path (4.5 days, unaligned edges) [33m301[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22mpages through the decision log with a (ts,event_id) cursor [33m4121[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22mprivacy delete removes all rows for the hash (ipHash and raw ip), clears redis, enforces role [33m1918[2mms[22m[39m
+   [33m[2m✓[22m[39m analytics pipeline (integration)[2m > [22mmigrations are idempotent [33m1071[2mms[22m[39m
+ [32m✓[39m test/m3-analytics.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 2743[2mms[22m[39m
+   [33m[2m✓[22m[39m M3 analytics semantics[2m > [22mraw path[2m > [22moverview totals follow the M3 definitions [33m588[2mms[22m[39m
+[90mstdout[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2mkeeps every M2 number (raw and rollup) after 005, is idempotent and does not backfill twice
+[22m[39m005 before/after (M1+M2 seed, 6 d scope): {"events":766,"clicks":692,"before":{"clicks":692,"human":559,"bots":95,"unresolved":34},"after":{"clicks":692,"human":559,"bots":95,"unresolved":34}}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2mthree concurrent migration runners on an M1+M2 database backfill exactly once (rollup == raw)
+[22m[39m[2026-12-07T15:29:52.194Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'3ef6b9f7-130a-4db6-878b-383ca6315160'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l13d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2mthree concurrent migration runners on an M1+M2 database backfill exactly once (rollup == raw)
+[22m[39m[2026-12-07T15:29:52.203Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'432e269c-db53-4420-b368-1f2de051f602'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l13d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2mthree concurrent migration runners on an M1+M2 database backfill exactly once (rollup == raw)
+[22m[39m[2026-12-07T15:29:52.269Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'e021bf7e-9027-4fc5-b78c-be6c4953e499'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l13d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2mthree concurrent migration runners on an M1+M2 database backfill exactly once (rollup == raw)
+[22m[39m[2026-12-07T15:29:52.286Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'50dcadff-ae3e-4aff-8703-ee01d59b7610'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l13d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact
+[22m[39m[2026-12-07T15:29:56.548Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'9e7ed8f8-cdb7-4854-920a-6c1a59aa7eca'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l23d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact
+[22m[39m[2026-12-07T15:29:56.660Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'4ee15ce4-37ad-478a-9430-d678fcdca813'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l23d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact
+[22m[39m[2026-12-07T15:29:56.785Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'1ae4d290-cceb-441e-9ef0-875c77e76155'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l23d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact
+[22m[39m[2026-12-07T15:29:56.879Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'b22d54a5-a067-4dd9-841c-09e2d0c5cb05'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l23d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact
+[22m[39m[2026-12-07T15:29:56.939Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'29933e7c-9597-4842-949b-37ea16d99799'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l23d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.500Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'7d8ca36a-d252-4aed-ae7c-9549b6f5ca06'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.611Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'9d60c167-a2fb-4933-8b8c-ba690a18338e'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.720Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'df20803a-7a8f-444f-9ead-e7aa230aa8ae'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.806Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'482e21a0-64cf-40b4-8501-21c552b1b7d4'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.810Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'b99af4cd-0a56-414a-97ca-b80bca5f7d09'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:29:59.913Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'e5a39bc3-bc43-44e9-86eb-85eff5d1e90e'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+[90mstderr[2m | test/migration-005.test.ts[2m > [22m[2mClickHouse 005 on an M1+M2 database[2m > [22m[2ma waiter returns once the holder has finished (views present), without backfilling again
+[22m[39m[2026-12-07T15:30:00.016Z][ERROR][@clickhouse/client][Connection] Command: HTTP request error. 
+Arguments: {
+  operation: [32m'Command'[39m,
+  connection_id: [32m'ab0f9e10-192a-4f21-8b73-993bfcdbb119'[39m,
+  query_id: [32m'9c8dce7d-9fff-40fe-b4ee-973d85ead8cb'[39m,
+  with_abort_signal: [33mfalse[39m,
+  session_id: [90mundefined[39m,
+  clickhouse_settings: {}
+} 
+Caused by: ClickHouseError: Table ab_t037_l33d4b09bc._migration_lock_rollup3 already exists. 
+    at parseError (<repo>\node_modules\[4m@clickhouse\client[24m\src\common\error\error.ts:107:14)
+    at ClientRequest.onResponse (<repo>\node_modules\[4m@clickhouse\client[24m\src\connection\socket_pool.ts:333:25)
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m {
+  code: [32m'57'[39m,
+  type: [32m'TABLE_ALREADY_EXISTS'[39m
+}
+
+ [32m✓[39m test/migration-005.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 14510[2mms[22m[39m
+   [33m[2m✓[22m[39m ClickHouse 005 on an M1+M2 database[2m > [22mkeeps every M2 number (raw and rollup) after 005, is idempotent and does not backfill twice [33m3062[2mms[22m[39m
+   [33m[2m✓[22m[39m ClickHouse 005 on an M1+M2 database[2m > [22mthree concurrent migration runners on an M1+M2 database backfill exactly once (rollup == raw) [33m4302[2mms[22m[39m
+   [33m[2m✓[22m[39m ClickHouse 005 on an M1+M2 database[2m > [22ma stale lock (crashed holder, partial backfill rows) is taken over and the backfill still ends exact [33m2856[2mms[22m[39m
+   [33m[2m✓[22m[39m ClickHouse 005 on an M1+M2 database[2m > [22ma waiter returns once the holder has finished (views present), without backfilling again [33m3037[2mms[22m[39m
+   [33m[2m✓[22m[39m ClickHouse 005 on an M1+M2 database[2m > [22m005 mirrors contracts/clickhouse/003_m3.sql and the contract file itself runs (twice) on a real ClickHouse [33m673[2mms[22m[39m
+ [32m✓[39m test/t038-unit.test.ts [2m([22m[2m51 tests[22m[2m)[22m[33m 771[2mms[22m[39m
+   [33m[2m✓[22m[39m retry / backoff / timeout with a fake receiver[2m > [22mtimes out a slow receiver (per-attempt timeout) and reports `timeout` [33m326[2mms[22m[39m
+ [32m✓[39m test/m3-pipeline.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 3244[2mms[22m[39m
+   [33m[2m✓[22m[39m click id (contract test vector) and scopes[2m > [22menforces the scope on keys; the postback route needs a verified click id [33m1011[2mms[22m[39m
+   [33m[2m✓[22m[39m M3 ingest + conversions (integration)[2m > [22mPOST /conversions: verifies the click id, is idempotent per conversionId and the result shows up in the analytics [33m897[2mms[22m[39m
+ [32m✓[39m test/t038-risk.test.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 3877[2mms[22m[39m
+   [33m[2m✓[22m[39m GET /v1/analytics/login-risk (ClickHouse)[2m > [22msummarises the org's events: totals, flag counts, series; other orgs are invisible [33m780[2mms[22m[39m
+ [32m✓[39m test/totp.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 1570[2mms[22m[39m
+ [32m✓[39m test/apikeys.test.ts [2m([22m[2m35 tests[22m[2m)[22m[33m 1352[2mms[22m[39m
+ [32m✓[39m test/members.test.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 7313[2mms[22m[39m
+   [33m[2m✓[22m[39m invites[2m > [22mvalidates the body (400) and is rate limited per IP [33m436[2mms[22m[39m
+   [33m[2m✓[22m[39m RBAC matrix (actor role x action x target role)[2m > [22mactor=owner [33m1365[2mms[22m[39m
+   [33m[2m✓[22m[39m RBAC matrix (actor role x action x target role)[2m > [22mactor=admin [33m1398[2mms[22m[39m
+   [33m[2m✓[22m[39m RBAC matrix (actor role x action x target role)[2m > [22mactor=member [33m1440[2mms[22m[39m
+   [33m[2m✓[22m[39m RBAC matrix (actor role x action x target role)[2m > [22mactor=viewer [33m1126[2mms[22m[39m
+ [32m✓[39m test/links.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 1576[2mms[22m[39m
+   [33m[2m✓[22m[39m links CRUD + publishing[2m > [22mcreates a link, publishes an exact LinkConfig, and the keys/channel match the contract [33m359[2mms[22m[39m
+ [32m✓[39m test/domains-whitelist-abuse.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 1344[2mms[22m[39m
+ [32m✓[39m test/t038-login.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 2120[2mms[22m[39m
+   [33m[2m✓[22m[39m account lockout is temporary[2m > [22mlocks one account after 20 failures from different ips, answers 429, and expires [33m433[2mms[22m[39m
+   [33m[2m✓[22m[39m every attempt emits a LoginRiskEvent on ab.events.login.v1; no secrets anywhere[2m > [22mevents parse, hash everything, and nothing leaks into Redis keys or logs [33m331[2mms[22m[39m
+ [32m✓[39m test/models.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 2038[2mms[22m[39m
+   [33m[2m✓[22m[39m GET /models/{version}/shadow-metrics[2m > [22mcomputes agreement, flips and would-be FP / recall against the final verdict [33m1324[2mms[22m[39m
+ [32m✓[39m test/admin.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 1149[2mms[22m[39m
+ [32m✓[39m test/analytics-human.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 3085[2mms[22m[39m
+   [33m[2m✓[22m[39m human-verified counting (challenge_pass)[2m > [22moverview, timeseries, breakdown and per-link are exact - raw path [33m685[2mms[22m[39m
+   [33m[2m✓[22m[39m human-verified counting (challenge_pass)[2m > [22mkeeps rollup and raw results identical (migration backfill is idempotent) [33m1094[2mms[22m[39m
+ [32m✓[39m test/links-protection.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 650[2mms[22m[39m
+ [32m✓[39m test/links-m3.test.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 682[2mms[22m[39m
+ [32m✓[39m test/auth.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 923[2mms[22m[39m
+ [32m✓[39m test/t055-privacy.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 1992[2mms[22m[39m
+   [33m[2m✓[22m[39m privacy deletion covers the M3 tables[2m > [22mdeletes conversions, login risk events, labels, beacon events and flag state of the org's hash only [33m906[2mms[22m[39m
+[90mstderr[2m | test/t055-decision-log.test.ts[2m > [22m[2mdecision-log projection
+[22m[39m[2026-12-07T15:30:52.724Z][WARN][@clickhouse/client][Config] request_timeout is set to 120000ms, but send_progress_in_http_headers is not enabled. Long-running queries may fail with socket hang-up errors if they exceed the load balancer idle timeout. Consider enabling progress headers with clickhouse_settings: { send_progress_in_http_headers: 1, http_headers_progress_interval_ms: '<interval>' }. See https://github.com/ClickHouse/clickhouse-js/blob/main/docs/howto/long_running_queries.md for more details.
+
+ [32m✓[39m test/t055-decision-log.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 4309[2mms[22m[39m
+   [33m[2m✓[22m[39m decision-log projection[2m > [22mis created by the migrations, idempotently, and present on every part [33m964[2mms[22m[39m
+   [33m[2m✓[22m[39m decision-log projection[2m > [22mis materialized on parts that were written before the projection existed [33m1226[2mms[22m[39m
+   [33m[2m✓[22m[39m decision-log projection[2m > [22mthe windowed page equals the single-query page, page after page, with and without a link filter [33m1162[2mms[22m[39m
+ [32m✓[39m test/queries.test.ts [2m([22m[2m11 tests[22m[2m)[22m[90m 12[2mms[22m[39m
+ [32m✓[39m test/unit.test.ts [2m([22m[2m54 tests[22m[2m)[22m[90m 24[2mms[22m[39m
+ [32m✓[39m test/telemetry.test.ts [2m([22m[2m6 tests[22m[2m)[22m[90m 270[2mms[22m[39m
+ [32m✓[39m test/event.test.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 408[2mms[22m[39m
+   [33m[2m✓[22m[39m synthetic generator[2m > [22mproduces schema-valid events with a plausible human share [33m380[2mms[22m[39m
+ [32m✓[39m test/bootstrap-step.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 4434[2mms[22m[39m
+   [33m[2m✓[22m[39m scripts/lib/ch-migrate-step.sh (bootstrap upgrade step)[2m > [22mis never fatal: a failing migration or an unhealthy ClickHouse only warns [33m3377[2mms[22m[39m
+ [32m✓[39m test/t055-rollup-unresolved.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 999[2mms[22m[39m
+ [32m✓[39m test/org-pooling.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 788[2mms[22m[39m
+ [32m✓[39m test/migration.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 535[2mms[22m[39m
+ [32m✓[39m test/health.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 342[2mms[22m[39m
+ [32m✓[39m test/domains-tls.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 452[2mms[22m[39m
+ [32m✓[39m test/hub.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 3[2mms[22m[39m
+ [32m✓[39m test/t055-token-rotation.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 7[2mms[22m[39m
+ [32m✓[39m test/seed.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 608[2mms[22m[39m
+   [33m[2m✓[22m[39m seed[2m > [22mis idempotent and the demo user can log in [33m349[2mms[22m[39m
+ [32m✓[39m test/contract.test.ts [2m([22m[2m65 tests[22m[2m)[22m[90m 241[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m36 passed[39m[22m[90m (36)[39m
+[2m      Tests [22m [1m[32m502 passed[39m[22m[90m (502)[39m
+[2m   Start at [22m 16:29:05
+[2m   Duration [22m 129.60s[2m (transform 1.15s, setup 0ms, collect 23.49s, tests 97.80s, environment 6ms, prepare 2.36s)[22m
+
+
+> @antibot/dashboard@0.1.0 test
+> vitest run
+
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90m<repo>/dashboard[39m
+
+ [32m✓[39m src/lib/format.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 41[2mms[22m[39m
+ [32m✓[39m src/components/KpiRecovery.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 360[2mms[22m[39m
+ [32m✓[39m src/components/pooling.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[33m 1004[2mms[22m[39m
+   [33m[2m✓[22m[39m PoolingSettings[2m > [22mshows the privacy explanation and the three modes with the current one selected [33m 330[2mms[22m[39m
+   [33m[2m✓[22m[39m PoolingSettings[2m > [22mcontribute needs an explicit confirmation; cancel saves nothing [33m 461[2mms[22m[39m
+ [32m✓[39m src/components/OverridesEditor.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 1109[2mms[22m[39m
+   [33m[2m✓[22m[39m OverridesEditor[2m > [22msearches the catalogue, sets a weight, edits it and resets [33m 841[2mms[22m[39m
+ [32m✓[39m src/components/DecisionWhy.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 1236[2mms[22m[39m
+   [33m[2m✓[22m[39m DecisionWhy[2m > [22msubmits a label for the request and shows the result [33m 766[2mms[22m[39m
+ [32m✓[39m src/lib/m3.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 31[2mms[22m[39m
+ [32m✓[39m src/components/TargetingEditor.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 2333[2mms[22m[39m
+   [33m[2m✓[22m[39m TargetingEditor[2m > [22mreorders rules with the arrows and renumbers priorities [33m 406[2mms[22m[39m
+   [33m[2m✓[22m[39m TargetingEditor[2m > [22madds, edits and removes rules [33m 1096[2mms[22m[39m
+   [33m[2m✓[22m[39m TargetingEditor[2m > [22madds country chips and rejects invalid codes [33m 611[2mms[22m[39m
+ [32m✓[39m src/lib/linkForm.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/liveFeed.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/lib/apiProxy.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 101[2mms[22m[39m
+ [32m✓[39m src/lib/signalStats.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/lib/csp.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/components/m3.test.tsx [2m([22m[2m23 tests[22m[2m)[22m[33m 5236[2mms[22m[39m
+   [33m[2m✓[22m[39m link form: challenge type, tracking, canary[2m > [22mexplains each challenge type and the interactive requirement [33m 592[2mms[22m[39m
+   [33m[2m✓[22m[39m AlertRuleForm[2m > [22mvalidates, switches thresholds with the type and submits numbers [33m 764[2mms[22m[39m
+   [33m[2m✓[22m[39m AlertChannelForm[2m > [22mwebhook: requires an https URL and a long enough secret [33m 1311[2mms[22m[39m
+   [33m[2m✓[22m[39m AlertChannelForm[2m > [22mtelegram: token and chat id, masked token, secrets never prefilled when editing [33m 991[2mms[22m[39m
+   [33m[2m✓[22m[39m ModelActivateDialog[2m > [22masks for confirmation before activating and passes the organisations [33m 398[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m13 passed[39m[22m[90m (13)[39m
+[2m      Tests [22m [1m[32m91 passed[39m[22m[90m (91)[39m
+[2m   Start at [22m 16:31:15
+[2m   Duration [22m 10.23s[2m (transform 1.93s, setup 6.69s, collect 5.87s, tests 11.48s, environment 16.42s, prepare 2.61s)[22m
+
+
+> @antibot/harness@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m<repo>/testing/harness[39m
+
+ [32m✓[39m test/attribution.test.ts [2m([22m[2m15 tests[22m[2m)[22m[90m 10[2mms[22m[39m
+ [32m✓[39m test/report.test.ts [2m([22m[2m11 tests[22m[2m)[22m[90m 14[2mms[22m[39m
+ [32m✓[39m test/m3-attribution.test.ts [2m([22m[2m14 tests[22m[2m)[22m[90m 21[2mms[22m[39m
+ [32m✓[39m test/mock-sensor.test.ts [2m([22m[2m15 tests[22m[2m)[22m[90m 19[2mms[22m[39m
+ [32m✓[39m test/m3-profiles.test.ts [2m([22m[2m13 tests[22m[2m)[22m[90m 21[2mms[22m[39m
+ [32m✓[39m test/m3-clients.test.ts [2m([22m[2m18 tests[22m[2m)[22m[90m 297[2mms[22m[39m
+ [32m✓[39m test/profiles.test.ts [2m([22m[2m9 tests[22m[2m)[22m[90m 25[2mms[22m[39m
+ [32m✓[39m test/mock-edge.test.ts [2m([22m[2m12 tests[22m[2m)[22m[90m 11[2mms[22m[39m
+ [32m✓[39m test/fixtures-link.test.ts [2m([22m[2m31 tests[22m[2m)[22m[90m 30[2mms[22m[39m
+ [32m✓[39m test/mock-m3.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 463[2mms[22m[39m
+   [33m[2m✓[22m[39m mock edge M3 routes (real HTTP server, Redis DB 11)[2m > [22mclick id -> beacon (one per cid, Origin must equal the destination host, 204 always) -> post-hoc behavior event; pixel and postback conversions [33m319[2mms[22m[39m
+ [32m✓[39m test/spread-ip.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 9[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m      Tests [22m [1m[32m149 passed[39m[22m[90m (149)[39m
+[2m   Start at [22m 16:31:26
+[2m   Duration [22m 1.63s[2m (transform 1.07s, setup 0ms, collect 3.89s, tests 921ms, environment 3ms, prepare 1.50s)[22m
+
+
+> @antibot/sensor@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90m<repo>/sensor[39m
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless
+[22m[39mCOLD chromium headless dur=251 err=["hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG chromium headless dur=233 err=undefined
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mchromium headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"chromium headless","dur":233,"postDelay":269,"wallMs":294,"err":[],"bytes":3981,"webdriver":true,"autoGlobals":[],"cdp":true,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":0,"mimeTypes":0,"hasFocus":true,"visibility":"visible","permNotif":"denied","permQuery":"prompt"},"iframe":{"match":true,"diff":[]},"wasm":{"ok":true,"t":41.8,"fpDrift":false},"webgl":{"vendor":"Google Inc. (Google)","renderer":"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)","ext":35},"canvasNoise":false,"fonts":17,"hw":{"cores":8,"mem":16,"touch":10,"platform":"Win32","battery":true,"media":{"audioin":1,"videoin":1,"audioout":1}},"rtt":[45.6,1.3,1.2]}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless
+[22m[39mCOLD firefox headless dur=353 err=["headless:timeout","rtt:timeout","hw:skipped","audio:skipped","webrtc:skipped"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG firefox headless dur=273 err=["headless:timeout","hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfirefox headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"firefox headless","dur":273,"postDelay":368,"wallMs":426,"err":["headless:timeout","hw:timeout"],"bytes":3577,"webdriver":true,"autoGlobals":[],"cdp":false,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":0,"mimeTypes":0,"hasFocus":true,"visibility":"visible","permNotif":"default","permQuery":"prompt"},"iframe":{"match":true,"diff":[]},"wasm":{"ok":true,"t":45,"fpDrift":false},"webgl":{"vendor":"Google Inc. (Intel)","renderer":"ANGLE (Intel, Intel(R) HD Graphics Direct3D11 vs_5_0 ps_5_0), or similar","ext":31},"canvasNoise":false,"fonts":17,"hw":{"cores":8,"touch":0,"platform":"Win32","battery":false},"rtt":[49,111,1]}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless
+[22m[39mCOLD webkit headless dur=332 err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mDBG webkit headless dur=180 err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mwebkit headless[2m > [22m[2mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed
+[22m[39mRESULT {"label":"webkit headless","dur":180,"postDelay":222,"wallMs":270,"err":["audio:error"],"bytes":3485,"webdriver":true,"autoGlobals":[],"cdp":true,"nativeTamper":[],"headless":{"outerZero":false,"chromeObj":false,"plugins":5,"mimeTypes":2,"hasFocus":true,"visibility":"visible","permNotif":"default","permQuery":"prompt"},"iframe":{"match":false,"diff":["screen"]},"wasm":{"ok":true,"t":24,"fpDrift":false},"webgl":{"vendor":"Apple Inc.","renderer":"Apple GPU","ext":33},"canvasNoise":false,"fonts":18,"hw":{"cores":8,"touch":0,"platform":"Win32","battery":false},"rtt":[26,15,1]}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection chromium headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL chromium headless total=104 cost={"key":20.9,"webdriver":20.9,"autoGlobals":20.9,"cdp":20.1,"nativeTamper":0.9,"screen":0.1,"mq":0,"l5basic":0.1,"tz":0.1,"iframe":13.9,"headless":15.2,"wasm":15.3,"webgl":5,"canvas":2.2,"fonts":1.9,"webrtc":0,"webgpu":27.3,"audio":2.6,"rtt":29.4} err=["hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection firefox headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL firefox headless total=511 cost={"key":7,"webdriver":7,"autoGlobals":7,"cdp":6,"nativeTamper":1,"webgpu":0,"screen":1,"mq":0,"l5basic":0,"tz":0,"iframe":437,"webgl":8,"canvas":5,"fonts":4,"wasm":462,"headless":463,"webrtc":0,"audio":3} err=["rtt:timeout","hw:timeout"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mfull collection webkit headless[2m > [22m[2mevery available probe completes and the payload validates; saves the .full fixture
+[22m[39mFULL webkit headless total=72 cost={"key":12,"webdriver":12,"autoGlobals":12,"cdp":12,"nativeTamper":1,"webgpu":0,"screen":2,"mq":0,"l5basic":0,"tz":0,"iframe":13,"webgl":4,"canvas":6,"fonts":2,"hw":0,"audio":0,"headless":31,"wasm":41,"webrtc":0,"rtt":58} err=["audio:error"]
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mWebRTC probe (unobfuscated bundle, long deadline)[2m > [22m[2mchromium: reports srflx IPs only and hasLocal, never host addresses
+[22m[39mWEBRTC chromium {"done":true,"publicIps":1,"hasLocal":true}
+
+[90mstdout[2m | test/browser/sensor.browser.test.ts[2m > [22m[2mWebRTC probe (unobfuscated bundle, long deadline)[2m > [22m[2mfirefox: reports srflx IPs only and hasLocal, never host addresses
+[22m[39mWEBRTC firefox {"done":true,"publicIps":1,"hasLocal":true}
+
+ [32m✓[39m test/browser/sensor.browser.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 28117[2mms[22m[39m
+   [33m[2m✓[22m[39m chromium headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m384[2mms[22m[39m
+   [33m[2m✓[22m[39m chromium headless[2m > [22mretries the POST once after a failure [33m349[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m818[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mraises no securitypolicyviolation events (instrumented page) [33m1521[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mretries the POST once after a failure [33m1303[2mms[22m[39m
+   [33m[2m✓[22m[39m firefox headless[2m > [22mfalls back to /__ab/s/nojs?t=...&e=1 when the POST keeps failing [33m1222[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mcollects a valid payload within budget, no CSP/console errors, same-origin only, redirect followed [33m768[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mraises no securitypolicyviolation events (instrumented page) [33m392[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mretries the POST once after a failure [33m679[2mms[22m[39m
+   [33m[2m✓[22m[39m webkit headless[2m > [22mfalls back to /__ab/s/nojs?t=...&e=1 when the POST keeps failing [33m532[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection chromium headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m966[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection firefox headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m5278[2mms[22m[39m
+   [33m[2m✓[22m[39m full collection webkit headless[2m > [22mevery available probe completes and the payload validates; saves the .full fixture [33m620[2mms[22m[39m
+   [33m[2m✓[22m[39m WebRTC probe (unobfuscated bundle, long deadline)[2m > [22mchromium: reports srflx IPs only and hasLocal, never host addresses [33m771[2mms[22m[39m
+   [33m[2m✓[22m[39m WebRTC probe (unobfuscated bundle, long deadline)[2m > [22mfirefox: reports srflx IPs only and hasLocal, never host addresses [33m3535[2mms[22m[39m
+ [32m✓[39m test/unit/behavior.test.ts [2m([22m[2m17 tests[22m[2m)[22m[90m 77[2mms[22m[39m
+ [32m✓[39m test/unit/core.test.ts [2m([22m[2m20 tests[22m[2m)[22m[33m 909[2mms[22m[39m
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon chromium (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON chromium bytes=776 dwellMs=672 origin=http://localhost:61058 types=["pointermove","pointerdown","pointerup","click"]
+
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon firefox (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON firefox bytes=773 dwellMs=2827 origin=http://localhost:61058 types=["pointermove","pointerdown","pointerup","click"]
+
+[90mstdout[2m | test/browser/beacon.browser.test.ts[2m > [22m[2mbeacon webkit (headless)[2m > [22m[2mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies
+[22m[39mBEACON webkit bytes=771 dwellMs=713 origin=http://localhost:61058 types=["pointermove","pointerdown","pointerup","click"]
+
+ [32m✓[39m test/browser/beacon.browser.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 19039[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon chromium (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m1117[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon chromium (headless)[2m > [22mdoes nothing without a click id [33m695[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m4192[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mdoes nothing without a click id [33m3032[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon firefox (headless)[2m > [22mreads the click id from the parameter named by data-param [33m2530[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mrecords behaviour and sends exactly one text/plain beacon on page leave; no globals, no violations, no cookies [33m1216[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mdoes nothing without a click id [33m810[2mms[22m[39m
+   [33m[2m✓[22m[39m beacon webkit (headless)[2m > [22mreads the click id from the parameter named by data-param [33m574[2mms[22m[39m
+ [32m✓[39m test/unit/build.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 17030[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22memits a valid manifest and bundle within the size budget; two builds differ [33m2637[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mkeeps only the latest bundle in the output dir [33m3121[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mbundle is CSP-clean and privacy-clean (no eval, storage, cookies) [33m404[2mms[22m[39m
+   [33m[2m✓[22m[39m build[2m > [22mbeacon bundle uses no storage, cookies, eval or globals [33m1476[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22memits N variants with SRI, server-only maps/programs, distinct structure; the largest stays under 30 KB gzip [33m3262[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22mtwo polymorphic builds are never byte-identical [33m4543[2mms[22m[39m
+   [33m[2m✓[22m[39m polymorphic build (T-033)[2m > [22mchallenge script and worker are CSP-clean (no eval) and small [33m1568[2mms[22m[39m
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR chromium mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":425.462,"straightness":1,"speedCv":1.145,"accelCv":4.016,"jerk":0.999,"curvatureEntropy":0.902,"overshoots":0,"teleports":0,"idleMs":456.8,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[2.9,0]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR chromium mouse steps=1 {"pointer":{"n":4,"pathLen":1440.622,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":2,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR chromium keys+wheel {"keys":{"n":12,"dwellCv":0.421,"flightCv":0.322,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior chromium (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR chromium untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR firefox mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":426.071,"straightness":1,"speedCv":1.052,"accelCv":1.755,"jerk":1.638,"curvatureEntropy":0.946,"overshoots":0,"teleports":0,"idleMs":286,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[17,2]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR firefox mouse steps=1 {"pointer":{"n":4,"pathLen":1896.693,"straightness":0.281,"speedCv":0.576,"accelCv":0,"jerk":0.964,"curvatureEntropy":0,"overshoots":0,"teleports":3,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[20]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR firefox keys+wheel {"keys":{"n":12,"dwellCv":0.338,"flightCv":0.134,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[20]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior firefox (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR firefox untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok
+[22m[39mBEHAVIOR webkit mouse steps=30 {"n":38,"trusted":38,"untrusted":0,"types":["pointermove","pointerdown","pointerup","click"],"seq":{"ok":true,"firstType":"pointermove","violations":0},"pointer":{"n":32,"pathLen":441.882,"straightness":1,"speedCv":0.85,"accelCv":2.248,"jerk":0.672,"curvatureEntropy":0.932,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":2,"centerDist":[0,0],"dwellMs":[3,0]},"motion":{"available":false,"samples":0,"noise":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mprotocol-driven mouse without steps teleports
+[22m[39mBEHAVIOR webkit mouse steps=1 {"pointer":{"n":4,"pathLen":1440.622,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":2,"idleMs":0,"coalesced":0},"seq":{"ok":true,"firstType":"pointermove","violations":0},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mlocator click, keyboard and wheel input
+[22m[39mBEHAVIOR webkit keys+wheel {"keys":{"n":12,"dwellCv":0.206,"flightCv":0.19,"corrections":1},"scroll":{"n":5,"deltaCv":0,"inertial":false},"clicks":{"n":1,"centerDist":[0],"dwellMs":[0]},"seq":{"ok":true,"firstType":"pointermove","violations":0},"types":["pointermove","pointerdown","pointerup","click","keydown","keyup","wheel","scroll"]}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior webkit (headless)[2m > [22m[2mscript-dispatched events are counted as untrusted and never aggregated
+[22m[39mBEHAVIOR webkit untrusted {"events":{"n":13,"trusted":0,"untrusted":13,"types":["mousemove","click","keydown"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"clicks":{"n":0,"centerDist":[],"dwellMs":[]},"keys":{"n":0,"dwellCv":0,"flightCv":0,"corrections":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior touch chromium (headless)[2m > [22m[2mtouch taps are recorded without teleports
+[22m[39mBEHAVIOR chromium touch {"events":{"n":9,"trusted":9,"untrusted":0,"types":["pointerdown","pointerup","click"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"touch":{"n":3,"radiusVar":0,"forceVar":0},"clicks":{"n":3,"centerDist":[0.916,0.658,0.474],"dwellMs":[0,0.1,0]},"seq":{"ok":true,"firstType":"pointerdown","violations":0}}
+
+[90mstdout[2m | test/browser/behavior.browser.test.ts[2m > [22m[2mbehavior touch webkit (headless)[2m > [22m[2mtouch taps are recorded without teleports
+[22m[39mBEHAVIOR webkit touch {"events":{"n":8,"trusted":8,"untrusted":0,"types":["pointerdown","pointerup","click"]},"pointer":{"n":0,"pathLen":0,"straightness":0,"speedCv":0,"accelCv":0,"jerk":0,"curvatureEntropy":0,"overshoots":0,"teleports":0,"idleMs":0,"coalesced":0},"touch":{"n":3,"radiusVar":0,"forceVar":0},"clicks":{"n":2,"centerDist":[0.942,0.474],"dwellMs":[2,0,1]},"seq":{"ok":true,"firstType":"pointerdown","violations":0}}
+
+ [32m✓[39m test/browser/behavior.browser.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 13994[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior chromium (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m1157[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior chromium (headless)[2m > [22mlocator click, keyboard and wheel input [33m773[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m2376[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mprotocol-driven mouse without steps teleports [33m768[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mlocator click, keyboard and wheel input [33m1262[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mscript-dispatched events are counted as untrusted and never aggregated [33m343[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior firefox (headless)[2m > [22mstop() detaches the listeners [33m645[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mprotocol-driven mouse: trusted events, straight constant-ish path, sequence ok [33m831[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mprotocol-driven mouse without steps teleports [33m508[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mlocator click, keyboard and wheel input [33m976[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior webkit (headless)[2m > [22mstop() detaches the listeners [33m312[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior touch chromium (headless)[2m > [22mtouch taps are recorded without teleports [33m699[2mms[22m[39m
+   [33m[2m✓[22m[39m behavior touch webkit (headless)[2m > [22mtouch taps are recorded without teleports [33m573[2mms[22m[39m
+ [2m[90m↓[39m[22m test/browser/perf.browser.test.ts [2m([22m[2m1 test[22m[2m | [22m[33m1 skipped[39m[2m)[22m
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key chromium (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY chromium probe ms per load: [84.5,84.5,68.2,59.3]
+
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key firefox (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY firefox probe ms per load: [188,188,122,244]
+
+[90mstdout[2m | test/browser/key.browser.test.ts[2m > [22m[2mdevice key webkit (headless)[2m > [22m[2mpersists across page loads in one context, differs per context, verifies, and is not extractable
+[22m[39mKEY webkit probe ms per load: [219,219,103,77]
+
+ [32m✓[39m test/browser/key.browser.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 24078[2mms[22m[39m
+   [33m[2m✓[22m[39m device key chromium (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable [33m1555[2mms[22m[39m
+   [33m[2m✓[22m[39m device key chromium (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m866[2mms[22m[39m
+   [33m[2m✓[22m[39m device key firefox (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable [33m10343[2mms[22m[39m
+   [33m[2m✓[22m[39m device key firefox (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m4745[2mms[22m[39m
+   [33m[2m✓[22m[39m device key webkit (headless)[2m > [22mpersists across page loads in one context, differs per context, verifies, and is not extractable [33m2456[2mms[22m[39m
+   [33m[2m✓[22m[39m device key webkit (headless)[2m > [22mthe payload stays under 32 KB and only a key proof (no private material) is sent [33m2126[2mms[22m[39m
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP chromium (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS chromium n=17 h=3a2e8ca39a851f23 ms={"canvasCold":54,"domWarm":2,"canvasWarm":1.3,"domWarm2":0.8}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP chromium (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP chromium {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":true,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":true,"violations":["worker-src"]}}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP firefox (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS firefox n=17 h=3a2e8ca39a851f23 ms={"canvasCold":83,"domWarm":12,"canvasWarm":3,"domWarm2":4}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP firefox (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP firefox {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":true,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":true,"violations":["worker-src"]}}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP webkit (headless)[2m > [22m[2mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically
+[22m[39mFONTS webkit n=18 h=98c3c5892d0f484a ms={"canvasCold":18,"domWarm":46,"canvasWarm":1,"domWarm2":4}
+
+[90mstdout[2m | test/browser/fonts.browser.test.ts[2m > [22m[2mfonts + worker CSP webkit (headless)[2m > [22m[2mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP
+[22m[39mWORKER-CSP webkit {"sensor":{"blob":"blocked(error)","data":"blocked(error)","self":"blocked(error)","offscreen":false,"violations":["worker-src","worker-src","worker-src"]},"proposed":{"blob":"allowed","data":"blocked(error)","self":"allowed","offscreen":false,"violations":["worker-src"]}}
+
+ [32m✓[39m test/browser/fonts.browser.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 16010[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP chromium (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m319[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP chromium (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m370[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP firefox (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m5613[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP firefox (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m7797[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP webkit (headless)[2m > [22mfont detection parity: canvas metrics find exactly the fonts the DOM method finds, deterministically [33m805[2mms[22m[39m
+   [33m[2m✓[22m[39m fonts + worker CSP webkit (headless)[2m > [22mdocuments whether a Worker (OffscreenCanvas) is allowed by the sensor-page CSP [33m1034[2mms[22m[39m
+ [32m✓[39m test/unit/poly.test.ts [2m([22m[2m10 tests[22m[2m)[22m[90m 152[2mms[22m[39m
+ [32m✓[39m test/unit/beacon.test.ts [2m([22m[2m5 tests[22m[2m)[22m[90m 50[2mms[22m[39m
+ [32m✓[39m test/unit/envelope.test.ts [2m([22m[2m17 tests[22m[2m)[22m[90m 20[2mms[22m[39m
+ [32m✓[39m test/unit/wasm.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 1368[2mms[22m[39m
+   [33m[2m✓[22m[39m wasm PoW kernels[2m > [22msha256: the same nonces as the JS kernel for several targets [33m306[2mms[22m[39m
+ [32m✓[39m test/unit/key.test.ts [2m([22m[2m3 tests[22m[2m)[22m[90m 65[2mms[22m[39m
+ [32m✓[39m test/unit/pow-kernel.test.ts [2m([22m[2m3 tests[22m[2m)[22m[90m 252[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m14 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (15)[39m
+[2m      Tests [22m [1m[32m146 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (147)[39m
+[2m   Start at [22m 16:31:28
+[2m   Duration [22m 128.90s[2m (transform 397ms, setup 0ms, collect 4.67s, tests 121.16s, environment 2ms, prepare 932ms)[22m
+
+== openapi lint ==
+
+> antibot@0.1.0 lint:openapi
+> redocly lint contracts/openapi.yaml
+
+
+    [33m╔[33m═══════════════════════════════════════════════════════[33m╗[39m
+    [33m║                                                       ║[39m
+    [33m║[39m  A new version of [36mRedocly CLI[39m ([32m2.86.0[39m) is available.  [33m║[39m
+    [33m║[39m  Update now: `[36mnpm i -g @redocly/cli@latest[39m`.          [33m║[39m
+    [33m║[39m  Changelog: https://redocly.com/docs/cli/changelog/   [33m║[39m
+    [33m║                                                       ║[39m
+    [33m╚[33m═══════════════════════════════════════════════════════[33m╝[39m
+
+[90mvalidating contracts\openapi.yaml...
+[39m[90mcontracts\openapi.yaml: validated in 137ms
+
+[39m[32mWoohoo! Your API description is valid. 🎉
+[39m
+(headed browser suite skipped: set AB_CHECK_BROWSER=1 to open browser windows)
+All checks passed.
+exit=0

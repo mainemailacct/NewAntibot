@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/model-registry.schema.json",
+  "title": "ModelRegistry",
+  "description": "Value of Redis ab:model:active (architecture 16.5).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "sha256",
+    "file",
+    "mode"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "file": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "shadow",
+        "active"
+      ]
+    },
+    "activeOrgs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

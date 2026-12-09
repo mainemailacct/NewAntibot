@@ -1,0 +1,2659 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T12:45:41.992Z",
+    "runId": "f5e3b9",
+    "n": 5,
+    "skipped": [
+      {
+        "profile": "selenium-chrome-headless",
+        "reason": "python module selenium missing (npm run setup)"
+      }
+    ],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": true,
+    "thresholdMs": 30000,
+    "propagationMs": 512,
+    "timedOut": false,
+    "note": "before: DECEIVE"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 30,
+      "den": 35,
+      "pct": 85.71428571428571
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "unresolved": 0,
+    "sensorRoundTrip": {
+      "n": 5,
+      "p50": 1171,
+      "p95": 1715,
+      "max": 1715
+    },
+    "powSolve": {
+      "n": 0
+    },
+    "powChallengePass": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "tf5e3b9000",
+      "slug": "tf5e3b9000",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1594
+    },
+    {
+      "caseId": "tf5e3b9001",
+      "slug": "tf5e3b9001",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1292
+    },
+    {
+      "caseId": "tf5e3b9002",
+      "slug": "tf5e3b9002",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 22 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 690
+    },
+    {
+      "caseId": "tf5e3b9003",
+      "slug": "tf5e3b9003",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 803
+    },
+    {
+      "caseId": "tf5e3b9004",
+      "slug": "tf5e3b9004",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 811
+    },
+    {
+      "caseId": "tf5e3b9005",
+      "slug": "tf5e3b9005",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 23 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4872
+    },
+    {
+      "caseId": "tf5e3b9006",
+      "slug": "tf5e3b9006",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 24 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4727
+    },
+    {
+      "caseId": "tf5e3b9007",
+      "slug": "tf5e3b9007",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 25 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4733
+    },
+    {
+      "caseId": "tf5e3b9008",
+      "slug": "tf5e3b9008",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 26 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4722
+    },
+    {
+      "caseId": "tf5e3b9009",
+      "slug": "tf5e3b9009",
+      "profileId": "playwright-chromium-stealth-lite",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_headless",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (webdriver / automation globals)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L4": 2.25
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l4.device.bad_history",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 94.04756340234984,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.962962962962963,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 27 times (flagged=true)"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.037037037037037,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4726
+    },
+    {
+      "caseId": "tf5e3b900a",
+      "slug": "tf5e3b900a",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2476
+    },
+    {
+      "caseId": "tf5e3b900b",
+      "slug": "tf5e3b900b",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 832
+    },
+    {
+      "caseId": "tf5e3b900c",
+      "slug": "tf5e3b900c",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 662
+    },
+    {
+      "caseId": "tf5e3b900d",
+      "slug": "tf5e3b900d",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 943
+    },
+    {
+      "caseId": "tf5e3b900e",
+      "slug": "tf5e3b900e",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1300
+    },
+    {
+      "caseId": "tf5e3b900f",
+      "slug": "tf5e3b900f",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 5186
+    },
+    {
+      "caseId": "tf5e3b900g",
+      "slug": "tf5e3b900g",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4876
+    },
+    {
+      "caseId": "tf5e3b900h",
+      "slug": "tf5e3b900h",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4864
+    },
+    {
+      "caseId": "tf5e3b900i",
+      "slug": "tf5e3b900i",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4820
+    },
+    {
+      "caseId": "tf5e3b900j",
+      "slug": "tf5e3b900j",
+      "profileId": "playwright-firefox-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 62.48064744684292,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 4,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 5177
+    },
+    {
+      "caseId": "tf5e3b900k",
+      "slug": "tf5e3b900k",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 25 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1073
+    },
+    {
+      "caseId": "tf5e3b900l",
+      "slug": "tf5e3b900l",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 26 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1589
+    },
+    {
+      "caseId": "tf5e3b900m",
+      "slug": "tf5e3b900m",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 27 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1033
+    },
+    {
+      "caseId": "tf5e3b900n",
+      "slug": "tf5e3b900n",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 28 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1029
+    },
+    {
+      "caseId": "tf5e3b900o",
+      "slug": "tf5e3b900o",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.385,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 99.99126063032541,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 29 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1586
+    },
+    {
+      "caseId": "tf5e3b900p",
+      "slug": "tf5e3b900p",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 30 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 8038
+    },
+    {
+      "caseId": "tf5e3b900q",
+      "slug": "tf5e3b900q",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 31 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 8146
+    },
+    {
+      "caseId": "tf5e3b900r",
+      "slug": "tf5e3b900r",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.295,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 99.99043768514642,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 32 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 8145
+    },
+    {
+      "caseId": "tf5e3b900s",
+      "slug": "tf5e3b900s",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L2": 3.15
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l2.h2.fingerprint_mismatch",
+            "l2.headers.order_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 96.00746660471863,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 8296
+    },
+    {
+      "caseId": "tf5e3b900t",
+      "slug": "tf5e3b900t",
+      "profileId": "playwright-webkit-headless",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "headless_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (navigator.webdriver)",
+      "headed": false,
+      "attribution": {
+        "outcome": "block",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L3",
+          "points": {
+            "L3": 4,
+            "L5": 2.385,
+            "L2": 3.15,
+            "L4": 3.7800000000000002
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l3.auto.webdriver",
+            "l5.platform.impossible",
+            "l2.h2.fingerprint_mismatch"
+          ]
+        },
+        "endpoint": "block",
+        "action": "ALLOW",
+        "bucket": "BLOCK",
+        "risk": 99.99126063032541,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l3.auto.webdriver",
+            "points": 2.5324469768914213,
+            "detail": "navigator.webdriver is true"
+          },
+          {
+            "id": "l5.platform.impossible",
+            "points": 2.295,
+            "detail": "impossible OS / browser / hardware combination"
+          },
+          {
+            "id": "l2.h2.fingerprint_mismatch",
+            "points": 2.25,
+            "detail": "HTTP/2 fingerprint does not match claimed safari-macos"
+          },
+          {
+            "id": "l4.device.bad_history",
+            "points": 2.25,
+            "detail": "Device decided bot 33 times (flagged=true)"
+          },
+          {
+            "id": "l4.fonts.platform_mismatch",
+            "points": 1.53,
+            "detail": "fonts belong to a different OS than the claimed macos"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 0.9,
+            "detail": "header order inconsistent with claimed safari-macos"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 0.8863564419119974,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.iframe.inconsistent",
+            "points": 0.5811965811965814,
+            "detail": "Iframe differs from top frame: screen"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 8215
+    },
+    {
+      "caseId": "tf5e3b900u",
+      "slug": "tf5e3b900u",
+      "profileId": "mouse-linear",
+      "scenarioId": "balanced-notfound",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor), then L6 pointer.linear / uncoalesced / click.centered in the challenge phase",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1171,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 31.647910626368436,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2548
+    },
+    {
+      "caseId": "tf5e3b900v",
+      "slug": "tf5e3b900v",
+      "profileId": "mouse-linear",
+      "scenarioId": "balanced-notfound",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor), then L6 pointer.linear / uncoalesced / click.centered in the challenge phase",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1147,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.headers.order_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.247703344409736,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2899
+    },
+    {
+      "caseId": "tf5e3b900w",
+      "slug": "tf5e3b900w",
+      "profileId": "mouse-linear",
+      "scenarioId": "balanced-notfound",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor), then L6 pointer.linear / uncoalesced / click.centered in the challenge phase",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1596,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 31.647910626368436,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4148
+    },
+    {
+      "caseId": "tf5e3b900x",
+      "slug": "tf5e3b900x",
+      "profileId": "mouse-linear",
+      "scenarioId": "balanced-notfound",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor), then L6 pointer.linear / uncoalesced / click.centered in the challenge phase",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1081,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 31.647910626368436,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3125
+    },
+    {
+      "caseId": "tf5e3b900y",
+      "slug": "tf5e3b900y",
+      "profileId": "mouse-linear",
+      "scenarioId": "balanced-notfound",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor), then L6 pointer.linear / uncoalesced / click.centered in the challenge phase",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1715,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 31.647910626368436,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3279
+    }
+  ]
+}

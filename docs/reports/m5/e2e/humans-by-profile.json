@@ -1,0 +1,575 @@
+[
+ {
+  "group": "human-chrome-dark-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 963,
+  "rtP95": 1266,
+  "maxRisk": 4,
+  "signals": {
+   "l1.proxy.session_burst": 4
+  }
+ },
+ {
+  "group": "human-chrome-de-ch-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 957,
+  "rtP95": 1613,
+  "maxRisk": 2,
+  "signals": {
+   "l5.lang.geo_mismatch": 5
+  }
+ },
+ {
+  "group": "human-chrome-default-dc",
+  "n": 25,
+  "err": 0,
+  "outcomes": {
+   "destination": 25
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 10,
+  "powP50": 588,
+  "powP95": 2566,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1137,
+  "rtP95": 3702,
+  "maxRisk": 55,
+  "signals": {
+   "l1.asn.datacenter": 25,
+   "l5.lang.geo_mismatch": 16,
+   "l1.proxy.session_burst": 6
+  }
+ },
+ {
+  "group": "human-chrome-default-mobile",
+  "n": 25,
+  "err": 0,
+  "outcomes": {
+   "destination": 24,
+   "stuck_sensor": 1
+  },
+  "fp": 1,
+  "fpPhase": {
+   "none": 1
+  },
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 863,
+  "rtP95": 1238,
+  "maxRisk": 2,
+  "signals": {
+   "l1.proxy.session_burst": 6
+  }
+ },
+ {
+  "group": "human-chrome-default-resi",
+  "n": 40,
+  "err": 0,
+  "outcomes": {
+   "destination": 40
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 993,
+  "rtP95": 2038,
+  "maxRisk": 6,
+  "signals": {
+   "l1.proxy.session_burst": 18,
+   "l8.nav.uniform_timing": 12,
+   "l5.lang.geo_mismatch": 2
+  }
+ },
+ {
+  "group": "human-chrome-devtools-resi",
+  "n": 10,
+  "err": 0,
+  "outcomes": {
+   "destination": 10
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1004,
+  "rtP95": 1147,
+  "maxRisk": 5,
+  "signals": {
+   "l1.proxy.session_burst": 5
+  }
+ },
+ {
+  "group": "human-chrome-nojs-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 151,
+  "rtP95": 198,
+  "maxRisk": 49,
+  "signals": {
+   "l2.ch.inconsistent": 6,
+   "l1.proxy.session_burst": 4,
+   "l3.sensor.no_js": 6,
+   "l8.nav.uniform_timing": 2,
+   "l1.proxy.fp_diversity": 1
+  }
+ },
+ {
+  "group": "human-chrome-private-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1086,
+  "rtP95": 1119,
+  "maxRisk": 3,
+  "signals": {
+   "l8.nav.uniform_timing": 2,
+   "l1.proxy.session_burst": 1
+  }
+ },
+ {
+  "group": "human-chrome-small-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1162,
+  "rtP95": 1982,
+  "maxRisk": 3,
+  "signals": {
+   "l8.nav.uniform_timing": 2
+  }
+ },
+ {
+  "group": "human-edge-dark-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1273,
+  "rtP95": 1626,
+  "maxRisk": 15,
+  "signals": {
+   "l4.device.many_ips": 4,
+   "l1.proxy.session_burst": 1
+  }
+ },
+ {
+  "group": "human-edge-de-ch-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1234,
+  "rtP95": 1695,
+  "maxRisk": 10,
+  "signals": {
+   "l4.device.many_ips": 1,
+   "l5.lang.geo_mismatch": 3
+  }
+ },
+ {
+  "group": "human-edge-default-dc",
+  "n": 25,
+  "err": 0,
+  "outcomes": {
+   "destination": 23,
+   "decoy": 2
+  },
+  "fp": 2,
+  "fpPhase": {
+   "sensor": 2
+  },
+  "powRuns": 5,
+  "powP50": 1356,
+  "powP95": 1794,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1389,
+  "rtP95": 3048,
+  "maxRisk": 73,
+  "signals": {
+   "l1.asn.datacenter": 25,
+   "l5.lang.geo_mismatch": 13,
+   "l4.device.many_ips": 4
+  }
+ },
+ {
+  "group": "human-edge-default-mobile",
+  "n": 25,
+  "err": 0,
+  "outcomes": {
+   "destination": 25
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1329,
+  "rtP95": 2039,
+  "maxRisk": 2,
+  "signals": {
+   "l8.nav.uniform_timing": 5
+  }
+ },
+ {
+  "group": "human-edge-default-resi",
+  "n": 40,
+  "err": 0,
+  "outcomes": {
+   "destination": 40
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1209,
+  "rtP95": 1959,
+  "maxRisk": 4,
+  "signals": {
+   "l8.nav.uniform_timing": 12,
+   "l1.proxy.session_burst": 3,
+   "l5.lang.geo_mismatch": 2
+  }
+ },
+ {
+  "group": "human-edge-devtools-dc",
+  "n": 10,
+  "err": 0,
+  "outcomes": {
+   "destination": 9,
+   "stuck_pow": 1
+  },
+  "fp": 1,
+  "fpPhase": {
+   "sensor": 1
+  },
+  "powRuns": 9,
+  "powP50": 1481,
+  "powP95": 10745,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 2545,
+  "rtP95": 11782,
+  "maxRisk": 60,
+  "signals": {
+   "l1.asn.datacenter": 9,
+   "l1.proxy.session_burst": 4,
+   "l5.lang.geo_mismatch": 6,
+   "l8.nav.enumeration": 6
+  }
+ },
+ {
+  "group": "human-edge-devtools-resi",
+  "n": 10,
+  "err": 0,
+  "outcomes": {
+   "destination": 10
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1013,
+  "rtP95": 1695,
+  "maxRisk": 6,
+  "signals": {
+   "l8.nav.uniform_timing": 7,
+   "l1.proxy.session_burst": 6
+  }
+ },
+ {
+  "group": "human-edge-nojs-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 592,
+  "rtP95": 741,
+  "maxRisk": 46,
+  "signals": {
+   "l2.ch.inconsistent": 6,
+   "l1.proxy.session_burst": 3,
+   "l3.sensor.no_js": 6,
+   "l8.nav.uniform_timing": 2
+  }
+ },
+ {
+  "group": "human-edge-private-dc",
+  "n": 10,
+  "err": 0,
+  "outcomes": {
+   "destination": 10
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 8,
+  "powP50": 1566,
+  "powP95": 6776,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 2197,
+  "rtP95": 8274,
+  "maxRisk": 57,
+  "signals": {
+   "l1.asn.datacenter": 9,
+   "l1.proxy.session_burst": 6,
+   "l5.lang.geo_mismatch": 8
+  }
+ },
+ {
+  "group": "human-edge-private-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1190,
+  "rtP95": 1498,
+  "maxRisk": 9,
+  "signals": {
+   "l4.device.many_ips": 3,
+   "l8.nav.uniform_timing": 2
+  }
+ },
+ {
+  "group": "human-edge-small-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1291,
+  "rtP95": 1546,
+  "maxRisk": 16,
+  "signals": {
+   "l1.proxy.session_burst": 1,
+   "l4.device.many_ips": 2
+  }
+ },
+ {
+  "group": "human-edge-tracking-strict-resi",
+  "n": 6,
+  "err": 0,
+  "outcomes": {
+   "destination": 6
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 1134,
+  "rtP95": 1291,
+  "maxRisk": 16,
+  "signals": {
+   "l1.proxy.session_burst": 4,
+   "l8.nav.uniform_timing": 2,
+   "l4.device.many_ips": 3
+  }
+ },
+ {
+  "group": "human-firefox-default-resi",
+  "n": 15,
+  "err": 0,
+  "outcomes": {
+   "destination": 15
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 821,
+  "rtP95": 1032,
+  "maxRisk": 8,
+  "signals": {
+   "l1.proxy.session_burst": 2,
+   "l1.proxy.fp_diversity": 9,
+   "l3.auto.cdp": 1,
+   "l5.lang.geo_mismatch": 2,
+   "l4.device.ip_crowded": 3
+  }
+ },
+ {
+  "group": "human-firefox-rfp-resi",
+  "n": 15,
+  "err": 0,
+  "outcomes": {
+   "destination": 15
+  },
+  "fp": 0,
+  "fpPhase": {},
+  "powRuns": 0,
+  "powP50": null,
+  "powP95": null,
+  "interactive": 0,
+  "reasons": {},
+  "interOut": {},
+  "captcha": {},
+  "rtP50": 617,
+  "rtP95": 867,
+  "maxRisk": 10,
+  "signals": {
+   "l1.proxy.fp_diversity": 9,
+   "l4.device.ip_crowded": 8,
+   "l4.canvas.noise": 14,
+   "l5.lang.geo_mismatch": 2
+  }
+ }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "@antibot/dashboard",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ANTIBOT control-plane dashboard (Next.js)",
+  "scripts": {
+    "gen:api": "openapi-typescript ../contracts/openapi.yaml -o src/generated/openapi.ts",
+    "dev": "next dev -p ${PORT:-3100}",
+    "dev:mock": "node mock/dev-mock.mjs",
+    "mock:api": "node mock/server.mjs",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3100}",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test --grep-invert @screens",
+    "screenshots": "playwright test --grep @screens"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "openapi-fetch": "^0.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@testing-library/jest-dom": "^6.6.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "jsdom": "^26.0.0",
+    "openapi-typescript": "^7.13.0",
+    "tailwindcss": "^4.3.5",
+    "vitest": "^3.2.0"
+  }
+}

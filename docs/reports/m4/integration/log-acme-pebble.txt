@@ -1,0 +1,22 @@
+building linux test binary...
+=== RUN   TestPebbleE2E
+2026/12/03 14:26:23 INFO acme certificate issued host=e2e-one.test renewal=false
+    pebble_e2e_test.go:220: issued e2e-one.test in 5.855s, serial 2545762788222777174, notAfter 2026-12-09 14:26:17 +0000 UTC
+2026/12/03 14:26:23 WARN acme issuance failed host=e2e-fail.test renewal=false retry_after=2026-12-03T14:27:08Z err="[e2e-fail.test] solving challenge: e2e-fail.test: [e2e-fail.test] authorization failed: HTTP 400 urn:ietf:params:acme:error:malformed - Could not resolve URL \"e2e-fail.test\" (ca=https://pebble:14000/dir)"
+    pebble_e2e_test.go:282: results A=map[] B=map[failed:1 obtained:1 refused:2] hits A=1 B=1 challengeRequests A=0
+--- PASS: TestPebbleE2E (7.02s)
+PASS
+---- Pebble issuance log ----
+Pebble 2026/12/03 14:22:50 Configured to show 3 orders per page
+Pebble 2026/12/03 14:26:17 POST /order-plz -> calling handler()
+Pebble 2026/12/03 14:26:17 Added order "3l9tC4Tvpd8C3cmPNCNGf23qGq2muOKEZk70bbXsLn0" to the db
+Pebble 2026/12/03 14:26:17 There are now 1 orders in the db
+Pebble 2026/12/03 14:26:18 POST /finalize-order/ -> calling handler()
+Pebble 2026/12/03 14:26:18 Issued certificate serial 23545dc4926d3756 for order 3l9tC4Tvpd8C3cmPNCNGf23qGq2muOKEZk70bbXsLn0
+Pebble 2026/12/03 14:26:23 POST /my-order/ -> calling handler()
+Pebble 2026/12/03 14:26:23 POST /order-plz -> calling handler()
+Pebble 2026/12/03 14:26:23 Added order "QHPcDeMT_8QMVL8eNG6mTVADtGYs_Yga5SaUhqqLfOQ" to the db
+Pebble 2026/12/03 14:26:23 There are now 2 orders in the db
+Pebble 2026/12/03 14:26:23 order QHPcDeMT_8QMVL8eNG6mTVADtGYs_Yga5SaUhqqLfOQ set INVALID by invalid authz 3VvW5Q6OOx86QBuHcFQmhRcEjLRftc4UcejAKxRhUG8
+Pebble 'Issued certificate' lines: 1 (expected 1: e2e-one.test only)
+EXIT 0

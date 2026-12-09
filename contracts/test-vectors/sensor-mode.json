@@ -1,0 +1,18 @@
+{
+  "description": "resolveSensorMode(mode, sensor, challengeType) -> effective mode (architecture 15.7). sensor \"\" = field absent. Shared by Go and TS tests.",
+  "cases": [
+    { "mode": "strict", "sensor": "", "challengeType": "invisible", "expected": "always" },
+    { "mode": "balanced", "sensor": "", "challengeType": "invisible", "expected": "always" },
+    { "mode": "permissive", "sensor": "", "challengeType": "invisible", "expected": "adaptive" },
+    { "mode": "strict", "sensor": "auto", "challengeType": "invisible", "expected": "always" },
+    { "mode": "balanced", "sensor": "auto", "challengeType": "pow", "expected": "always" },
+    { "mode": "permissive", "sensor": "auto", "challengeType": "invisible", "expected": "adaptive" },
+    { "mode": "permissive", "sensor": "always", "challengeType": "invisible", "expected": "always" },
+    { "mode": "strict", "sensor": "adaptive", "challengeType": "invisible", "expected": "adaptive" },
+    { "mode": "balanced", "sensor": "off", "challengeType": "invisible", "expected": "off" },
+    { "mode": "strict", "sensor": "always", "challengeType": "none", "expected": "off" },
+    { "mode": "permissive", "sensor": "auto", "challengeType": "none", "expected": "off" },
+    { "mode": "balanced", "sensor": "", "challengeType": "none", "expected": "off" },
+    { "mode": "weird", "sensor": "bogus", "challengeType": "invisible", "expected": "always" }
+  ]
+}

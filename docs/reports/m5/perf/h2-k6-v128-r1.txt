@@ -1,0 +1,239 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 128 max VUs, 1m0s max duration (incl. graceful stop):
+              * default: 128 looping VUs for 30s (gracefulStop: 30s)
+
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+time="2026-12-08T12:15:27Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": dial tcp 127.0.0.1:8443: connect: connection refused"
+
+running (0m00.9s), 128/128 VUs, 203 complete and 0 interrupted iterations
+default   [   3% ] 128 VUs  00.9s/30s
+
+running (0m01.8s), 128/128 VUs, 942 complete and 0 interrupted iterations
+default   [   6% ] 128 VUs  01.8s/30s
+
+running (0m02.8s), 128/128 VUs, 2134 complete and 0 interrupted iterations
+default   [   9% ] 128 VUs  02.8s/30s
+
+running (0m03.8s), 128/128 VUs, 3598 complete and 0 interrupted iterations
+default   [  13% ] 128 VUs  03.8s/30s
+
+running (0m04.8s), 128/128 VUs, 4988 complete and 0 interrupted iterations
+default   [  16% ] 128 VUs  04.8s/30s
+
+running (0m05.8s), 128/128 VUs, 6425 complete and 0 interrupted iterations
+default   [  19% ] 128 VUs  05.8s/30s
+
+running (0m06.8s), 128/128 VUs, 7670 complete and 0 interrupted iterations
+default   [  23% ] 128 VUs  06.8s/30s
+
+running (0m07.8s), 128/128 VUs, 9265 complete and 0 interrupted iterations
+default   [  26% ] 128 VUs  07.8s/30s
+
+running (0m08.9s), 128/128 VUs, 10781 complete and 0 interrupted iterations
+default   [  30% ] 128 VUs  08.9s/30s
+
+running (0m09.8s), 128/128 VUs, 12054 complete and 0 interrupted iterations
+default   [  33% ] 128 VUs  09.8s/30s
+
+running (0m10.8s), 128/128 VUs, 13282 complete and 0 interrupted iterations
+default   [  36% ] 128 VUs  10.8s/30s
+
+running (0m11.8s), 128/128 VUs, 14690 complete and 0 interrupted iterations
+default   [  39% ] 128 VUs  11.8s/30s
+
+running (0m12.9s), 128/128 VUs, 15763 complete and 0 interrupted iterations
+default   [  43% ] 128 VUs  12.9s/30s
+
+running (0m13.8s), 128/128 VUs, 16922 complete and 0 interrupted iterations
+default   [  46% ] 128 VUs  13.8s/30s
+
+running (0m14.9s), 128/128 VUs, 18474 complete and 0 interrupted iterations
+default   [  50% ] 128 VUs  14.9s/30s
+
+running (0m15.8s), 128/128 VUs, 20188 complete and 0 interrupted iterations
+default   [  53% ] 128 VUs  15.8s/30s
+
+running (0m16.8s), 128/128 VUs, 21647 complete and 0 interrupted iterations
+default   [  56% ] 128 VUs  16.8s/30s
+
+running (0m17.8s), 128/128 VUs, 23474 complete and 0 interrupted iterations
+default   [  59% ] 128 VUs  17.8s/30s
+
+running (0m18.8s), 128/128 VUs, 24998 complete and 0 interrupted iterations
+default   [  63% ] 128 VUs  18.8s/30s
+
+running (0m19.8s), 128/128 VUs, 26444 complete and 0 interrupted iterations
+default   [  66% ] 128 VUs  19.8s/30s
+
+running (0m20.8s), 128/128 VUs, 28035 complete and 0 interrupted iterations
+default   [  69% ] 128 VUs  20.8s/30s
+
+running (0m21.9s), 128/128 VUs, 29508 complete and 0 interrupted iterations
+default   [  73% ] 128 VUs  21.9s/30s
+
+running (0m22.8s), 128/128 VUs, 31121 complete and 0 interrupted iterations
+default   [  76% ] 128 VUs  22.8s/30s
+
+running (0m23.8s), 128/128 VUs, 32835 complete and 0 interrupted iterations
+default   [  79% ] 128 VUs  23.8s/30s
+
+running (0m24.9s), 128/128 VUs, 34727 complete and 0 interrupted iterations
+default   [  83% ] 128 VUs  24.9s/30s
+
+running (0m25.8s), 128/128 VUs, 36489 complete and 0 interrupted iterations
+default   [  86% ] 128 VUs  25.8s/30s
+
+running (0m26.8s), 128/128 VUs, 37978 complete and 0 interrupted iterations
+default   [  89% ] 128 VUs  26.8s/30s
+
+running (0m27.8s), 128/128 VUs, 39529 complete and 0 interrupted iterations
+default   [  93% ] 128 VUs  27.8s/30s
+
+running (0m28.8s), 128/128 VUs, 41368 complete and 0 interrupted iterations
+default   [  96% ] 128 VUs  28.8s/30s
+
+running (0m29.8s), 128/128 VUs, 42994 complete and 0 interrupted iterations
+default   [  99% ] 128 VUs  29.8s/30s
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+time="2026-12-08T12:15:57Z" level=warning msg="Request Failed" error="Get \"https://localhost:8443/t063b-perf\": EOF"
+
+
+  █ TOTAL RESULTS 
+
+    HTTP
+    http_req_duration..............: avg=78.81ms med=68.62ms p(90)=133.05ms p(95)=165.03ms p(99)=256.66ms max=618.04ms
+      { expected_response:true }...: avg=79.01ms med=68.71ms p(90)=133.2ms  p(95)=165.12ms p(99)=256.9ms  max=618.04ms
+    http_req_failed................: 0.25%  109 out of 43440
+    http_reqs......................: 43440  1433.259193/s
+
+    EXECUTION
+    iteration_duration.............: avg=87.97ms med=69.98ms p(90)=136.69ms p(95)=170.85ms p(99)=282.16ms max=30.04s  
+    iterations.....................: 43440  1433.259193/s
+    vus............................: 128    min=128          max=128
+    vus_max........................: 128    min=128          max=128
+
+    NETWORK
+    data_received..................: 9.6 MB 316 kB/s
+    data_sent......................: 1.8 MB 59 kB/s
+
+
+
+
+running (0m30.3s), 000/128 VUs, 43440 complete and 0 interrupted iterations
+default ✓ [ 100% ] 128 VUs  30s

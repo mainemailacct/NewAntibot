@@ -1,0 +1,46 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ["*"] }
+    commit-message: { prefix: "ci" }
+
+  - package-ecosystem: gomod
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      go-minor-patch:
+        update-types: [minor, patch]
+    commit-message: { prefix: "deps" }
+
+  # One lockfile at the root covers every npm workspace.
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      npm-minor-patch:
+        update-types: [minor, patch]
+    open-pull-requests-limit: 5
+    commit-message: { prefix: "deps" }
+
+  - package-ecosystem: docker
+    directory: /edge
+    schedule: { interval: weekly }
+    commit-message: { prefix: "deps" }
+  - package-ecosystem: docker
+    directory: /api
+    schedule: { interval: weekly }
+    commit-message: { prefix: "deps" }
+  - package-ecosystem: docker
+    directory: /dashboard
+    schedule: { interval: weekly }
+    commit-message: { prefix: "deps" }
+
+  - package-ecosystem: terraform
+    directories:
+      - /infra/terraform/modules/antibot
+      - /infra/terraform/examples/existing-cluster
+    schedule: { interval: weekly }
+    commit-message: { prefix: "deps" }

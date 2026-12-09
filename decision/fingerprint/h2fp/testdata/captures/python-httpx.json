@@ -1,0 +1,47 @@
+{
+  "label": "python-httpx",
+  "client": "python-httpx/0.28.1",
+  "captured_at": "2026-11-24T18:39:20Z",
+  "alpn": "h2",
+  "tls_version": 772,
+  "frames": [
+    {
+      "type": 4,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAEAABAAAAIAAAAAAAQAAP//AAUAAEAAAAMAAABkAAYAAQAA"
+    },
+    {
+      "type": 8,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AQAAAA=="
+    },
+    {
+      "type": 1,
+      "flags": 5,
+      "stream": 1,
+      "payload": "gkGLCJ1cC4Fw3G2WWXeHRIpiv0mc9S06U1+fU4P5Y+eQeo6v0mc9S06U1+WALieXDw=="
+    }
+  ],
+  "pseudo_order": [
+    ":method",
+    ":authority",
+    ":scheme",
+    ":path"
+  ],
+  "headers": [
+    {
+      "name": "accept",
+      "value": "*/*"
+    },
+    {
+      "name": "accept-encoding",
+      "value": "gzip, deflate"
+    },
+    {
+      "name": "user-agent",
+      "value": "python-httpx/0.28.1"
+    }
+  ]
+}

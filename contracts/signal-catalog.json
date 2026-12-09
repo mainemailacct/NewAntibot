@@ -1,0 +1,770 @@
+[
+  {
+    "id": "l1.agent.claimed_unverified",
+    "layer": 1,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "User-Agent claims a known crawler/link-preview agent but the IP is provably not theirs (VetoBot)",
+    "veto": "bot"
+  },
+  {
+    "id": "l1.agent.verified",
+    "layer": 1,
+    "defaultWeight": 0,
+    "category": "verified_agent",
+    "description": "User-Agent claims a known crawler/link-preview agent and the IP is verified as theirs (VetoAllow)",
+    "veto": "allow"
+  },
+  {
+    "id": "l1.asn.datacenter",
+    "layer": 1,
+    "defaultWeight": 3.2,
+    "category": "datacenter",
+    "description": "Client IP belongs to a datacenter / hosting / cloud network",
+    "veto": "none"
+  },
+  {
+    "id": "l1.asn.mobile",
+    "layer": 1,
+    "defaultWeight": -0.9,
+    "category": "",
+    "description": "Client IP belongs to a mobile carrier (trust)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.asn.residential",
+    "layer": 1,
+    "defaultWeight": -0.6,
+    "category": "",
+    "description": "Client IP belongs to a residential ISP (trust)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.ip.flagged",
+    "layer": 1,
+    "defaultWeight": 2,
+    "category": "known_bad",
+    "description": "Client IP was previously flagged as a bot by this platform (Redis, 7 d)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.ip.known_bad",
+    "layer": 1,
+    "defaultWeight": 3.5,
+    "category": "known_bad",
+    "description": "Client IP is on a known-bad network list (FireHOL level1 / Spamhaus DROP)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.ip.open_proxy",
+    "layer": 1,
+    "defaultWeight": 2.5,
+    "category": "proxy",
+    "description": "Client IP is listed as an open proxy",
+    "veto": "none"
+  },
+  {
+    "id": "l1.ip.tor_exit",
+    "layer": 1,
+    "defaultWeight": 3,
+    "category": "tor",
+    "description": "Client IP is a published Tor exit node",
+    "veto": "none"
+  },
+  {
+    "id": "l1.proxy.fp_diversity",
+    "layer": 1,
+    "defaultWeight": 1.2,
+    "category": "proxy",
+    "description": "Unusually many distinct client profiles (UA, language, client hints, JA4) behind one IP; dampened for mobile/NAT networks",
+    "veto": "none"
+  },
+  {
+    "id": "l1.proxy.ip_churn",
+    "layer": 1,
+    "defaultWeight": 2.2,
+    "category": "residential_proxy",
+    "description": "One device ID seen from many IPs/ASNs or several countries within minutes (rotating residential proxy / impossible travel)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.proxy.session_burst",
+    "layer": 1,
+    "defaultWeight": 1.5,
+    "category": "click_farm",
+    "description": "Many freshly minted device IDs from one IP in a short window (cookie-less farm)",
+    "veto": "none"
+  },
+  {
+    "id": "l1.proxy.velocity",
+    "layer": 1,
+    "defaultWeight": 2.5,
+    "category": "click_farm",
+    "description": "Request rate per IP (per link or globally) per minute far above human levels; dampened for mobile/NAT networks",
+    "veto": "none"
+  },
+  {
+    "id": "l1.quic.library",
+    "layer": 1,
+    "defaultWeight": 2,
+    "category": "automation_tool",
+    "description": "QUIC fingerprint is a known HTTP/3 library",
+    "veto": "none"
+  },
+  {
+    "id": "l1.quic.profile_mismatch",
+    "layer": 1,
+    "defaultWeight": 1.5,
+    "category": "spoofed_client",
+    "description": "QUIC fingerprint matches no known profile of the claimed browser family",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tcp.os_mismatch",
+    "layer": 1,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "TCP SYN fingerprint implies an OS family incompatible with the User-Agent OS",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tcp.ttl_anomaly",
+    "layer": 1,
+    "defaultWeight": 0.6,
+    "category": "proxy",
+    "description": "Implausible hop count or TTL inconsistent with the inferred OS",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tcp.tunnel_mss",
+    "layer": 1,
+    "defaultWeight": 0.8,
+    "category": "proxy",
+    "description": "TCP MSS suggests tunnel/VPN encapsulation",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tcp.uncommon_stack",
+    "layer": 1,
+    "defaultWeight": 2.5,
+    "category": "automation_tool",
+    "description": "Scanner-like TCP stack, tiny window or missing options typical of raw-socket tools",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tls.automation_lib",
+    "layer": 1,
+    "defaultWeight": 3,
+    "category": "automation_tool",
+    "description": "TLS stack is a known HTTP library",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tls.browser_match",
+    "layer": 1,
+    "defaultWeight": -0.5,
+    "category": "",
+    "description": "TLS family matches the claimed browser engine",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tls.legacy",
+    "layer": 1,
+    "defaultWeight": 1.5,
+    "category": "unknown_bot",
+    "description": "TLS \u003c= 1.1, or browser UA without SNI/ALPN",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tls.plaintext",
+    "layer": 1,
+    "defaultWeight": 1,
+    "category": "",
+    "description": "Request arrived over plain HTTP",
+    "veto": "none"
+  },
+  {
+    "id": "l1.tls.ua_mismatch",
+    "layer": 1,
+    "defaultWeight": 2.5,
+    "category": "unknown_bot",
+    "description": "User-Agent engine differs from TLS stack family",
+    "veto": "none"
+  },
+  {
+    "id": "l2.ch.inconsistent",
+    "layer": 2,
+    "defaultWeight": 2.5,
+    "category": "unknown_bot",
+    "description": "Client Hints (sec-ch-ua*) missing or inconsistent with the User-Agent (platform, mobile flag, brand version)",
+    "veto": "bot"
+  },
+  {
+    "id": "l2.cookie.not_persisted",
+    "layer": 2,
+    "defaultWeight": 1,
+    "category": "unknown_bot",
+    "description": "The device cookie set by the sensor page did not come back on the collect request (cookieless client; strict privacy modes also do this)",
+    "veto": "none"
+  },
+  {
+    "id": "l2.h2.fingerprint_mismatch",
+    "layer": 2,
+    "defaultWeight": 2.5,
+    "category": "unknown_bot",
+    "description": "HTTP/2 SETTINGS/WINDOW_UPDATE/pseudo-header fingerprint (Akamai format) does not match the claimed browser family",
+    "veto": "none"
+  },
+  {
+    "id": "l2.headers.accept_anomaly",
+    "layer": 2,
+    "defaultWeight": 1.5,
+    "category": "unknown_bot",
+    "description": "Browser navigation with Accept: */*, or missing Accept-Language / Accept-Encoding (or no gzip)",
+    "veto": "none"
+  },
+  {
+    "id": "l2.headers.order_mismatch",
+    "layer": 2,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "Relative order of request headers is inconsistent with the claimed browser family",
+    "veto": "none"
+  },
+  {
+    "id": "l2.secfetch.missing",
+    "layer": 2,
+    "defaultWeight": 1.8,
+    "category": "unknown_bot",
+    "description": "Browser navigation lacks Sec-Fetch-Site/Mode/Dest, or sends an impossible Sec-Fetch combination",
+    "veto": "none"
+  },
+  {
+    "id": "l2.subres.script_missing",
+    "layer": 2,
+    "defaultWeight": 1.2,
+    "category": "unknown_bot",
+    "description": "The device never fetched or revalidated the sensor script although it posted a sensor payload (HTTP-only client replaying a page)",
+    "veto": "none"
+  },
+  {
+    "id": "l2.ua.automation_tool",
+    "layer": 2,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "User-Agent is an unambiguous HTTP library, scanner or headless tool (curl, python-requests, Go-http-client, HeadlessChrome, empty UA...)",
+    "veto": "bot"
+  },
+  {
+    "id": "l3.auto.cdp",
+    "layer": 3,
+    "defaultWeight": 2,
+    "category": "headless",
+    "description": "DevTools-protocol side effect detected (Runtime.enable / console serialisation probe); open DevTools also triggers it",
+    "veto": "none"
+  },
+  {
+    "id": "l3.auto.globals",
+    "layer": 3,
+    "defaultWeight": 3.5,
+    "category": "automation_tool",
+    "description": "Automation-framework globals present (cdc_*, __playwright*, callPhantom, ...); veto only for framework-specific names",
+    "veto": "bot"
+  },
+  {
+    "id": "l3.auto.webdriver",
+    "layer": 3,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "navigator.webdriver is true (WebDriver-controlled browser)",
+    "veto": "bot"
+  },
+  {
+    "id": "l3.headless.artifacts",
+    "layer": 3,
+    "defaultWeight": 2.5,
+    "category": "headless",
+    "description": "Headless-browser artefacts evaluated against the browser the UA claims (window.chrome, plugins, permission contradiction, zero outer size)",
+    "veto": "none"
+  },
+  {
+    "id": "l3.iframe.inconsistent",
+    "layer": 3,
+    "defaultWeight": 1.8,
+    "category": "unknown_bot",
+    "description": "A fresh same-origin iframe reports different navigator/screen/WebGL values than the top frame (per-frame spoofing)",
+    "veto": "none"
+  },
+  {
+    "id": "l3.sensor.incomplete",
+    "layer": 3,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "The sensor reported a failure, or answered with most browser-integrity probes missing",
+    "veto": "none"
+  },
+  {
+    "id": "l3.sensor.invalid",
+    "layer": 3,
+    "defaultWeight": 4,
+    "category": "unknown_bot",
+    "description": "Sensor ticket missing/consumed/expired or payload undecryptable/schema-invalid (replay or forged request)",
+    "veto": "bot"
+  },
+  {
+    "id": "l3.sensor.no_js",
+    "layer": 3,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "The visitor did not run JavaScript on the sensor page and continued through the no-JS link",
+    "veto": "none"
+  },
+  {
+    "id": "l3.sensor.no_webcrypto",
+    "layer": 3,
+    "defaultWeight": 0.8,
+    "category": "unknown_bot",
+    "description": "The sensor ran without WebCrypto (very old browser or insecure context) and sent its payload unencrypted",
+    "veto": "none"
+  },
+  {
+    "id": "l3.tamper.native",
+    "layer": 3,
+    "defaultWeight": 1.2,
+    "category": "unknown_bot",
+    "description": "Browser API functions or descriptors look non-native (stealth patching; some privacy extensions do this too)",
+    "veto": "none"
+  },
+  {
+    "id": "l3.wasm.anomaly",
+    "layer": 3,
+    "defaultWeight": 1,
+    "category": "unknown_bot",
+    "description": "WebAssembly unavailable or its timing/fingerprint drifts (emulated runtime); lockdown modes also disable WASM",
+    "veto": "none"
+  },
+  {
+    "id": "l4.canvas.noise",
+    "layer": 4,
+    "defaultWeight": 0.5,
+    "category": "automation_tool",
+    "description": "Two identical canvas renders differ (randomised canvas; also Brave farbling and Firefox RFP)",
+    "veto": "none"
+  },
+  {
+    "id": "l4.device.bad_history",
+    "layer": 4,
+    "defaultWeight": 2.5,
+    "category": "known_bad",
+    "description": "This device was repeatedly decided bot, or flagged after a very high-risk bot decision",
+    "veto": "none"
+  },
+  {
+    "id": "l4.device.good_history",
+    "layer": 4,
+    "defaultWeight": -1.5,
+    "category": "",
+    "description": "Trusted returning device: at least 3 human verdicts across 2+ days and no bot verdicts",
+    "veto": "none"
+  },
+  {
+    "id": "l4.device.ip_crowded",
+    "layer": 4,
+    "defaultWeight": 1.5,
+    "category": "click_farm",
+    "description": "Many distinct device hashes came from this IP within 1 h (device farm behind one address); relaxed for carrier CGNAT",
+    "veto": "none"
+  },
+  {
+    "id": "l4.device.many_ips",
+    "layer": 4,
+    "defaultWeight": 2,
+    "category": "residential_proxy",
+    "description": "The same device hash was seen from many distinct IPs within 24 h (rotating proxy pool)",
+    "veto": "none"
+  },
+  {
+    "id": "l4.fonts.platform_mismatch",
+    "layer": 4,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "Installed fonts belong to a different OS than the claimed one",
+    "veto": "none"
+  },
+  {
+    "id": "l4.gpu.software_renderer",
+    "layer": 4,
+    "defaultWeight": 2.5,
+    "category": "headless",
+    "description": "WebGL/WebGPU renderer is a software rasteriser (SwiftShader, llvmpipe) or a VM/RDP adapter",
+    "veto": "none"
+  },
+  {
+    "id": "l4.hw.implausible",
+    "layer": 4,
+    "defaultWeight": 2,
+    "category": "unknown_bot",
+    "description": "Hardware/screen profile is impossible for the claimed device",
+    "veto": "none"
+  },
+  {
+    "id": "l4.webrtc.ip_mismatch",
+    "layer": 4,
+    "defaultWeight": 1.8,
+    "category": "proxy",
+    "description": "WebRTC public address differs from the HTTP client address",
+    "veto": "none"
+  },
+  {
+    "id": "l5.ip.changed",
+    "layer": 5,
+    "defaultWeight": 0.4,
+    "category": "",
+    "description": "Client IP changed between the page request and the sensor POST",
+    "veto": "none"
+  },
+  {
+    "id": "l5.lang.geo_mismatch",
+    "layer": 5,
+    "defaultWeight": 0.5,
+    "category": "",
+    "description": "No browser language is spoken in the IP geolocation country (weak)",
+    "veto": "none"
+  },
+  {
+    "id": "l5.lang.header_mismatch",
+    "layer": 5,
+    "defaultWeight": 1.5,
+    "category": "unknown_bot",
+    "description": "Accept-Language header disagrees with navigator.languages",
+    "veto": "none"
+  },
+  {
+    "id": "l5.platform.impossible",
+    "layer": 5,
+    "defaultWeight": 3,
+    "category": "unknown_bot",
+    "description": "Impossible OS / browser / GPU / hardware combination",
+    "veto": "none"
+  },
+  {
+    "id": "l5.rtt.proxy_chain",
+    "layer": 5,
+    "defaultWeight": 1.5,
+    "category": "proxy",
+    "description": "HTTP round trips are far slower than the TCP RTT (proxy chain)",
+    "veto": "none"
+  },
+  {
+    "id": "l5.tls.sensor_mismatch",
+    "layer": 5,
+    "defaultWeight": 2.5,
+    "category": "unknown_bot",
+    "description": "TLS stack of the sensor POST differs from the TLS stack of the page request",
+    "veto": "none"
+  },
+  {
+    "id": "l5.tz.geo_mismatch",
+    "layer": 5,
+    "defaultWeight": 1,
+    "category": "proxy",
+    "description": "Browser timezone offset differs from the IP geolocation timezone by more than one hour",
+    "veto": "none"
+  },
+  {
+    "id": "l5.ua.js_mismatch",
+    "layer": 5,
+    "defaultWeight": 2.5,
+    "category": "unknown_bot",
+    "description": "navigator.userAgent / userAgentData disagree with the HTTP User-Agent / Client Hints",
+    "veto": "none"
+  },
+  {
+    "id": "l6.click.centered",
+    "layer": 6,
+    "defaultWeight": 1,
+    "category": "automation_tool",
+    "description": "Every click lands on the exact centre of its target (\u003e= 2 clicks, full strength at \u003e= 3)",
+    "veto": "none"
+  },
+  {
+    "id": "l6.drag.robotic",
+    "layer": 6,
+    "defaultWeight": 2.5,
+    "category": "automation_tool",
+    "description": "Puzzle drag is a straight constant-speed line or instantaneous; only when a drag exists",
+    "veto": "none"
+  },
+  {
+    "id": "l6.events.untrusted",
+    "layer": 6,
+    "defaultWeight": 3,
+    "category": "automation_tool",
+    "description": "Input events dispatched by script (isTrusted=false); ignored in the beacon phase",
+    "veto": "none"
+  },
+  {
+    "id": "l6.input.natural",
+    "layer": 6,
+    "defaultWeight": -1,
+    "category": "",
+    "description": "Natural, varied pointer / touch / keyboard input; never emitted together with an L6 suspicion",
+    "veto": "none"
+  },
+  {
+    "id": "l6.keys.uniform",
+    "layer": 6,
+    "defaultWeight": 1.5,
+    "category": "automation_tool",
+    "description": "Keystroke dwell and flight times are nearly constant (\u003e= 8 keys)",
+    "veto": "none"
+  },
+  {
+    "id": "l6.motion.static",
+    "layer": 6,
+    "defaultWeight": 1.2,
+    "category": "automation_tool",
+    "description": "Device-motion sensors report an exactly static signal (emulated sensors)",
+    "veto": "none"
+  },
+  {
+    "id": "l6.pointer.linear",
+    "layer": 6,
+    "defaultWeight": 1.5,
+    "category": "automation_tool",
+    "description": "Pointer path is a perfectly straight line at constant speed or in equal steps (\u003e= 8 samples, \u003e= 150 px)",
+    "veto": "none"
+  },
+  {
+    "id": "l6.pointer.synthetic",
+    "layer": 6,
+    "defaultWeight": 1.5,
+    "category": "automation_tool",
+    "description": "Pointer path is programmatic interpolation: equal steps, no turning, no coalesced samples (\u003e= 15 samples; timing independent)",
+    "veto": "none"
+  },
+  {
+    "id": "l6.pointer.teleport",
+    "layer": 6,
+    "defaultWeight": 1.2,
+    "category": "automation_tool",
+    "description": "Pointer jumps between distant positions without intermediate moves (\u003e= 3); weak: remote desktops do this too",
+    "veto": "none"
+  },
+  {
+    "id": "l6.pointer.uncoalesced",
+    "layer": 6,
+    "defaultWeight": 0.8,
+    "category": "automation_tool",
+    "description": "Pointer moves carry no coalesced samples over a long path (synthetic CDP moves); weak",
+    "veto": "none"
+  },
+  {
+    "id": "l6.seq.impossible",
+    "layer": 6,
+    "defaultWeight": 2,
+    "category": "automation_tool",
+    "description": "Impossible input event sequence (e.g. click without pointerdown/up, mouseup before mousedown)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.botauth.declared",
+    "layer": 7,
+    "defaultWeight": 3,
+    "category": "automation_tool",
+    "description": "Valid Web Bot Auth signature from an agent that is not trusted: an honest, self-identified bot",
+    "veto": "none"
+  },
+  {
+    "id": "l7.botauth.invalid",
+    "layer": 7,
+    "defaultWeight": 2.5,
+    "category": "automation_tool",
+    "description": "Web Bot Auth signature present but invalid (bad signature, stale created/expires, missing coverage or unknown key)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.botauth.verified",
+    "layer": 7,
+    "defaultWeight": 0,
+    "category": "verified_agent",
+    "description": "Valid Web Bot Auth signature (RFC 9421, Ed25519) from an agent host in AB_BOTAUTH_TRUSTED",
+    "veto": "allow"
+  },
+  {
+    "id": "l7.captcha.failed",
+    "layer": 7,
+    "defaultWeight": 3,
+    "category": "automation_tool",
+    "description": "External CAPTCHA failed: provider rejected the token, wrong hostname, stale or wrong action; a provider outage is not a failure",
+    "veto": "none"
+  },
+  {
+    "id": "l7.captcha.low_score",
+    "layer": 7,
+    "defaultWeight": 2,
+    "category": "automation_tool",
+    "description": "reCAPTCHA v3 score below the organisation's minimum",
+    "veto": "none"
+  },
+  {
+    "id": "l7.captcha.solved",
+    "layer": 7,
+    "defaultWeight": 0,
+    "category": "",
+    "description": "External CAPTCHA solved (informational: CAPTCHA farms and some bots solve them)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.key.bad_history",
+    "layer": 7,
+    "defaultWeight": 2,
+    "category": "known_bad",
+    "description": "This device key was repeatedly decided bot",
+    "veto": "none"
+  },
+  {
+    "id": "l7.key.continuity",
+    "layer": 7,
+    "defaultWeight": -1.2,
+    "category": "",
+    "description": "Returning device key: at least 2 sightings on 2 or more distinct days, human verdicts only (replaces good_history for low-entropy fingerprints)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.key.fp_drift",
+    "layer": 7,
+    "defaultWeight": 2,
+    "category": "automation_tool",
+    "description": "One device key seen with 3 or more device hashes or 2 or more UA families within 24 h (anti-detect profile rotating fingerprints)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.key.invalid",
+    "layer": 7,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "Device key proof is invalid (thumbprint does not match the kid or bad signature); an absent key is neutral",
+    "veto": "bot"
+  },
+  {
+    "id": "l7.pat.valid",
+    "layer": 7,
+    "defaultWeight": -1.5,
+    "category": "",
+    "description": "Valid Private Access Token (RFC 9577/9578) presented",
+    "veto": "none"
+  },
+  {
+    "id": "l7.pow.failed",
+    "layer": 7,
+    "defaultWeight": 3,
+    "category": "automation_tool",
+    "description": "Proof of work failed: wrong nonce or bad, expired or already used ticket",
+    "veto": "none"
+  },
+  {
+    "id": "l7.pow.solved",
+    "layer": 7,
+    "defaultWeight": 0,
+    "category": "",
+    "description": "Proof of work solved (informational: real-browser bots solve it too)",
+    "veto": "none"
+  },
+  {
+    "id": "l7.pow.too_fast",
+    "layer": 7,
+    "defaultWeight": 2,
+    "category": "automation_tool",
+    "description": "PoW solved far faster than the difficulty needs at the reference hash rate (native/GPU solver); ignored when the expected time is under 200 ms",
+    "veto": "none"
+  },
+  {
+    "id": "l7.puzzle.failed",
+    "layer": 7,
+    "defaultWeight": 2.5,
+    "category": "automation_tool",
+    "description": "Interactive puzzle answered wrongly",
+    "veto": "none"
+  },
+  {
+    "id": "l7.puzzle.solved",
+    "layer": 7,
+    "defaultWeight": -1,
+    "category": "",
+    "description": "Interactive puzzle solved",
+    "veto": "none"
+  },
+  {
+    "id": "l7.token.clearance",
+    "layer": 7,
+    "defaultWeight": -3,
+    "category": "",
+    "description": "Valid challenge clearance cookie bound to this client",
+    "veto": "none"
+  },
+  {
+    "id": "l8.canary.hit",
+    "layer": 8,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "A canary link, meant to be hidden on the operator's site, was requested",
+    "veto": "bot"
+  },
+  {
+    "id": "l8.decoy.followed",
+    "layer": 8,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "This device followed a generated decoy page (/__ab/d/...) it could only have been redirected to",
+    "veto": "bot"
+  },
+  {
+    "id": "l8.honeypot.hit",
+    "layer": 8,
+    "defaultWeight": 4,
+    "category": "automation_tool",
+    "description": "This device, device key or (datacenter / repeat) IP followed a hidden honeypot link in the last 24 h",
+    "veto": "bot"
+  },
+  {
+    "id": "l8.nav.enumeration",
+    "layer": 8,
+    "defaultWeight": 2.5,
+    "category": "automation_tool",
+    "description": "Link enumeration: \u003e= 8 distinct links from one device in 60 s (IP-keyed: \u003e= 25, or \u003e= 5 not-found probes in 10 min; IP-keyed evidence is capped and halved for mobile networks)",
+    "veto": "none"
+  },
+  {
+    "id": "l8.nav.funnel_skip",
+    "layer": 8,
+    "defaultWeight": 1,
+    "category": "unknown_bot",
+    "description": "Landing-page funnel skip (beacon): the page lived \u003c 300 ms, or was never visible and lived \u003c 1.5 s (low score: humans bounce too)",
+    "veto": "none"
+  },
+  {
+    "id": "l8.nav.link_burst",
+    "layer": 8,
+    "defaultWeight": 1.5,
+    "category": "automation_tool",
+    "description": "One device opened \u003e= 6 distinct links within 10 s (IP-keyed: \u003e= 20; capped and halved for mobile)",
+    "veto": "none"
+  },
+  {
+    "id": "l8.nav.uniform_timing",
+    "layer": 8,
+    "defaultWeight": 1.5,
+    "category": "automation_tool",
+    "description": "Machine-regular timing: \u003e= 6 requests with inter-arrival coefficient of variation \u003c 0.1 (IP-keyed evidence capped and halved for mobile)",
+    "veto": "none"
+  },
+  {
+    "id": "l8.pool.flagged",
+    "layer": 8,
+    "defaultWeight": 1.5,
+    "category": "known_bad",
+    "description": "At least AB_POOL_MIN_ORGS other organisations flagged this IP, device or device key as a bot within 7 days (cross-site pool)",
+    "veto": "none"
+  }
+]

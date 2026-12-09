@@ -1,0 +1,3276 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T15:55:29.422Z",
+    "runId": "c43d71",
+    "n": 3,
+    "skipped": [],
+    "notes": [
+      "Headed run (--allow-headed): 48 headed cases, estimated 26 min.",
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 40,
+      "den": 48,
+      "pct": 83.33333333333334
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 30,
+      "pct": 0
+    },
+    "unresolved": 30,
+    "sensorRoundTrip": {
+      "n": 8,
+      "p50": 568,
+      "p95": 1799,
+      "max": 1799
+    },
+    "powSolve": {
+      "n": 30,
+      "p50": 271,
+      "p95": 680,
+      "max": 812,
+      "min": 126
+    },
+    "powChallengePass": {
+      "num": 1,
+      "den": 41,
+      "pct": 2.4390243902439024
+    }
+  },
+  "records": [
+    {
+      "caseId": "tc43d71000",
+      "slug": "tc43d71000",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 525,
+        "decoyGenerated": false
+      },
+      "durationMs": 28666
+    },
+    {
+      "caseId": "tc43d71001",
+      "slug": "tc43d71001",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 549,
+        "decoyGenerated": false
+      },
+      "durationMs": 28604
+    },
+    {
+      "caseId": "tc43d71002",
+      "slug": "tc43d71002",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 357,
+        "decoyGenerated": false
+      },
+      "durationMs": 28605
+    },
+    {
+      "caseId": "tc43d71003",
+      "slug": "tc43d71003",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 269,
+        "decoyGenerated": false
+      },
+      "durationMs": 28608
+    },
+    {
+      "caseId": "tc43d71004",
+      "slug": "tc43d71004",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 186,
+        "decoyGenerated": false
+      },
+      "durationMs": 28604
+    },
+    {
+      "caseId": "tc43d71005",
+      "slug": "tc43d71005",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 387,
+        "decoyGenerated": false
+      },
+      "durationMs": 28556
+    },
+    {
+      "caseId": "tc43d71006",
+      "slug": "tc43d71006",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 202,
+        "decoyGenerated": false
+      },
+      "durationMs": 28554
+    },
+    {
+      "caseId": "tc43d71007",
+      "slug": "tc43d71007",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 166,
+        "decoyGenerated": false
+      },
+      "durationMs": 28610
+    },
+    {
+      "caseId": "tc43d71008",
+      "slug": "tc43d71008",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 271,
+        "decoyGenerated": false
+      },
+      "durationMs": 28565
+    },
+    {
+      "caseId": "tc43d71009",
+      "slug": "tc43d71009",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 210,
+        "decoyGenerated": false
+      },
+      "durationMs": 28564
+    },
+    {
+      "caseId": "tc43d7100a",
+      "slug": "tc43d7100a",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 250,
+        "decoyGenerated": false
+      },
+      "durationMs": 28586
+    },
+    {
+      "caseId": "tc43d7100b",
+      "slug": "tc43d7100b",
+      "profileId": "puppeteer-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 284,
+        "decoyGenerated": false
+      },
+      "durationMs": 28593
+    },
+    {
+      "caseId": "tc43d7100c",
+      "slug": "tc43d7100c",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 530,
+        "decoyGenerated": false
+      },
+      "durationMs": 28555
+    },
+    {
+      "caseId": "tc43d7100d",
+      "slug": "tc43d7100d",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 126,
+        "decoyGenerated": false
+      },
+      "durationMs": 28547
+    },
+    {
+      "caseId": "tc43d7100e",
+      "slug": "tc43d7100e",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 426,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 2738
+    },
+    {
+      "caseId": "tc43d7100f",
+      "slug": "tc43d7100f",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 490,
+        "decoyGenerated": false
+      },
+      "durationMs": 28528
+    },
+    {
+      "caseId": "tc43d7100g",
+      "slug": "tc43d7100g",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 546,
+        "decoyGenerated": false
+      },
+      "durationMs": 28542
+    },
+    {
+      "caseId": "tc43d7100h",
+      "slug": "tc43d7100h",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 254,
+        "decoyGenerated": false
+      },
+      "durationMs": 28525
+    },
+    {
+      "caseId": "tc43d7100i",
+      "slug": "tc43d7100i",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 219,
+        "decoyGenerated": false
+      },
+      "durationMs": 28524
+    },
+    {
+      "caseId": "tc43d7100j",
+      "slug": "tc43d7100j",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 402,
+        "layer": {
+          "phase": "none",
+          "points": {},
+          "sensorLayers": [],
+          "top": []
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 1.8523824963299413,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 2755
+    },
+    {
+      "caseId": "tc43d7100k",
+      "slug": "tc43d7100k",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 812,
+        "decoyGenerated": false
+      },
+      "durationMs": 28516
+    },
+    {
+      "caseId": "tc43d7100l",
+      "slug": "tc43d7100l",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 223,
+        "decoyGenerated": false
+      },
+      "durationMs": 28549
+    },
+    {
+      "caseId": "tc43d7100m",
+      "slug": "tc43d7100m",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 345,
+        "decoyGenerated": false
+      },
+      "durationMs": 28536
+    },
+    {
+      "caseId": "tc43d7100n",
+      "slug": "tc43d7100n",
+      "profileId": "playwright-stealth-headed-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW (escalation floor); M2: passed strict/balanced 0/9",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 7.109430408428717,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 671,
+        "decoyGenerated": false
+      },
+      "durationMs": 28542
+    },
+    {
+      "caseId": "tc43d7100o",
+      "slug": "tc43d7100o",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 246,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10124
+    },
+    {
+      "caseId": "tc43d7100p",
+      "slug": "tc43d7100p",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 680,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10030
+    },
+    {
+      "caseId": "tc43d7100q",
+      "slug": "tc43d7100q",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 674,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10043
+    },
+    {
+      "caseId": "tc43d7100r",
+      "slug": "tc43d7100r",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 145,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10207
+    },
+    {
+      "caseId": "tc43d7100s",
+      "slug": "tc43d7100s",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 279,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10070
+    },
+    {
+      "caseId": "tc43d7100t",
+      "slug": "tc43d7100t",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 568,
+        "layer": {
+          "phase": "none",
+          "decisive": "L3",
+          "points": {
+            "L3": 0.96
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.697614567828355,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1423
+    },
+    {
+      "caseId": "tc43d7100u",
+      "slug": "tc43d7100u",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 214,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10618
+    },
+    {
+      "caseId": "tc43d7100v",
+      "slug": "tc43d7100v",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 183,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10116
+    },
+    {
+      "caseId": "tc43d7100w",
+      "slug": "tc43d7100w",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 635,
+        "layer": {
+          "phase": "none",
+          "decisive": "L3",
+          "points": {
+            "L3": 0.96
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.697614567828355,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1333
+    },
+    {
+      "caseId": "tc43d7100x",
+      "slug": "tc43d7100x",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L3",
+          "points": {
+            "L3": 2.36
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 16.658861357545966,
+        "category": "headless",
+        "signals": [
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 286,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 10610
+    },
+    {
+      "caseId": "tc43d7100y",
+      "slug": "tc43d7100y",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 473,
+        "layer": {
+          "phase": "none",
+          "decisive": "L3",
+          "points": {
+            "L3": 0.96
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.697614567828355,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 1254
+    },
+    {
+      "caseId": "tc43d7100z",
+      "slug": "tc43d7100z",
+      "profileId": "antidetect-noise-m3",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "antidetect",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L4 canvas noise + L3 native tamper -> PoW; M2: passed (1/5, 0/5)",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 713,
+        "layer": {
+          "phase": "none",
+          "decisive": "L3",
+          "points": {
+            "L3": 0.96
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 4.697614567828355,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l3.tamper.native",
+            "points": 0.96,
+            "detail": "Non-native functions: HTMLCanvasElement.toDataURL,CanvasRenderingContext2D.getImageData,AudioBuffer.getChannelData"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2331
+    },
+    {
+      "caseId": "tc43d71010",
+      "slug": "tc43d71010",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4105
+    },
+    {
+      "caseId": "tc43d71011",
+      "slug": "tc43d71011",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1799,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l6.pointer.uncoalesced"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 21.92572520878717,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l7.puzzle.solved",
+            "points": -0.9,
+            "detail": "puzzle solved"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3671
+    },
+    {
+      "caseId": "tc43d71012",
+      "slug": "tc43d71012",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1507,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8
+          },
+          "sensorLayers": [],
+          "top": [
+            "l2.headers.order_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 10.247703344409736,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 2997
+    },
+    {
+      "caseId": "tc43d71013",
+      "slug": "tc43d71013",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4509
+    },
+    {
+      "caseId": "tc43d71014",
+      "slug": "tc43d71014",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4123
+    },
+    {
+      "caseId": "tc43d71015",
+      "slug": "tc43d71015",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-strict-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3153
+    },
+    {
+      "caseId": "tc43d71016",
+      "slug": "tc43d71016",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3604
+    },
+    {
+      "caseId": "tc43d71017",
+      "slug": "tc43d71017",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3560
+    },
+    {
+      "caseId": "tc43d71018",
+      "slug": "tc43d71018",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4173
+    },
+    {
+      "caseId": "tc43d71019",
+      "slug": "tc43d71019",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3219
+    },
+    {
+      "caseId": "tc43d7101a",
+      "slug": "tc43d7101a",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 3349
+    },
+    {
+      "caseId": "tc43d7101b",
+      "slug": "tc43d7101b",
+      "profileId": "mouse-bezier-headed",
+      "scenarioId": "m3-balanced-interactive",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "behavior_synthetic",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 cdp -> PoW; L6 uncoalesced; real compositor timing",
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L7",
+          "points": {
+            "L7": 2.25,
+            "L2": 1.8,
+            "L3": 1.4,
+            "L6": 0.4
+          },
+          "sensorLayers": [
+            "L3",
+            "L6",
+            "L7"
+          ],
+          "top": [
+            "l7.puzzle.failed",
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 86.76111264579346,
+        "category": "automation_tool",
+        "signals": [
+          {
+            "id": "l7.puzzle.failed",
+            "points": 2.25,
+            "detail": "puzzle failed"
+          },
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l6.pointer.uncoalesced",
+            "points": 0.4,
+            "detail": "no coalesced pointer samples"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "decoyGenerated": false
+      },
+      "status": 200,
+      "durationMs": 4613
+    }
+  ]
+}

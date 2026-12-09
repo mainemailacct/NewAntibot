@@ -1,0 +1,27 @@
+# prod-like values used by CI and docs (fake secrets, never deploy them).
+config:
+  publicBaseUrl: https://antibot.example.com
+  defaultHosts: antibot.example.com
+  allowedOrigins: https://dashboard.example.com
+  acmeEnabled: "1"
+  acmeAgree: "1"
+  acmeEmail: ops@example.com
+secrets:
+  ipHashKey: ci-only-ip-hash-key-0123456789abcdef0123
+  tokenKey: ci-only-token-key-fedcba98765432100123
+  sessionSecret: ci-only-session-secret-0123456789abcdef
+  acmeStorageKey: ci-only-acme-storage-key-0123456789ab
+  poolKey: ci-only-pool-key-0123456789abcdef0123
+  captchaKey: ci-only-captcha-key-0123456789abcdef0123
+externalServices:
+  postgres: { url: "postgres://antibot:pw@pg.example.internal:5432/antibot?sslmode=require" }
+  redis: { url: "rediss://:pw@redis.example.internal:6379/0" }
+  nats: { url: "nats://nats.example.internal:4222" }
+  clickhouse: { url: "http://clickhouse.example.internal:8123", password: pw }
+edge:
+  tls: { existingSecret: antibot-edge-tls }
+  service:
+    annotations: { service.beta.kubernetes.io/example: "true" }
+observability:
+  otel: { endpoint: "http://otel-collector.observability:4318" }
+networkPolicy: { enabled: true }

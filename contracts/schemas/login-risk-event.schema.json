@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibot.dev/schemas/login-risk-event.schema.json",
+  "title": "LoginRiskEvent",
+  "description": "Published on NATS ab.events.login.v1 (architecture 16.7). No raw username, IP or password: user_hash is HMAC'd per org.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "ts",
+    "org_id",
+    "request_id",
+    "outcome",
+    "risk",
+    "action"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "org_id": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "user_hash": {
+      "type": "string"
+    },
+    "ip_hash": {
+      "type": "string"
+    },
+    "device_id": {
+      "type": "string"
+    },
+    "ua_hash": {
+      "type": "string"
+    },
+    "outcome": {
+      "enum": [
+        "attempt",
+        "success",
+        "failure"
+      ]
+    },
+    "pw_fp_hash": {
+      "type": "string"
+    },
+    "risk": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "action": {
+      "enum": [
+        "allow",
+        "challenge",
+        "block"
+      ]
+    }
+  }
+}

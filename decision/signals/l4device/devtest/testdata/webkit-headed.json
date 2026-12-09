@@ -1,0 +1,76 @@
+{
+  "l4": {
+    "hw": {
+      "cores": 8,
+      "touch": 0,
+      "platform": "Win32",
+      "battery": false
+    },
+    "screen": {
+      "w": 1280,
+      "h": 720,
+      "aw": 1280,
+      "ah": 720,
+      "dpr": 1,
+      "cd": 24,
+      "iw": 1280,
+      "ih": 720,
+      "ow": 1296,
+      "oh": 816
+    },
+    "mq": {
+      "dark": false,
+      "pointer": "fine",
+      "hover": true,
+      "gamut": "srgb",
+      "reduced": false
+    }
+  },
+  "l3": {
+    "headless": {
+      "outerZero": false,
+      "chromeObj": false,
+      "plugins": 5,
+      "mimeTypes": 2,
+      "hasFocus": true,
+      "visibility": "visible",
+      "permNotif": "default",
+      "permQuery": "prompt"
+    },
+    "webdriver": true,
+    "webcrypto": true,
+    "autoGlobals": [],
+    "cdp": true,
+    "nativeTamper": [],
+    "wasm": {
+      "ok": true,
+      "t": 238,
+      "fpDrift": false
+    }
+  },
+  "l5": {
+    "rtt": [
+      195,
+      1
+    ],
+    "tzOffset": -60,
+    "lang": "en-US",
+    "langs": [
+      "en-US"
+    ],
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "tz": "Africa/Lagos"
+  },
+  "v": 1,
+  "build": "11264a1d0708",
+  "dur": 258,
+  "err": [
+    "audio:error",
+    "wasm:timeout",
+    "rtt:timeout",
+    "webgl:skipped",
+    "canvas:skipped",
+    "fonts:skipped",
+    "iframe:skipped"
+  ]
+}

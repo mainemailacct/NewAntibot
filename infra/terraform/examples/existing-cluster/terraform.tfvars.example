@@ -1,0 +1,7 @@
+postgres_url         = "postgres://antibot:CHANGE-ME@postgres.example.internal:5432/antibot?sslmode=require"
+redis_url            = "rediss://:CHANGE-ME@redis.example.internal:6379/0"
+nats_url             = "nats://nats.example.internal:4222"
+clickhouse_url       = "http://clickhouse.example.internal:8123"
+clickhouse_password  = "CHANGE-ME"
+edge_tls_secret_name = "antibot-edge-tls"
+image_tag            = "0.1.0"

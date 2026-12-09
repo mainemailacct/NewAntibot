@@ -1,0 +1,43 @@
+# Example alert rules (thresholds are starting points; tune per deployment).
+groups:
+  - name: antibot
+    rules:
+      - alert: EdgeDecisionP99High
+        expr: histogram_quantile(0.99, sum by (le) (rate(ab_edge_decision_seconds_bucket[5m]))) > 0.05
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "Edge Decide() p99 above 50 ms for 5 minutes" }
+      - alert: EdgeCollectorErrorRate
+        expr: sum(rate(ab_edge_collector_errors_total[5m])) / clamp_min(sum(rate(ab_edge_collector_seconds_count[5m])), 1e-9) > 0.05
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "More than 5% of collector runs fail or time out (degraded decisions)" }
+      - alert: EdgeEventsDropped
+        expr: increase(ab_events_dropped_total[5m]) > 0
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "Edge is dropping decision events (NATS down or queue full)" }
+      - alert: ApiErrorRate
+        expr: sum(rate(ab_api_request_duration_seconds_count{status="5xx"}[5m])) / clamp_min(sum(rate(ab_api_request_duration_seconds_count[5m])), 1e-9) > 0.02
+        for: 5m
+        labels: { severity: critical }
+        annotations: { summary: "API 5xx rate above 2%" }
+      - alert: IngestLagHigh
+        expr: ab_ingest_lag > 10000
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "Ingest consumer has more than 10k pending messages for 5 minutes" }
+      - alert: IngestDLQGrowth
+        expr: increase(ab_ingest_invalid_total[10m]) > 50
+        labels: { severity: warning }
+        annotations: { summary: "More than 50 events went to the dead-letter subject in 10 minutes" }
+      - alert: IngestInsertErrors
+        expr: increase(ab_ingest_insert_errors_total[5m]) > 0
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "ClickHouse inserts keep failing" }
+      - alert: TargetDown
+        expr: up == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations: { summary: "Scrape target {{ $labels.job }} is down" }

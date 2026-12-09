@@ -1,0 +1,278 @@
+# Project name: override with COMPOSE_PROJECT_NAME (in .env or the shell) to run a second, isolated copy.
+name: ${COMPOSE_PROJECT_NAME:-antibot}
+
+x-infra-env: &infra-env
+  AB_REDIS_URL: redis://redis:6379/0
+  AB_NATS_URL: nats://nats:4222
+  AB_DATABASE_URL: postgres://antibot:antibot@postgres:5432/antibot
+  AB_CLICKHOUSE_URL: http://clickhouse:8123
+  AB_CLICKHOUSE_DB: antibot
+  AB_CLICKHOUSE_USER: antibot
+  AB_CLICKHOUSE_PASSWORD: antibot
+
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: antibot
+      POSTGRES_PASSWORD: antibot
+      POSTGRES_DB: antibot
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_POSTGRES:-5432}:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U antibot -d antibot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "no", "--save", ""]
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_REDIS:-6379}:6379"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  nats:
+    image: nats:2-alpine
+    restart: unless-stopped
+    command: ["-js", "-sd", "/data", "-m", "8222"]
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_NATS:-4222}:4222", "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_NATS_MONITOR:-8222}:8222"]
+    volumes: [natsdata:/data]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8222/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.8
+    restart: unless-stopped
+    environment:
+      CLICKHOUSE_USER: antibot
+      CLICKHOUSE_PASSWORD: antibot
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_CLICKHOUSE_HTTP:-8123}:8123", "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_CLICKHOUSE_NATIVE:-9000}:9000"]
+    volumes:
+      - chdata:/var/lib/clickhouse
+      - ./contracts/clickhouse:/docker-entrypoint-initdb.d:ro
+    ulimits:
+      nofile: { soft: 262144, hard: 262144 }
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8123/ping || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  # ---------------------------------------------------------------- app services
+  # Service URLs come from the environment below (service names, not localhost);
+  # `env_file: .env` supplies keys/secrets and everything not overridden here.
+  edge:
+    build: { context: ., dockerfile: edge/Dockerfile }
+    image: ${COMPOSE_PROJECT_NAME:-antibot}-edge:dev
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      <<: *infra-env
+      # DEV-ONLY settings, driven by .env (see the warning in .env.example): never ship AB_DEV_TRUST_TEST_HEADERS=1 / AB_ENV=dev to the internet
+      AB_ENV: ${AB_ENV:-dev}
+      AB_DEV_DEBUG: ${AB_DEV_DEBUG:-1}
+      AB_DEV_TRUST_TEST_HEADERS: ${AB_DEV_TRUST_TEST_HEADERS:-1}
+      AB_TCP_FP_ENABLED: "0"
+      AB_DATA_DIR: /data
+      # AB_EDGE_CERT=edge-lan serves data/certs/edge-lan.pem (SAN includes the LAN IP, see scripts/dev-certs.sh --lan)
+      AB_EDGE_TLS_CERT: /data/certs/${AB_EDGE_CERT:-edge}.pem
+      AB_EDGE_TLS_KEY: /data/certs/${AB_EDGE_CERT:-edge}-key.pem
+      AB_EDGE_HTTPS_ADDR: ":8443"
+      AB_EDGE_HTTP_ADDR: ":8088"
+      AB_EDGE_METRICS_ADDR: ":9100"
+      AB_FP_HASH_KEY: ${AB_FP_HASH_KEY:-}
+      # dev/experiments: AB_EDGE_SENSOR_DIR=/data/<dir> serves a bundle placed under ./data instead of the image's own
+      AB_SENSOR_DIR: ${AB_EDGE_SENSOR_DIR:-/app/sensor}
+      AB_EDGE_STUN_ADDR: ${AB_EDGE_STUN_ADDR-:3478}
+      AB_HOST_PORT_EDGE_STUN: ${AB_HOST_PORT_EDGE_STUN:-3478}
+      AB_RTT_ENABLED: ${AB_RTT_ENABLED:-0}
+      # Milestone 4 (T-050): HTTP/3 on the HTTPS port over UDP; Alt-Svc advertises the published host port.
+      AB_HTTP3_ENABLED: ${AB_HTTP3_ENABLED:-1}
+      AB_HTTP3_ALT_PORT: ${AB_HOST_PORT_EDGE_HTTPS:-8443}
+      # Milestone 3 (T-036): generated decoys, Private Access Tokens, ML model directory (volume `models`, written by the API).
+      # AB_ESCALATE_ON, AB_BOTAUTH_* and AB_POW_* come from .env (env_file); AB_ESCALATE_ON unset keeps the mode default.
+      AB_DECOY_GENERATED: ${AB_DECOY_GENERATED:-1}
+      # Opt-in cloaking: verified crawlers / link-preview bots get a fixed page (404 or AB_CLOAK_HTML) instead of the destination.
+      AB_CLOAK_VERIFIED_AGENTS: ${AB_CLOAK_VERIFIED_AGENTS:-0}
+      AB_CLOAK_HTML: ${AB_CLOAK_HTML:-}
+      AB_CLOAK_HTML_FILE: ${AB_CLOAK_HTML_FILE:-}
+      AB_PAT_ISSUERS: ${AB_PAT_ISSUERS:-}
+      AB_MODEL_DIR: /app/models
+      # Milestone 4 (T-051): on-demand TLS for verified custom domains (off by default; needs ports 80/443 reaching 8088/8443).
+      AB_ACME_ENABLED: ${AB_ACME_ENABLED:-0}
+      AB_ACME_CA: ${AB_ACME_CA:-}
+      AB_ACME_EMAIL: ${AB_ACME_EMAIL:-}
+      AB_ACME_AGREE: ${AB_ACME_AGREE:-0}
+      AB_ACME_STORAGE_KEY: ${AB_ACME_STORAGE_KEY:-}
+      AB_ACME_RATE_PER_MIN: ${AB_ACME_RATE_PER_MIN:-10}
+      AB_ACME_HTTPS_PORT: ${AB_HOST_PORT_EDGE_HTTPS:-8443}
+      # Milestone 4 (T-053): OpenTelemetry tracing is off unless OTEL_EXPORTER_OTLP_ENDPOINT is set (e.g. http://otel-collector:4318 with `--profile observability`).
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_SERVICE_NAME: antibot-edge
+      OTEL_TRACES_SAMPLER: ${OTEL_TRACES_SAMPLER:-parentbased_traceidratio}
+      OTEL_TRACES_SAMPLER_ARG: ${OTEL_TRACES_SAMPLER_ARG:-0.01}
+    ports:
+      # visitor traffic: AB_PUBLIC_BIND (0.0.0.0 by default); metrics stay private
+      - "${AB_PUBLIC_BIND:-0.0.0.0}:${AB_HOST_PORT_EDGE_HTTPS:-8443}:8443"
+      - "${AB_PUBLIC_BIND:-0.0.0.0}:${AB_HOST_PORT_EDGE_HTTPS:-8443}:8443/udp"
+      - "${AB_PUBLIC_BIND:-0.0.0.0}:${AB_HOST_PORT_EDGE_HTTP:-8088}:8088"
+      - "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_EDGE_METRICS:-9100}:9100"
+      - "${AB_PUBLIC_BIND:-0.0.0.0}:${AB_HOST_PORT_EDGE_STUN:-3478}:3478/udp"
+    volumes: ["./data:/data:ro", "models:/app/models:ro"]
+    depends_on:
+      redis: { condition: service_healthy }
+      nats: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "/edge", "-healthcheck"]
+      interval: 10s
+      timeout: 3s
+      start_period: 5s
+      retries: 5
+
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    image: ${COMPOSE_PROJECT_NAME:-antibot}-api:dev
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      <<: *infra-env
+      AB_ENV: ${AB_ENV:-dev}
+      AB_AUTH_STUB: ${AB_AUTH_STUB:-0}
+      AB_API_PORT: "4000"
+      AB_DATA_DIR: /data
+      AB_API_URL: http://api:4000
+      AB_API_METRICS_ADDR: ":9465"   # private Prometheus listener (not published to the host)
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_SERVICE_NAME: antibot-api
+      OTEL_TRACES_SAMPLER: ${OTEL_TRACES_SAMPLER:-parentbased_traceidratio}
+      OTEL_TRACES_SAMPLER_ARG: ${OTEL_TRACES_SAMPLER_ARG:-0.01}
+      # ML model registry (T-041 wiring): the API lists/activates the models the edge loads, from the same `models` volume (read-only here).
+      AB_MODEL_DIR: /app/models
+    volumes: ["models:/app/models:ro"]
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_API:-4000}:4000"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      nats: { condition: service_healthy }
+      clickhouse: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/v1/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      start_period: 20s
+      retries: 6
+
+  ingest:
+    image: ${COMPOSE_PROJECT_NAME:-antibot}-api:dev
+    restart: unless-stopped
+    command: ["ingest"]
+    env_file: .env
+    environment:
+      <<: *infra-env
+      AB_ENV: ${AB_ENV:-dev}
+      AB_DATA_DIR: /data
+      AB_INGEST_METRICS_ADDR: ":9464"
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_SERVICE_NAME: antibot-ingest
+      OTEL_TRACES_SAMPLER: ${OTEL_TRACES_SAMPLER:-parentbased_traceidratio}
+      OTEL_TRACES_SAMPLER_ARG: ${OTEL_TRACES_SAMPLER_ARG:-0.01}
+    depends_on:
+      api: { condition: service_healthy }
+      nats: { condition: service_healthy }
+      clickhouse: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:9464/metrics').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      start_period: 15s
+      retries: 6
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: dashboard/Dockerfile
+    image: ${COMPOSE_PROJECT_NAME:-antibot}-dashboard:dev
+    restart: unless-stopped
+    environment:
+      AB_API_URL: http://api:4000     # runtime /api proxy target (read per request)
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_DASHBOARD:-3000}:3000"]
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/login"]
+      interval: 15s
+      timeout: 5s
+      start_period: 15s
+      retries: 5
+
+  # ---------------------------------------------------------------- observability (T-053): docker compose --profile observability up -d
+  # Set OTEL_EXPORTER_OTLP_ENDPOINT=http://otel-collector:4318 (and OTEL_TRACES_SAMPLER_ARG=1.0 for dev) in .env to send traces; metrics are scraped regardless.
+  otel-collector:
+    profiles: ["observability"]
+    image: otel/opentelemetry-collector:0.116.1
+    command: ["--config=/etc/otel/collector.yaml"]
+    restart: unless-stopped
+    volumes: ["./infra/otel/collector.yaml:/etc/otel/collector.yaml:ro"]
+    ports:
+      - "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_OTLP_HTTP:-4318}:4318"
+      - "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_OTLP_GRPC:-4317}:4317"
+    depends_on: [tempo]
+
+  tempo:
+    profiles: ["observability"]
+    image: grafana/tempo:2.6.1
+    command: ["-config.file=/etc/tempo/tempo.yaml"]
+    restart: unless-stopped
+    volumes: ["./infra/otel/tempo.yaml:/etc/tempo/tempo.yaml:ro", "tempodata:/var/tempo"]
+    user: "0"
+
+  prometheus:
+    profiles: ["observability"]
+    image: prom/prometheus:v2.55.1
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=2d", "--web.enable-lifecycle"]
+    restart: unless-stopped
+    volumes:
+      - ./infra/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/prometheus/rules.yml:/etc/prometheus/rules.yml:ro
+      - promdata:/prometheus
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_PROMETHEUS:-9090}:9090"]
+
+  grafana:
+    profiles: ["observability"]
+    image: grafana/grafana:11.3.1
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${AB_GRAFANA_ADMIN_PASSWORD:-admin}   # DEV ONLY: bound to loopback; change before exposing
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_INSTALL_PLUGINS: grafana-clickhouse-datasource
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/edge-overview.json
+    volumes:
+      - ./infra/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafanadata:/var/lib/grafana
+    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_GRAFANA:-3001}:3000"]
+    depends_on: [prometheus, tempo]
+
+volumes:
+  pgdata:
+  redisdata:
+  natsdata:
+  chdata:
+  # ML models: AB_MODEL_DIR/<version>/model.json ... (read-only in the edge, written by whoever activates models)
+  models:
+  tempodata:
+  promdata:
+  grafanadata:

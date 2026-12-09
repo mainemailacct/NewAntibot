@@ -1,0 +1,11 @@
+apiVersion: v2
+name: antibot
+description: ANTIBOT bot-protection and redirect-link platform (edge, API, ingest worker, dashboard).
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+kubeVersion: ">=1.26.0-0"
+keywords: [antibot, bot-protection, redirect]
+home: https://github.com/YOUR-ORG/antibot
+sources:
+  - https://github.com/YOUR-ORG/antibot

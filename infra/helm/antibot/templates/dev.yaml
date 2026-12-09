@@ -1,0 +1,124 @@
+{{- /* dev.enabled: single-replica databases for smoke tests only (no replication, no backups, dev-only credentials). */ -}}
+{{- if .Values.dev.enabled -}}
+{{- $full := include "antibot.fullname" . -}}
+{{- $dev := .Values.dev -}}
+{{- $svcs := dict
+  "postgres" (dict "image" $dev.images.postgres "path" "/var/lib/postgresql/data")
+  "redis" (dict "image" $dev.images.redis "path" "/data")
+  "nats" (dict "image" $dev.images.nats "path" "/data")
+  "clickhouse" (dict "image" $dev.images.clickhouse "path" "/var/lib/clickhouse") -}}
+{{- range $name := (list "postgres" "redis" "nats" "clickhouse") }}
+{{- $s := get $svcs $name }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $full }}-{{ $name }}
+  labels:
+    {{- include "antibot.labels" $ | nindent 4 }}
+    app.kubernetes.io/component: dev-{{ $name }}
+spec:
+  type: ClusterIP
+  selector:
+    {{- include "antibot.selector" (dict "root" $ "component" (printf "dev-%s" $name)) | nindent 4 }}
+  ports:
+    {{- if eq $name "postgres" }}
+    - { name: pg, port: 5432, targetPort: pg }
+    {{- else if eq $name "redis" }}
+    - { name: redis, port: 6379, targetPort: redis }
+    {{- else if eq $name "nats" }}
+    - { name: client, port: 4222, targetPort: client }
+    - { name: monitor, port: 8222, targetPort: monitor }
+    {{- else }}
+    - { name: http, port: 8123, targetPort: http }
+    - { name: native, port: 9000, targetPort: native }
+    {{- end }}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: {{ $full }}-{{ $name }}
+  labels:
+    {{- include "antibot.labels" $ | nindent 4 }}
+    app.kubernetes.io/component: dev-{{ $name }}
+spec:
+  serviceName: {{ $full }}-{{ $name }}
+  replicas: 1
+  selector:
+    matchLabels:
+      {{- include "antibot.selector" (dict "root" $ "component" (printf "dev-%s" $name)) | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "antibot.selector" (dict "root" $ "component" (printf "dev-%s" $name)) | nindent 8 }}
+    spec:
+      automountServiceAccountToken: false
+      {{- include "antibot.pullSecrets" $ | nindent 6 }}
+      containers:
+        - name: {{ $name }}
+          image: {{ $s.image | quote }}
+          imagePullPolicy: {{ $.Values.image.pullPolicy }}
+          {{- if eq $name "postgres" }}
+          env:
+            - { name: POSTGRES_USER, value: antibot }
+            - { name: POSTGRES_PASSWORD, value: antibot }
+            - { name: POSTGRES_DB, value: antibot }
+            - { name: PGDATA, value: /var/lib/postgresql/data/pgdata }
+          ports:
+            - { name: pg, containerPort: 5432 }
+          readinessProbe:
+            exec: { command: ["pg_isready", "-U", "antibot", "-d", "antibot"] }
+            periodSeconds: 5
+          {{- else if eq $name "redis" }}
+          args: ["redis-server", "--appendonly", "no", "--save", ""]
+          ports:
+            - { name: redis, containerPort: 6379 }
+          readinessProbe:
+            exec: { command: ["redis-cli", "ping"] }
+            periodSeconds: 5
+          {{- else if eq $name "nats" }}
+          args: ["-js", "-sd", "/data", "-m", "8222"]
+          ports:
+            - { name: client, containerPort: 4222 }
+            - { name: monitor, containerPort: 8222 }
+          readinessProbe:
+            httpGet: { path: /healthz, port: monitor }
+            periodSeconds: 5
+          {{- else }}
+          env:
+            - { name: CLICKHOUSE_USER, value: antibot }
+            - { name: CLICKHOUSE_PASSWORD, value: antibot }
+            - { name: CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT, value: "1" }
+          ports:
+            - { name: http, containerPort: 8123 }
+            - { name: native, containerPort: 9000 }
+          readinessProbe:
+            httpGet: { path: /ping, port: http }
+            periodSeconds: 5
+          {{- end }}
+          {{- with $dev.resources }}
+          resources:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          volumeMounts:
+            - { name: data, mountPath: {{ $s.path }} }
+      {{- if not $dev.persistence.enabled }}
+      volumes:
+        - name: data
+          emptyDir: {}
+      {{- end }}
+  {{- if $dev.persistence.enabled }}
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        {{- with $dev.persistence.storageClassName }}
+        storageClassName: {{ . | quote }}
+        {{- end }}
+        resources:
+          requests:
+            storage: {{ $dev.persistence.size }}
+  {{- end }}
+{{- end }}
+{{- end }}

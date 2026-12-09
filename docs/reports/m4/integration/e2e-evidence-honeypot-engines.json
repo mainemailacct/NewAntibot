@@ -1,0 +1,56 @@
+{
+  "startedAt": "2026-12-03T14:15:50.404Z",
+  "edge": "https://127.0.0.1:48443",
+  "steps": {
+    "setup": {
+      "org": "01a23bd7..."
+    },
+    "honeypot-engines": {
+      "results": {
+        "chromium": {
+          "sensorPage": {
+            "n": 1,
+            "invisible": true,
+            "tabbed": 0,
+            "inA11yTree": false
+          },
+          "otherPage": {
+            "url": "/decoy/e2e-hpe-ffde73",
+            "n": 0,
+            "invisible": null
+          }
+        },
+        "firefox": {
+          "sensorPage": {
+            "n": 1,
+            "invisible": true,
+            "tabbed": 0,
+            "inA11yTree": false
+          },
+          "otherPage": {
+            "url": "/decoy/e2e-hpe-ffde73",
+            "n": 0,
+            "invisible": null
+          }
+        },
+        "webkit": {
+          "sensorPage": {
+            "n": 1,
+            "invisible": true,
+            "tabbed": 0,
+            "inA11yTree": false
+          },
+          "otherPage": {
+            "url": "/decoy/e2e-hpe-ffde73",
+            "n": 0,
+            "invisible": null
+          }
+        }
+      },
+      "check: anchors are invisible, untabbable and aria-hidden in chromium, firefox and webkit (sensor page)": {
+        "ok": true
+      }
+    }
+  },
+  "finishedAt": "2026-12-03T14:19:25.047Z"
+}

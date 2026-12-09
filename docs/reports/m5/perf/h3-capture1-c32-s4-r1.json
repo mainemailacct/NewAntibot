@@ -1,0 +1,18 @@
+{
+  "url": "https://localhost:8443/t063b-perf",
+  "conns": 32,
+  "streams": 4,
+  "durationSec": 30,
+  "requests": 72453,
+  "reqPerSec": 2415.1,
+  "latencyMs": {
+    "p50": 48.621,
+    "p90": 84.703,
+    "p99": 129.405,
+    "max": 216.122
+  },
+  "status": {
+    "302": 72453
+  },
+  "errors": {}
+}

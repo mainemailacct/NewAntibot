@@ -1,0 +1,64 @@
+{
+  "slug": "e2e-mwxqtifv",
+  "steps": {
+    "dashboardBefore": "Overview | Traffic quality across all of your links. | 24 h | 7 d | 30 d | Custom | Clicks | 1,970 | 16 verified crawlers · 18 whitelisted | Human verified | 1,609 | 81.7% of clicks | Bots blocked or deceived | 321 | 16.3% of clicks | Challenged | 48 | 24 passed challenge | Human rate | 81.7% | human share of all clicks | Traffic over time | Stacked by classification, per hour | 26 Nov, 05:00 | Human | 0 | Bot | 0 | Challenged | 0 | 25 Nov, 17:00 | 25 No",
+    "edgeNormal": {
+      "reachedDestination": true,
+      "hits": 1
+    },
+    "curl": {
+      "location": "https://example.com/",
+      "debug": "action=DECEIVE; risk=98.1; cat=automation_tool; req=01a2189a-3e0d-759a-9afe-7dd084a94bfe"
+    },
+    "playwrightHeadless": {
+      "finalUrl": "https://example.com/",
+      "reachedDestination": false
+    },
+    "clickhouse": [
+      {
+        "action": "DECEIVE",
+        "category": "automation_tool",
+        "n": "1",
+        "max_risk": 98.1
+      },
+      {
+        "action": "DECEIVE",
+        "category": "headless",
+        "n": "1",
+        "max_risk": 62.8
+      },
+      {
+        "action": "ALLOW",
+        "category": "",
+        "n": "1",
+        "max_risk": 3
+      }
+    ],
+    "liveFeed": {
+      "itemsBefore": 0,
+      "itemsAfter": 3,
+      "texts": [
+        "17:04:51 | Deceived | Headless browser | /e2e-mwxqtifv from unknown country | risk 62.8 | Automation tool user agent",
+        "17:04:51 | Deceived | Automation tool | /e2e-mwxqtifv from unknown country | risk 98.1 | Automation tool user agent",
+        "17:04:44 | Allowed | — | /e2e-mwxqtifv from unknown country | risk 3.0 | TLS matches a real browser"
+      ]
+    },
+    "dashboardAfter": "Overview | Traffic quality across all of your links. | 24 h | 7 d | 30 d | Custom | Clicks | 1,973 | 16 verified crawlers · 18 whitelisted | Human verified | 1,610 | 81.6% of clicks | Bots blocked or deceived | 323 | 16.4% of clicks | Challenged | 48 | 24 passed challenge | Human rate | 81.6% | human share of all clicks | Traffic over time | Stacked by classification, per hour | 25 Nov, 17:00 | 25 Nov, 20:00 | 25 Nov, 23:00 | 26 Nov, 02:00 | 26 N",
+    "why": "CONTRIBUTING SIGNALS | Automation tool user agent | l2.ua.automation_tool / HTTP | +4.00 | TLS matches a real browser | l1.tls.browser_match / Network | −0.47 | LAYER TOTALS | L1 Network | −0.47 | L2 HTTP | +4.00 | Total log-odds | +3.52 | Risk | 62.8 / 100 | Action | Deceived | Category | Headless browser | Mode | balanced"
+  },
+  "link": {
+    "id": "01a2189a-05ee-7cae-a4fb-cf5460a69f49",
+    "shortUrl": "https://localhost:8443/e2e-mwxqtifv",
+    "destinationUrl": "http://localhost:7071/e2e-mwxqtifv"
+  },
+  "destinationHits": [
+    {
+      "path": "/e2e-mwxqtifv",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64"
+    },
+    {
+      "path": "/favicon.ico",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64"
+    }
+  ]
+}

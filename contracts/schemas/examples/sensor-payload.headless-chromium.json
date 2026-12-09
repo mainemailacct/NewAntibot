@@ -1,0 +1,27 @@
+{
+  "v": 1, "build": "b1a2c3", "dur": 96,
+  "l3": {
+    "webdriver": true, "autoGlobals": ["cdc_adoQpoasnfa76pfcZLmcfl_Array", "__playwright_evaluation_script__"], "cdp": true,
+    "nativeTamper": ["navigator.webdriver", "Permissions.prototype.query"],
+    "headless": { "outerZero": true, "chromeObj": false, "plugins": 0, "mimeTypes": 0, "permNotif": "denied", "permQuery": "prompt", "hasFocus": false, "visibility": "hidden" },
+    "iframe": { "match": false, "diff": ["navigator.hardwareConcurrency", "webgl.renderer"] },
+    "wasm": { "ok": true, "t": 2.2, "fpDrift": true },
+    "webcrypto": true
+  },
+  "l4": {
+    "canvas": { "h": "0000a1b2c3d4e5f6", "noise": false },
+    "webgl": { "vendor": "Google Inc. (Google)", "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)", "h": "44aa55bb66cc77dd", "ext": 22 },
+    "audio": { "h": "0123456789abcdef" },
+    "fonts": { "h": "fedcba9876543210", "n": 2, "found": ["DejaVu Sans", "Liberation Sans"] },
+    "hw": { "cores": 2, "mem": 8, "touch": 0, "platform": "Linux x86_64", "battery": false, "media": { "audioin": 0, "videoin": 0, "audioout": 0 } },
+    "screen": { "w": 800, "h": 600, "aw": 800, "ah": 600, "dpr": 1, "cd": 24, "iw": 800, "ih": 600, "ow": 0, "oh": 0 },
+    "mq": { "dark": false, "pointer": "fine", "hover": true, "gamut": "srgb", "reduced": false },
+    "webrtc": { "done": true, "publicIps": [], "hasLocal": false }
+  },
+  "l5": {
+    "tz": "UTC", "tzOffset": 0, "lang": "en-US", "langs": ["en-US"],
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36",
+    "uaData": { "brands": [{ "brand": "HeadlessChrome", "version": "131" }, { "brand": "Chromium", "version": "131" }], "mobile": false, "platform": "Linux" },
+    "rtt": [0.4, 0.3, 0.3]
+  }
+}

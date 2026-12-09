@@ -1,0 +1,107 @@
+{
+  "description": "ipHash = hex(HMAC-SHA256(key, canonical IP))[:32]; canonical = Go netip.Addr.String() after Unmap(). Generated from the Go implementation.",
+  "vectors": [
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "1.2.3.4",
+      "canonical": "1.2.3.4",
+      "expected": "37957bf3207ca9bd9c237df1b0dc09a4"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "192.168.0.1",
+      "canonical": "192.168.0.1",
+      "expected": "34327826899d1ee9a35d0d13ed93ab47"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "8.8.8.8",
+      "canonical": "8.8.8.8",
+      "expected": "d3b71cd01efecd6c0125c4f80fd32cfc"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "255.255.255.255",
+      "canonical": "255.255.255.255",
+      "expected": "f71edbd70373dfa06a9eafdc00fa0a7b"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "2001:db8::1",
+      "canonical": "2001:db8::1",
+      "expected": "774bcd4cf790cf4a208dc4a299a8c223"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "2001:0db8:0000:0000:0000:0000:0000:0001",
+      "canonical": "2001:db8::1",
+      "expected": "774bcd4cf790cf4a208dc4a299a8c223"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "2001:DB8::ABCD",
+      "canonical": "2001:db8::abcd",
+      "expected": "6090c7b29d01cfec53d7ab0448b85497"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "::1",
+      "canonical": "::1",
+      "expected": "200c65132a8032ef858fa697b0d8ae8c"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "::",
+      "canonical": "::",
+      "expected": "8881f7fbdf7f6fcea3111a4859563373"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "fe80::1:0:0:1",
+      "canonical": "fe80::1:0:0:1",
+      "expected": "cb9736ac775772c2fabd298f2d14b52e"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "2001:db8:0:0:1:0:0:1",
+      "canonical": "2001:db8::1:0:0:1",
+      "expected": "b7624113b71c2354104ec898b4e38e1b"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "2001:db8:0:1:1:1:1:1",
+      "canonical": "2001:db8:0:1:1:1:1:1",
+      "expected": "4c337a1dbaa3784f2cd34f6579cc82cf"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "::ffff:1.2.3.4",
+      "canonical": "1.2.3.4",
+      "expected": "37957bf3207ca9bd9c237df1b0dc09a4"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "::ffff:0102:0304",
+      "canonical": "1.2.3.4",
+      "expected": "37957bf3207ca9bd9c237df1b0dc09a4"
+    },
+    {
+      "key": "dev-only-ip-hash-key-0123456789abcdef",
+      "input": "0:0:0:0:0:ffff:8.8.8.8",
+      "canonical": "8.8.8.8",
+      "expected": "d3b71cd01efecd6c0125c4f80fd32cfc"
+    },
+    {
+      "key": "another-key",
+      "input": "1.2.3.4",
+      "canonical": "1.2.3.4",
+      "expected": "698305791663d84a86f0a2b09e47a636"
+    },
+    {
+      "key": "another-key",
+      "input": "2001:db8::1",
+      "canonical": "2001:db8::1",
+      "expected": "e8380284ddfbda9a98d1caea2130db3d"
+    }
+  ]
+}

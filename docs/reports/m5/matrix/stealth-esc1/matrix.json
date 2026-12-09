@@ -1,0 +1,1627 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T12:29:13.433Z",
+    "runId": "923106",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": true,
+    "thresholdMs": 30000,
+    "propagationMs": 520,
+    "timedOut": false,
+    "note": "before: DECEIVE"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 8,
+      "den": 20,
+      "pct": 40
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 6,
+      "pct": 0
+    },
+    "unresolved": 6,
+    "sensorRoundTrip": {
+      "n": 12,
+      "p50": 1060,
+      "p95": 3386,
+      "max": 3386
+    },
+    "powSolve": {
+      "n": 18,
+      "p50": 339,
+      "p95": 2639,
+      "max": 2639,
+      "min": 123
+    },
+    "powChallengePass": {
+      "num": 12,
+      "den": 18,
+      "pct": 66.66666666666666
+    }
+  },
+  "records": [
+    {
+      "caseId": "t923106000",
+      "slug": "t923106000",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L1": 0.8216666666666665,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 69.3528308197921,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.8216666666666665,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3514
+    },
+    {
+      "caseId": "t923106001",
+      "slug": "t923106001",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765,
+            "L1": 0.68
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "ALLOW",
+        "bucket": "DECEIVE",
+        "risk": 66.26218371700826,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.68,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 2795
+    },
+    {
+      "caseId": "t923106002",
+      "slug": "t923106002",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1530,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 405,
+        "decoyGenerated": false
+      },
+      "durationMs": 4231
+    },
+    {
+      "caseId": "t923106003",
+      "slug": "t923106003",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 3386,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 2639,
+        "decoyGenerated": false
+      },
+      "durationMs": 6104
+    },
+    {
+      "caseId": "t923106004",
+      "slug": "t923106004",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1533,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 52.12372149662741,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 465,
+        "decoyGenerated": false
+      },
+      "durationMs": 4286
+    },
+    {
+      "caseId": "t923106005",
+      "slug": "t923106005",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1846,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L1": 0.8358333333333333,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 69.65311049375403,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.8358333333333333,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 1077,
+        "decoyGenerated": false
+      },
+      "durationMs": 4435
+    },
+    {
+      "caseId": "t923106006",
+      "slug": "t923106006",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1449,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765,
+            "L1": 0.6941666666666666
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 66.57815219706444,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6941666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 642,
+        "decoyGenerated": false
+      },
+      "durationMs": 4043
+    },
+    {
+      "caseId": "t923106007",
+      "slug": "t923106007",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 31.647910626368436,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 339,
+        "decoyGenerated": false
+      },
+      "durationMs": 28596
+    },
+    {
+      "caseId": "t923106008",
+      "slug": "t923106008",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1060,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765
+          },
+          "sensorLayers": [
+            "L3",
+            "L4"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 49.87500026041602,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 454,
+        "decoyGenerated": false
+      },
+      "durationMs": 3084
+    },
+    {
+      "caseId": "t923106009",
+      "slug": "t923106009",
+      "profileId": "puppeteer-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1034,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.4,
+            "L4": 0.765,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L4",
+            "L5"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l4.hw.implausible"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 52.12372149662741,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l4.hw.implausible",
+            "points": 0.765,
+            "detail": "implausible hardware profile for the claimed device"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 390,
+        "decoyGenerated": false
+      },
+      "durationMs": 3404
+    },
+    {
+      "caseId": "t92310600a",
+      "slug": "t92310600a",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1128,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 278,
+        "decoyGenerated": false
+      },
+      "durationMs": 3680
+    },
+    {
+      "caseId": "t92310600b",
+      "slug": "t92310600b",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 674,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 273,
+        "decoyGenerated": false
+      },
+      "durationMs": 2749
+    },
+    {
+      "caseId": "t92310600c",
+      "slug": "t92310600c",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 504,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 129,
+        "decoyGenerated": false
+      },
+      "durationMs": 2639
+    },
+    {
+      "caseId": "t92310600d",
+      "slug": "t92310600d",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 756,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 410,
+        "decoyGenerated": false
+      },
+      "durationMs": 2738
+    },
+    {
+      "caseId": "t92310600e",
+      "slug": "t92310600e",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 613,
+        "layer": {
+          "phase": "none",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 41.09595659413349,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 261,
+        "decoyGenerated": false
+      },
+      "durationMs": 2713
+    },
+    {
+      "caseId": "t92310600f",
+      "slug": "t92310600f",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 372,
+        "decoyGenerated": false
+      },
+      "durationMs": 28497
+    },
+    {
+      "caseId": "t92310600g",
+      "slug": "t92310600g",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 178,
+        "decoyGenerated": false
+      },
+      "durationMs": 28489
+    },
+    {
+      "caseId": "t92310600h",
+      "slug": "t92310600h",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 226,
+        "decoyGenerated": false
+      },
+      "durationMs": 28460
+    },
+    {
+      "caseId": "t92310600i",
+      "slug": "t92310600i",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72
+          },
+          "sensorLayers": [
+            "L3"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 38.9360766050778,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 123,
+        "decoyGenerated": false
+      },
+      "durationMs": 28501
+    },
+    {
+      "caseId": "t92310600j",
+      "slug": "t92310600j",
+      "profileId": "playwright-stealth-headless",
+      "scenarioId": "m3-balanced-pow",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "stealth_automation",
+      "group": "automation",
+      "humanScripted": false,
+      "browser": true,
+      "expectedLayer": "L3 sensor (CDP, native tamper, headless artifacts)",
+      "headed": false,
+      "attribution": {
+        "outcome": "stuck_puzzle",
+        "sensorPage": true,
+        "layer": {
+          "phase": "challenge",
+          "decisive": "L2",
+          "points": {
+            "L2": 1.8,
+            "L3": 1.72,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l2.headers.order_mismatch",
+            "l3.auto.cdp",
+            "l3.tamper.native"
+          ]
+        },
+        "endpoint": "puzzle",
+        "action": "ALLOW",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 41.09595659413349,
+        "category": "unknown_bot",
+        "signals": [
+          {
+            "id": "l2.headers.order_mismatch",
+            "points": 1.8,
+            "detail": "header order inconsistent with claimed chromium-desktop"
+          },
+          {
+            "id": "l3.auto.cdp",
+            "points": 1.4,
+            "detail": "DevTools protocol side effect"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l1.asn.residential",
+            "points": -0.48,
+            "detail": "IP belongs to a residential network"
+          },
+          {
+            "id": "l3.tamper.native",
+            "points": 0.32,
+            "detail": "Non-native functions: Navigator.plugins"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": true,
+        "decisionSource": "dev-decisions",
+        "deciding": "challenge",
+        "powPage": true,
+        "puzzlePage": true,
+        "powSolveMs": 158,
+        "decoyGenerated": false
+      },
+      "durationMs": 28516
+    }
+  ]
+}

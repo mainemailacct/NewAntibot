@@ -1,0 +1,26 @@
+{
+  "v": 1, "build": "b1a2c3", "dur": 143, "err": ["webgpu:timeout"],
+  "l3": {
+    "webdriver": false, "autoGlobals": [], "cdp": false, "nativeTamper": [],
+    "headless": { "outerZero": false, "chromeObj": true, "plugins": 5, "mimeTypes": 2, "permNotif": "default", "permQuery": "prompt", "hasFocus": true, "visibility": "visible" },
+    "iframe": { "match": true, "diff": [] },
+    "wasm": { "ok": true, "t": 3.1, "fpDrift": false },
+    "webcrypto": true
+  },
+  "l4": {
+    "canvas": { "h": "9f2c41d07ab35e18", "noise": false },
+    "webgl": { "vendor": "Google Inc. (Intel)", "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)", "h": "3b7e90aa1c24d6f5", "ext": 34 },
+    "audio": { "h": "c41a77e92b08f3d1" },
+    "fonts": { "h": "5d19e8b2c7a04f36", "n": 17, "found": ["Segoe UI", "Calibri", "Consolas", "Arial", "Verdana"] },
+    "hw": { "cores": 8, "mem": 8, "touch": 0, "platform": "Win32", "battery": true, "media": { "audioin": 1, "videoin": 1, "audioout": 2 } },
+    "screen": { "w": 1920, "h": 1080, "aw": 1920, "ah": 1032, "dpr": 1, "cd": 24, "iw": 1440, "ih": 900, "ow": 1456, "oh": 1000 },
+    "mq": { "dark": false, "pointer": "fine", "hover": true, "gamut": "srgb", "reduced": false },
+    "webrtc": { "done": true, "publicIps": ["203.0.113.7"], "hasLocal": true }
+  },
+  "l5": {
+    "tz": "Europe/Zurich", "tzOffset": -60, "lang": "de-CH", "langs": ["de-CH", "de", "en"],
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "uaData": { "brands": [{ "brand": "Chromium", "version": "131" }, { "brand": "Google Chrome", "version": "131" }, { "brand": "Not_A Brand", "version": "24" }], "mobile": false, "platform": "Windows" },
+    "rtt": [21.4, 19.8, 20.3]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "description": "resolveChallengeLadder(mode, challengeType, interactiveEnabled) (architecture 16.1). request = request-phase CHALLENGE with the sensor off/unavailable; sensor = sensor-phase CHALLENGE; challenge = still-ambiguous challenge-phase result. Steps: allow | invisible | pow | puzzle. Permissive never gets interactive. Shared by Go and TS tests.",
+  "cases": [
+    {
+      "mode": "balanced",
+      "challengeType": "none",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "allow",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "none",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "allow",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "invisible",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "invisible",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "permissive",
+      "challengeType": "invisible",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "bogus",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "pow",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "pow",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "permissive",
+      "challengeType": "pow",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "interactive",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "interactive",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "puzzle"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "interactive",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "puzzle"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "interactive",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "permissive",
+      "challengeType": "interactive",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "permissive",
+      "challengeType": "interactive",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "balanced",
+      "challengeType": "captcha",
+      "interactiveEnabled": false,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "strict",
+      "challengeType": "captcha",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "pow",
+        "sensor": "pow",
+        "challenge": "allow"
+      }
+    },
+    {
+      "mode": "permissive",
+      "challengeType": "captcha",
+      "interactiveEnabled": true,
+      "expected": {
+        "request": "invisible",
+        "sensor": "allow",
+        "challenge": "allow"
+      }
+    }
+  ]
+}

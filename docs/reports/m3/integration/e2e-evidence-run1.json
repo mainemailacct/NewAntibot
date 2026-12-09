@@ -1,0 +1,450 @@
+{
+  "startedAt": "2026-12-02T08:25:08.544Z",
+  "edge": "https://127.0.0.1:38443",
+  "steps": {
+    "setup": {
+      "org": "01a2331d..."
+    },
+    "pow": {
+      "first click reached": "dest",
+      "page path sequence": [
+        "/e2e-pow-923ffe",
+        "/__ab/c/p",
+        "/dest/e2e-pow-923ffe"
+      ],
+      "decisions first click": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "sensor",
+          "risk": 10.2,
+          "requestId": "01a235db-95c9-794a-a298-94973315a12b",
+          "variant": 32,
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        },
+        {
+          "phase": "sensor",
+          "action": "CHALLENGE",
+          "outcome": "pow",
+          "risk": 31.6,
+          "requestId": "01a235db-95c9-794a-a298-94973315a12b",
+          "kid": "2pviQs7MWTY-vwlHJqmZHo",
+          "variant": 32,
+          "escalatedBy": "l3.auto.cdp",
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l3.auto.cdp:1.4",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        },
+        {
+          "phase": "challenge",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "risk": 31.6,
+          "requestId": "01a235db-95c9-794a-a298-94973315a12b",
+          "kid": "2pviQs7MWTY-vwlHJqmZHo",
+          "powMs": 1143,
+          "variant": 32,
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l3.auto.cdp:1.4",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        }
+      ],
+      "check: request, sensor and challenge phases share one requestId": {
+        "ok": true
+      },
+      "check: challenge event has pow_ms": {
+        "ok": true,
+        "detail": {
+          "powMs": 1143
+        }
+      },
+      "device key id (kid) on the request's events": [
+        {
+          "phase": "challenge",
+          "kid": "2pviQs7MWTY-vwlHJqmZHo"
+        },
+        {
+          "phase": "sensor",
+          "kid": "2pviQs7MWTY-vwlHJqmZHo"
+        }
+      ],
+      "check: escalation floor named the signal": {
+        "ok": true,
+        "detail": "l3.auto.cdp"
+      },
+      "check: a sensor variant id is recorded": {
+        "ok": true,
+        "detail": 32
+      },
+      "check: destination reached": {
+        "ok": true
+      },
+      "destination URL carries ab_cid": "/dest/e2e-pow-923ffe?ab_cid=MDFhMjM1ZGItOTVjOS03OTRhLWEyOTgtOTQ5NzMzMTVhMTJi.PrdGLc6QWbAYb-mP",
+      "second click": {
+        "reached": "dest",
+        "decisions": [
+          {
+            "phase": "challenge",
+            "action": "ALLOW",
+            "outcome": "destination",
+            "risk": 31.6,
+            "requestId": "01a235db-95c9-794a-a298-94973315a12b",
+            "kid": "2pviQs7MWTY-vwlHJqmZHo",
+            "powMs": 1143,
+            "variant": 32,
+            "signals": [
+              "l2.headers.order_mismatch:1.8",
+              "l3.auto.cdp:1.4",
+              "l1.tls.browser_match:-0.49",
+              "l1.asn.residential:-0.48"
+            ]
+          },
+          {
+            "phase": "request",
+            "action": "ALLOW",
+            "outcome": "destination",
+            "risk": 1.5,
+            "requestId": "01a235db-9fb3-71d3-baba-393b77116e00",
+            "signals": [
+              "l7.token.clearance:-2",
+              "l2.headers.order_mismatch:1.8",
+              "l1.tls.browser_match:-0.49",
+              "l1.asn.residential:-0.48"
+            ]
+          }
+        ]
+      },
+      "check: second click goes straight to the destination via clearance v2": {
+        "ok": false
+      }
+    },
+    "puzzle": {
+      "strict+interactive served the puzzle": false,
+      "decisions": [
+        {
+          "phase": "request",
+          "action": "ALLOW",
+          "outcome": "destination",
+          "risk": 10.2,
+          "requestId": "01a235dc-87db-7777-82c7-306b8b2e9c9a",
+          "signals": [
+            "l2.headers.order_mismatch:1.8",
+            "l1.tls.browser_match:-0.49",
+            "l1.asn.residential:-0.48"
+          ]
+        }
+      ],
+      "check: interactive link serves the puzzle": {
+        "ok": false
+      },
+      "check: permissive link never serves the puzzle": {
+        "ok": true,
+        "detail": {
+          "reached": "dest"
+        }
+      }
+    },
+    "deception": {
+      "bot click": {
+        "status": 302,
+        "location": "/__ab/d/1W-qYcfUdeM~MzBhNjVlMDktZjk0OC00ODI3LWEwNTgtZTFmZjRkZWUxNTg4~bae2109b~KVj9zlSYswF9w5o4"
+      },
+      "check: link without a decoy URL redirects to the generated decoy": {
+        "ok": true
+      },
+      "check: the decoy page is stable per seed": {
+        "ok": false,
+        "detail": {
+          "bytes": 2377
+        }
+      },
+      "another seed answers": 200,
+      "honeypot anchors on the sensor page": 0,
+      "honeypot crawler decisions": [
+        {
+          "phase": "request",
+          "action": "DECEIVE",
+          "outcome": "decoy",
+          "risk": 98.9,
+          "requestId": "01a235de-10ec-733e-bbc5-e9e4fea1f77a",
+          "signals": [
+            "l1.tls.automation_lib:1.98",
+            "l1.tls.ua_mismatch:1.65",
+            "l2.ch.inconsistent:1.37",
+            "l2.headers.order_mismatch:1.16",
+            "l2.secfetch.missing:1.05",
+            "l1.asn.residential:-0.48",
+            "l2.headers.accept_anomaly:0.41",
+            "l1.tls.legacy:0.37"
+          ]
+        },
+        {
+          "phase": "request",
+          "action": "DECEIVE",
+          "outcome": "decoy",
+          "risk": 98.9,
+          "requestId": "01a235de-1310-7571-8e07-62474b63e1e4",
+          "signals": [
+            "l1.tls.automation_lib:1.98",
+            "l1.tls.ua_mismatch:1.65",
+            "l2.ch.inconsistent:1.37",
+            "l2.headers.order_mismatch:1.16",
+            "l2.secfetch.missing:1.05",
+            "l1.asn.residential:-0.48",
+            "l2.headers.accept_anomaly:0.41",
+            "l1.tls.legacy:0.37"
+          ]
+        }
+      ],
+      "check: honeypot hit triggers a honeypot event and the next request is vetoed": {
+        "ok": false,
+        "detail": {
+          "nextStatus": 302,
+          "nextLocation": "http://localhost:37070/decoy/e2e-hp-f4e41b"
+        }
+      },
+      "canary click": {
+        "status": 302,
+        "location": "http://localhost:37070/decoy/e2e-cn-27997a",
+        "decisions": [
+          {
+            "phase": "request",
+            "action": "DECEIVE",
+            "outcome": "decoy",
+            "risk": 100,
+            "requestId": "01a235de-158d-74b9-ae2a-feaf5258d2ad",
+            "signals": [
+              "l8.canary.hit:4",
+              "l1.tls.automation_lib:1.98",
+              "l2.ch.inconsistent:1.69",
+              "l1.tls.ua_mismatch:1.65",
+              "l2.secfetch.missing:1.29",
+              "l2.headers.accept_anomaly:1.02",
+              "l1.tls.legacy:0.37"
+            ]
+          }
+        ]
+      },
+      "check: canary link flags the visitor (l8.canary.hit + flag keys)": {
+        "ok": true,
+        "detail": {
+          "flagKeys": 4
+        }
+      }
+    },
+    "tracking": {
+      "edge http healthz": true,
+      "beacon script": {
+        "status": 200,
+        "bytes": 10253
+      },
+      "landing URL (click id on the destination only)": "/landing/e2e-tr-2b2c60?ab_cid=<cid>",
+      "check: click id appears on the destination URL": {
+        "ok": true
+      },
+      "check: redirect Location carries ab_cid, edge URLs never do": {
+        "ok": false
+      },
+      "behavior events in dev decisions": 0,
+      "ab:cid records": 5,
+      "beacon forged cid": 204,
+      "beacon wrong Origin": 204,
+      "check: forged cid and wrong Origin are rejected": {
+        "ok": false,
+        "detail": {
+          "forged": 204,
+          "wrongOrigin": 204
+        }
+      },
+      "pixel": {
+        "status": 200,
+        "type": "image/gif"
+      },
+      "check: api key created": {
+        "ok": true
+      },
+      "conversions": {
+        "first": 400,
+        "repeat": 400,
+        "forged": 422,
+        "forgedCode": "unknown_click_id"
+      },
+      "check: POST /v1/conversions is idempotent and a forged cid gets 422": {
+        "ok": false
+      },
+      "analytics conversions": {
+        "from": "2026-11-02T08:29:08.669Z",
+        "to": "2026-12-02T08:29:08.669Z",
+        "totals": {
+          "clicks": 6880,
+          "conversions": 0,
+          "value": 0,
+          "botConversions": 0
+        },
+        "byVerdict": [
+          {
+            "verdict": "human",
+            "clicks": 5492,
+            "conversions": 0,
+            "conversionRate": 0,
+            "value": 0
+          },
+          {
+            "verdict": "bot",
+            "clicks": 1204,
+            "conversions": 0,
+            "conversionRate": 0,
+            "value": 0
+          },
+          {
+            "verdict": "unresolved",
+            "clicks": 0,
+            "conversions": 0,
+            "conversionRate": 0,
+            "value": 0
+          }
+        ],
+        "byLink": [
+          {
+            "linkId": "01a2331d-432a-7b72-b65f-a70724fe9365",
+            "clicks": 1726,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "01a2331d-442c-713c-b6c5-b6a4d1625c7f",
+            "clicks": 1734,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "01a2331d-4446-7b41-901e-8d85cc35592c",
+            "clicks": 1651,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "01a2331d-4471-7085-86c2-3b01dedbf083",
+            "clicks": 1750,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "1925ad64-3d7d-4997-b6c7-d78c4c0cbf1a",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "30a65e09-f948-4827-a058-e1ff4dee1588",
+            "clicks": 3,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "69320658-ffb3-4580-b5b1-23482fcbfcc4",
+            "clicks": 1,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "89054c33-31be-429a-ad80-b54b8ebde82b",
+            "clicks": 1,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "93e869c0-bc0e-4ab1-b6b9-a9227e1abfe5",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "94fe7bbb-ca26-47b4-93fd-40acd37a19ed",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "adccd635-bca0-4a32-9c8e-d1834097dae8",
+            "clicks": 1,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "b19c2ddf-d142-491f-a38b-6755b91e61c5",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "ba15b9d9-49bd-403a-99e9-08c968abb628",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "c8db2b63-26eb-4d1d-b3b6-547e4b6d5a7a",
+            "clicks": 1,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          },
+          {
+            "linkId": "d1e4037c-d047-4650-ae2c-484b034ca411",
+            "clicks": 2,
+            "conversions": 0,
+            "value": 0,
+            "botConversions": 0
+          }
+        ],
+        "botConversionList": []
+      }
+    },
+    "honeypot-engines": {
+      "ERROR": "page.evaluate: Execution context was destroyed, most likely because of a navigation\n    at probe (<repo>\\scripts\\m3-e2e.mjs:312:32)\n    at steps.honeypot-engines (<repo>\\scripts\\m3-e2e.mjs:319:30)\n    at async file:///<repo>/scripts/m3-e2e.mjs:445:11"
+    },
+    "botid": {
+      "PAT route answers without a ticket": 404,
+      "check: PAT route is wired (404/401/400 but not 5xx)": {
+        "ok": true,
+        "detail": 404
+      }
+    }
+  },
+  "failed": [
+    "pow: second click goes straight to the destination via clearance v2",
+    "puzzle: interactive link serves the puzzle",
+    "deception: the decoy page is stable per seed",
+    "deception: honeypot hit triggers a honeypot event and the next request is vetoed",
+    "tracking: redirect Location carries ab_cid, edge URLs never do",
+    "tracking: forged cid and wrong Origin are rejected",
+    "tracking: POST /v1/conversions is idempotent and a forged cid gets 422",
+    "honeypot-engines: exception"
+  ],
+  "apiKey": "ab_CWqC...",
+  "finishedAt": "2026-12-02T08:32:02.788Z"
+}

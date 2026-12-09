@@ -1,0 +1,3 @@
+# DigitalOcean geofeed
+104.131.0.0/16,US,US-NY,New York,
+2604:a880::/32,US,US-NY,New York,

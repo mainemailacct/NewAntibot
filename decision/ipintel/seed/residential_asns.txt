@@ -1,0 +1,85 @@
+# Residential / consumer ISP ASNs (best-effort seed; "ASN # name").
+7922 # Comcast
+20115 # Charter / Spectrum
+11426 # Charter
+11427 # Charter
+22773 # Cox
+7018 # AT&T
+209 # CenturyLink / Lumen
+22561 # CenturyLink
+5650 # Frontier
+7029 # Windstream
+701 # Verizon FiOS
+6128 # Altice / Optimum
+19108 # Suddenlink
+30036 # Mediacom
+6079 # RCN
+12083 # WOW
+16591 # Google Fiber
+812 # Rogers
+577 # Bell Canada
+852 # Telus
+6327 # Shaw
+5769 # Videotron
+2856 # BT
+5607 # Sky UK
+5089 # Virgin Media
+13285 # TalkTalk
+3320 # Deutsche Telekom
+6830 # Liberty Global (Unitymedia, UPC, Ziggo CH)
+31334 # Vodafone Kabel Deutschland
+3215 # Orange France
+15557 # SFR
+12322 # Free
+3269 # Telecom Italia
+12874 # Fastweb
+3352 # Telefonica Spain
+12357 # Vodafone Spain (ONO)
+1136 # KPN
+9143 # Ziggo
+5432 # Proximus
+6848 # Telenet
+3303 # Swisscom
+6730 # Sunrise
+13030 # Init7
+8447 # A1 Telekom Austria
+3301 # Telia Sweden
+39651 # Com Hem
+8473 # Bahnhof
+3292 # TDC Denmark
+719 # Elisa Finland
+1759 # Telia Finland
+5617 # Orange Polska
+12741 # Netia
+3243 # MEO Portugal
+2860 # NOS Portugal
+5466 # Eir Ireland
+6799 # OTE Greece
+5610 # O2 Czech
+12389 # Rostelecom
+4713 # NTT OCN
+2516 # KDDI
+2497 # IIJ
+4766 # Korea Telecom
+9318 # SK Broadband
+17858 # LG Uplus
+4134 # China Telecom
+4837 # China Unicom
+9829 # BSNL
+24560 # Bharti Airtel broadband
+4755 # Tata Communications
+24309 # ACT Fibernet
+7545 # TPG Telecom
+4648 # Spark NZ
+7473 # Singtel
+4657 # StarHub
+3462 # Chunghwa Telecom
+7470 # True Online Thailand
+45899 # VNPT
+18403 # FPT Telecom
+7713 # Telkom Indonesia
+18881 # Vivo Brasil
+7738 # Oi Brasil
+37457 # Telkom South Africa
+9121 # Turk Telekom
+8151 # Telmex / Uninet (Mexico fixed broadband; Telcel mobile is AS28403)

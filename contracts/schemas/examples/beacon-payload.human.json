@@ -1,0 +1,47 @@
+{
+  "v": 1,
+  "cid": "MDE5MmYzYTQtN2IxYy03ZDJlLTlhM2YtMWMyZDNlNGY1YTZi.wx_u4s6l25bNOqDk",
+  "l6": {
+    "durMs": 820,
+    "events": {
+      "n": 14,
+      "trusted": 14,
+      "types": [
+        "pointermove",
+        "pointerdown",
+        "pointerup",
+        "click"
+      ]
+    },
+    "seq": {
+      "ok": true,
+      "firstType": "pointermove"
+    },
+    "pointer": {
+      "n": 11,
+      "pathLen": 412.5,
+      "straightness": 0.83,
+      "speedCv": 0.61,
+      "accelCv": 1.2,
+      "jerk": 0.4,
+      "curvatureEntropy": 2.1,
+      "overshoots": 1,
+      "idleMs": 310,
+      "coalesced": 3.4
+    },
+    "clicks": {
+      "n": 1,
+      "centerDist": [
+        0.21
+      ],
+      "dwellMs": [
+        96
+      ]
+    }
+  },
+  "nav": {
+    "views": 1,
+    "dwellMs": 4200,
+    "visible": true
+  }
+}

@@ -1,0 +1,16 @@
+# Build context filter for edge/Dockerfile (BuildKit picks <Dockerfile>.dockerignore).
+**/node_modules
+**/dist
+**/dist-cli
+**/.next
+.git
+.worktrees
+.claude
+.env
+data
+docs
+ml
+infra
+testing/harness/reports
+**/coverage
+*.log

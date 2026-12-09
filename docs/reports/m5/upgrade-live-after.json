@@ -1,0 +1,351 @@
+{
+  "from": "2026-11-20T00:00:00Z",
+  "to": "2026-12-01T00:00:00Z",
+  "clickhouse": {
+    "conversions": 18,
+    "decision_events": 699623,
+    "decision_hourly": 13990,
+    "decision_labels": 1832,
+    "decision_rollup": 18962,
+    "decision_rollup3": 19004,
+    "decision_signal_rollup": 22752,
+    "decision_signal_rollup3": 22855,
+    "login_risk_events": 187,
+    "_migrations": [
+      "conversions",
+      "decision_events",
+      "decision_hourly",
+      "decision_labels",
+      "decision_rollup",
+      "decision_rollup3",
+      "decision_rollup3_mv",
+      "decision_rollup_mv",
+      "decision_signal_rollup",
+      "decision_signal_rollup3",
+      "decision_signal_rollup3_mv",
+      "decision_signal_rollup_mv",
+      "login_risk_events"
+    ]
+  },
+  "postgres": {
+    "users": 6,
+    "orgs": 2,
+    "memberships": 2,
+    "links": 14,
+    "api_keys": 6,
+    "audit_log": 1925,
+    "migrations": "5"
+  },
+  "api": {
+    "overview": {
+      "from": "2026-11-20T00:00:00.000Z",
+      "to": "2026-12-01T00:00:00.000Z",
+      "totals": {
+        "clicks": 287462,
+        "human": 68969,
+        "bots": 189123,
+        "challenged": 35962,
+        "challengedPassed": 363,
+        "whitelisted": 215,
+        "verifiedAgents": 242,
+        "unresolved": 11830,
+        "sensorChecked": 72883,
+        "challengeServed": 0,
+        "challengePassed": 0,
+        "challengePassRate": 0,
+        "honeypotHits": 0,
+        "canaryHits": 0,
+        "clickQuality": null
+      },
+      "botsByCategory": {
+        "proxy": 394,
+        "automation_tool": 171567,
+        "headless": 890,
+        "click_farm": 134,
+        "known_bad": 208,
+        "tor": 170,
+        "datacenter": 1471,
+        "residential_proxy": 320,
+        "unknown_bot": 13969
+      },
+      "humanRate": 0.23992388559183475
+    },
+    "signalsTop10": [
+      {
+        "signalId": "l1.tls.automation_lib",
+        "layer": 1,
+        "hits": 187386,
+        "hitRate": 0.6798412375921519,
+        "avgPoints": 2.4824,
+        "byAction": {
+          "ALLOW": 24,
+          "DECEIVE": 170857,
+          "CHALLENGE": 16505
+        },
+        "byPhase": {
+          "request": 187366,
+          "sensor": 20
+        }
+      },
+      {
+        "signalId": "l1.tls.ua_mismatch",
+        "layer": 1,
+        "hits": 102828,
+        "hitRate": 0.3730626342369536,
+        "avgPoints": 1.8168,
+        "byAction": {
+          "DECEIVE": 102418,
+          "CHALLENGE": 410
+        },
+        "byPhase": {
+          "sensor": 20,
+          "request": 102808
+        }
+      },
+      {
+        "signalId": "l2.h2.fingerprint_mismatch",
+        "layer": 2,
+        "hits": 102676,
+        "hitRate": 0.37251117431938235,
+        "avgPoints": 1.6327,
+        "byAction": {
+          "DECEIVE": 102309,
+          "CHALLENGE": 357,
+          "ALLOW": 10
+        },
+        "byPhase": {
+          "request": 102653,
+          "sensor": 23
+        }
+      },
+      {
+        "signalId": "l2.headers.accept_anomaly",
+        "layer": 2,
+        "hits": 102526,
+        "hitRate": 0.3719669704533581,
+        "avgPoints": 0.4628,
+        "byAction": {
+          "CHALLENGE": 349,
+          "DECEIVE": 102177
+        },
+        "byPhase": {
+          "request": 102526
+        }
+      },
+      {
+        "signalId": "l2.ua.automation_tool",
+        "layer": 2,
+        "hits": 68815,
+        "hitRate": 0.24966259360306495,
+        "avgPoints": 4,
+        "byAction": {
+          "DECEIVE": 68815
+        },
+        "byPhase": {
+          "request": 68815
+        }
+      },
+      {
+        "signalId": "l2.headers.order_mismatch",
+        "layer": 2,
+        "hits": 68769,
+        "hitRate": 0.24949570441748417,
+        "avgPoints": 1.1624,
+        "byAction": {
+          "DECEIVE": 68461,
+          "ALLOW": 61,
+          "CHALLENGE": 247
+        },
+        "byPhase": {
+          "sensor": 87,
+          "request": 68682
+        }
+      },
+      {
+        "signalId": "l2.ch.inconsistent",
+        "layer": 2,
+        "hits": 68441,
+        "hitRate": 0.2483057119637778,
+        "avgPoints": 0.9778,
+        "byAction": {
+          "CHALLENGE": 239,
+          "ALLOW": 1,
+          "DECEIVE": 68201
+        },
+        "byPhase": {
+          "request": 68440,
+          "sensor": 1
+        }
+      },
+      {
+        "signalId": "l4.device.many_ips",
+        "layer": 4,
+        "hits": 47136,
+        "hitRate": 0.1710106228594648,
+        "avgPoints": 0.9602,
+        "byAction": {
+          "DECEIVE": 32,
+          "ALLOW": 47104
+        },
+        "byPhase": {
+          "sensor": 47136
+        }
+      },
+      {
+        "signalId": "l2.subres.script_missing",
+        "layer": 2,
+        "hits": 47108,
+        "hitRate": 0.17090903813780692,
+        "avgPoints": 0.96,
+        "byAction": {
+          "ALLOW": 47108
+        },
+        "byPhase": {
+          "sensor": 47108
+        }
+      },
+      {
+        "signalId": "l2.secfetch.missing",
+        "layer": 2,
+        "hits": 34297,
+        "hitRate": 0.12443039995356127,
+        "avgPoints": 1.4356,
+        "byAction": {
+          "DECEIVE": 34187,
+          "CHALLENGE": 110
+        },
+        "byPhase": {
+          "request": 34297
+        }
+      }
+    ],
+    "decisionLogPage1": [
+      {
+        "action": "ALLOW",
+        "risk": 39.472347,
+        "category": "unknown_bot"
+      },
+      {
+        "action": "DECEIVE",
+        "risk": 99.99044,
+        "category": "automation_tool"
+      },
+      {
+        "action": "DECEIVE",
+        "risk": 62.480648,
+        "category": "headless"
+      },
+      {
+        "action": "DECEIVE",
+        "risk": 98.09228,
+        "category": "automation_tool"
+      },
+      {
+        "action": "ALLOW",
+        "risk": 0.4172744,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      },
+      {
+        "action": "ALLOW",
+        "risk": 2.9598105,
+        "category": ""
+      }
+    ],
+    "decisionLogNext": true
+  }
+}

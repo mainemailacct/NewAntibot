@@ -1,0 +1,168 @@
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l1ip
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollectHuman-8                 	  478086	      2122 ns/op	     636 B/op	       8 allocs/op
+BenchmarkCollectHuman-8                 	  513296	      2391 ns/op	     636 B/op	       8 allocs/op
+BenchmarkCollectHuman-8                 	  550432	      2059 ns/op	     636 B/op	       8 allocs/op
+BenchmarkCollectHuman-8                 	  553635	      1912 ns/op	     636 B/op	       8 allocs/op
+BenchmarkCollectHuman-8                 	  584029	      1881 ns/op	     636 B/op	       8 allocs/op
+BenchmarkCollectDatacenterGooglebot-8   	  712148	      1681 ns/op	    1197 B/op	      12 allocs/op
+BenchmarkCollectDatacenterGooglebot-8   	  591333	      1778 ns/op	    1197 B/op	      12 allocs/op
+BenchmarkCollectDatacenterGooglebot-8   	  693493	      1755 ns/op	    1197 B/op	      12 allocs/op
+BenchmarkCollectDatacenterGooglebot-8   	  668427	      1873 ns/op	    1197 B/op	      12 allocs/op
+BenchmarkCollectDatacenterGooglebot-8   	  651709	      1718 ns/op	    1197 B/op	      12 allocs/op
+PASS
+ok  	antibot/decision/signals/l1ip	16.425s
+PASS
+ok  	antibot/decision/signals/l1proxy	0.138s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l1quic
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect-8   	 1617550	       822.5 ns/op	     160 B/op	       4 allocs/op
+BenchmarkCollect-8   	 1282324	       872.7 ns/op	     160 B/op	       4 allocs/op
+BenchmarkCollect-8   	 1541269	       781.7 ns/op	     160 B/op	       4 allocs/op
+BenchmarkCollect-8   	 1620460	       765.6 ns/op	     160 B/op	       4 allocs/op
+BenchmarkCollect-8   	 1516976	       737.1 ns/op	     160 B/op	       4 allocs/op
+PASS
+ok  	antibot/decision/signals/l1quic	10.255s
+PASS
+ok  	antibot/decision/signals/l1tcp	0.277s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l1tls
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect-8   	  432792	      2708 ns/op	    2072 B/op	      26 allocs/op
+BenchmarkCollect-8   	  413500	      2895 ns/op	    2072 B/op	      26 allocs/op
+BenchmarkCollect-8   	  415412	      2876 ns/op	    2072 B/op	      26 allocs/op
+BenchmarkCollect-8   	  467424	      2695 ns/op	    2072 B/op	      26 allocs/op
+BenchmarkCollect-8   	  394506	      2585 ns/op	    2072 B/op	      26 allocs/op
+PASS
+ok  	antibot/decision/signals/l1tls	6.201s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l2http
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect-8   	  301647	      4744 ns/op	     240 B/op	       6 allocs/op
+BenchmarkCollect-8   	  246506	      4695 ns/op	     240 B/op	       6 allocs/op
+BenchmarkCollect-8   	  281274	      4110 ns/op	     240 B/op	       6 allocs/op
+BenchmarkCollect-8   	  282189	      3864 ns/op	     240 B/op	       6 allocs/op
+BenchmarkCollect-8   	  302310	      3962 ns/op	     240 B/op	       6 allocs/op
+PASS
+ok  	antibot/decision/signals/l2http	6.480s
+PASS
+ok  	antibot/decision/signals/l2session	0.215s
+PASS
+ok  	antibot/decision/signals/l3browser	0.188s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l4device
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect/human-8         	 1000000	      1330 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  938996	      1307 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  903457	      1192 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	 1000000	      1184 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	 1000000	      1139 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/spoof-8         	  670765	      1754 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  697702	      1932 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  678594	      1968 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  580216	      1950 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  677272	      1859 ns/op	    1088 B/op	       8 allocs/op
+PASS
+ok  	antibot/decision/signals/l4device	12.563s
+PASS
+ok  	antibot/decision/signals/l4device/claim	0.193s
+?   	antibot/decision/signals/l4device/devtest	[no test files]
+PASS
+ok  	antibot/decision/signals/l4history	0.056s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l5consistency
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect/human-8         	  986054	      1357 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  876410	      1627 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  872329	      1360 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  980271	      1237 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/human-8         	  962432	      1293 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCollect/spoof-8         	  497476	      2183 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  435151	      2315 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  543987	      2142 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  592177	      2453 ns/op	    1088 B/op	       8 allocs/op
+BenchmarkCollect/spoof-8         	  489303	      2201 ns/op	    1088 B/op	       8 allocs/op
+PASS
+ok  	antibot/decision/signals/l5consistency	13.594s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l6behavior
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect-8      	13775575	        83.65 ns/op	      96 B/op	       1 allocs/op
+BenchmarkCollect-8      	14550550	        89.20 ns/op	      96 B/op	       1 allocs/op
+BenchmarkCollect-8      	12960432	        89.59 ns/op	      96 B/op	       1 allocs/op
+BenchmarkCollect-8      	13311309	        87.25 ns/op	      96 B/op	       1 allocs/op
+BenchmarkCollect-8      	15162100	        82.62 ns/op	      96 B/op	       1 allocs/op
+BenchmarkCollectBot-8   	 9132558	       135.9 ns/op	     288 B/op	       1 allocs/op
+BenchmarkCollectBot-8   	 7993147	       147.2 ns/op	     288 B/op	       1 allocs/op
+BenchmarkCollectBot-8   	 7657563	       145.8 ns/op	     288 B/op	       1 allocs/op
+BenchmarkCollectBot-8   	 8250291	       141.1 ns/op	     288 B/op	       1 allocs/op
+BenchmarkCollectBot-8   	 9148488	       136.4 ns/op	     288 B/op	       1 allocs/op
+PASS
+ok  	antibot/decision/signals/l6behavior	12.178s
+PASS
+ok  	antibot/decision/signals/l7botauth	0.062s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/signals/l7challenge
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkCollect-8   	 4389919	       284.8 ns/op	     272 B/op	       2 allocs/op
+BenchmarkCollect-8   	 4065444	       324.5 ns/op	     272 B/op	       2 allocs/op
+BenchmarkCollect-8   	 3681082	       307.4 ns/op	     272 B/op	       2 allocs/op
+BenchmarkCollect-8   	 3958497	       287.1 ns/op	     272 B/op	       2 allocs/op
+BenchmarkCollect-8   	 4663002	       280.0 ns/op	     272 B/op	       2 allocs/op
+PASS
+ok  	antibot/decision/signals/l7challenge	6.353s
+PASS
+ok  	antibot/decision/signals/l7keyhist	0.076s
+PASS
+ok  	antibot/decision/signals/l8nav	0.072s
+PASS
+ok  	antibot/decision/signals/l8pool	0.069s
+PASS
+ok  	antibot/decision/signals/l8trap	0.063s
+goos: windows
+goarch: amd64
+pkg: antibot/decision/model
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkPredict-8   	  362544	      3511 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPredict-8   	  328566	      3760 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPredict-8   	  346748	      3327 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPredict-8   	  345422	      3342 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPredict-8   	  366709	      3206 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMargin-8    	  554853	      2049 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMargin-8    	  581476	      2225 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMargin-8    	  597151	      2142 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMargin-8    	  517676	      2084 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMargin-8    	  608518	      2371 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	antibot/decision/model	14.934s
+goos: windows
+goarch: amd64
+pkg: antibot/edge/internal/quic
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkObserveInitial-8     	 8418937	       145.5 ns/op	       8 B/op	       1 allocs/op
+BenchmarkObserveInitial-8     	 8257831	       140.5 ns/op	       8 B/op	       1 allocs/op
+BenchmarkObserveInitial-8     	 8659150	       141.8 ns/op	       8 B/op	       1 allocs/op
+BenchmarkObserveInitial-8     	 9478844	       126.8 ns/op	       8 B/op	       1 allocs/op
+BenchmarkObserveInitial-8     	 9791425	       119.1 ns/op	       8 B/op	       1 allocs/op
+BenchmarkParseInitial-8       	  322491	      3516 ns/op	    2016 B/op	      11 allocs/op
+BenchmarkParseInitial-8       	  329365	      3467 ns/op	    2016 B/op	      11 allocs/op
+BenchmarkParseInitial-8       	  335278	      3981 ns/op	    2016 B/op	      11 allocs/op
+BenchmarkParseInitial-8       	  313381	      3658 ns/op	    2016 B/op	      11 allocs/op
+BenchmarkParseInitial-8       	  346545	      3513 ns/op	    2016 B/op	      11 allocs/op
+BenchmarkIgnoreNonInitial-8   	246543308	         5.184 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIgnoreNonInitial-8   	222773793	         5.218 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIgnoreNonInitial-8   	242019654	         5.386 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIgnoreNonInitial-8   	238264197	         5.185 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIgnoreNonInitial-8   	228321969	         5.007 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	antibot/edge/internal/quic	21.939s

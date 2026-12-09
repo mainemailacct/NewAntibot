@@ -1,0 +1,19 @@
+# kind smoke test: in-chart databases, local images (antibot-*:t054 style tags are set on the command line).
+dev: { enabled: true }
+config:
+  env: dev
+  publicBaseUrl: https://localhost:8443
+  defaultHosts: localhost,127.0.0.1
+  allowedOrigins: http://localhost:3000
+  hibpEnabled: "0"
+  devTrustTestHeaders: "1"
+  devDebug: "1"
+edge:
+  replicas: 1
+  autoscaling: { enabled: false }
+  pdb: { enabled: false }
+  service: { type: ClusterIP }
+api: { replicas: 1, pdb: { enabled: false } }
+dashboard: { replicas: 1, pdb: { enabled: false } }
+secrets: { seedPassword: dev-seed-password }
+networkPolicy: { enabled: true }

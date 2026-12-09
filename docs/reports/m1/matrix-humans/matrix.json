@@ -1,0 +1,5932 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-11-26T16:13:00.001Z",
+    "runId": "e0ab54",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list"
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 30,
+      "pct": 0
+    },
+    "falsePositiveRate": {
+      "num": 0,
+      "den": 180,
+      "pct": 0
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "records": [
+    {
+      "caseId": "te0ab54000",
+      "slug": "te0ab54000",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3441
+    },
+    {
+      "caseId": "te0ab54001",
+      "slug": "te0ab54001",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4280
+    },
+    {
+      "caseId": "te0ab54002",
+      "slug": "te0ab54002",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4046
+    },
+    {
+      "caseId": "te0ab54003",
+      "slug": "te0ab54003",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3878
+    },
+    {
+      "caseId": "te0ab54004",
+      "slug": "te0ab54004",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4857
+    },
+    {
+      "caseId": "te0ab54005",
+      "slug": "te0ab54005",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4805
+    },
+    {
+      "caseId": "te0ab54006",
+      "slug": "te0ab54006",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5149
+    },
+    {
+      "caseId": "te0ab54007",
+      "slug": "te0ab54007",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4132
+    },
+    {
+      "caseId": "te0ab54008",
+      "slug": "te0ab54008",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4186
+    },
+    {
+      "caseId": "te0ab54009",
+      "slug": "te0ab54009",
+      "profileId": "human-edge-normal",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4675
+    },
+    {
+      "caseId": "te0ab5400a",
+      "slug": "te0ab5400a",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3851
+    },
+    {
+      "caseId": "te0ab5400b",
+      "slug": "te0ab5400b",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4865
+    },
+    {
+      "caseId": "te0ab5400c",
+      "slug": "te0ab5400c",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4381
+    },
+    {
+      "caseId": "te0ab5400d",
+      "slug": "te0ab5400d",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4832
+    },
+    {
+      "caseId": "te0ab5400e",
+      "slug": "te0ab5400e",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4174
+    },
+    {
+      "caseId": "te0ab5400f",
+      "slug": "te0ab5400f",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4041
+    },
+    {
+      "caseId": "te0ab5400g",
+      "slug": "te0ab5400g",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3815
+    },
+    {
+      "caseId": "te0ab5400h",
+      "slug": "te0ab5400h",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3003
+    },
+    {
+      "caseId": "te0ab5400i",
+      "slug": "te0ab5400i",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3052
+    },
+    {
+      "caseId": "te0ab5400j",
+      "slug": "te0ab5400j",
+      "profileId": "human-edge-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3030
+    },
+    {
+      "caseId": "te0ab5400k",
+      "slug": "te0ab5400k",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3195
+    },
+    {
+      "caseId": "te0ab5400l",
+      "slug": "te0ab5400l",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2931
+    },
+    {
+      "caseId": "te0ab5400m",
+      "slug": "te0ab5400m",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3054
+    },
+    {
+      "caseId": "te0ab5400n",
+      "slug": "te0ab5400n",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3122
+    },
+    {
+      "caseId": "te0ab5400o",
+      "slug": "te0ab5400o",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3541
+    },
+    {
+      "caseId": "te0ab5400p",
+      "slug": "te0ab5400p",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3235
+    },
+    {
+      "caseId": "te0ab5400q",
+      "slug": "te0ab5400q",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3172
+    },
+    {
+      "caseId": "te0ab5400r",
+      "slug": "te0ab5400r",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3179
+    },
+    {
+      "caseId": "te0ab5400s",
+      "slug": "te0ab5400s",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3424
+    },
+    {
+      "caseId": "te0ab5400t",
+      "slug": "te0ab5400t",
+      "profileId": "human-edge-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 3.0031988389288164,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3187
+    },
+    {
+      "caseId": "te0ab5400u",
+      "slug": "te0ab5400u",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2997
+    },
+    {
+      "caseId": "te0ab5400v",
+      "slug": "te0ab5400v",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2876
+    },
+    {
+      "caseId": "te0ab5400w",
+      "slug": "te0ab5400w",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2648
+    },
+    {
+      "caseId": "te0ab5400x",
+      "slug": "te0ab5400x",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3096
+    },
+    {
+      "caseId": "te0ab5400y",
+      "slug": "te0ab5400y",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2617
+    },
+    {
+      "caseId": "te0ab5400z",
+      "slug": "te0ab5400z",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2827
+    },
+    {
+      "caseId": "te0ab54010",
+      "slug": "te0ab54010",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2686
+    },
+    {
+      "caseId": "te0ab54011",
+      "slug": "te0ab54011",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2846
+    },
+    {
+      "caseId": "te0ab54012",
+      "slug": "te0ab54012",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2853
+    },
+    {
+      "caseId": "te0ab54013",
+      "slug": "te0ab54013",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3330
+    },
+    {
+      "caseId": "te0ab54014",
+      "slug": "te0ab54014",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4012
+    },
+    {
+      "caseId": "te0ab54015",
+      "slug": "te0ab54015",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4208
+    },
+    {
+      "caseId": "te0ab54016",
+      "slug": "te0ab54016",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4354
+    },
+    {
+      "caseId": "te0ab54017",
+      "slug": "te0ab54017",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4001
+    },
+    {
+      "caseId": "te0ab54018",
+      "slug": "te0ab54018",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3125
+    },
+    {
+      "caseId": "te0ab54019",
+      "slug": "te0ab54019",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3491
+    },
+    {
+      "caseId": "te0ab5401a",
+      "slug": "te0ab5401a",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3683
+    },
+    {
+      "caseId": "te0ab5401b",
+      "slug": "te0ab5401b",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5106
+    },
+    {
+      "caseId": "te0ab5401c",
+      "slug": "te0ab5401c",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5392
+    },
+    {
+      "caseId": "te0ab5401d",
+      "slug": "te0ab5401d",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4939
+    },
+    {
+      "caseId": "te0ab5401e",
+      "slug": "te0ab5401e",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4786
+    },
+    {
+      "caseId": "te0ab5401f",
+      "slug": "te0ab5401f",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4953
+    },
+    {
+      "caseId": "te0ab5401g",
+      "slug": "te0ab5401g",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5248
+    },
+    {
+      "caseId": "te0ab5401h",
+      "slug": "te0ab5401h",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5024
+    },
+    {
+      "caseId": "te0ab5401i",
+      "slug": "te0ab5401i",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3816
+    },
+    {
+      "caseId": "te0ab5401j",
+      "slug": "te0ab5401j",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4277
+    },
+    {
+      "caseId": "te0ab5401k",
+      "slug": "te0ab5401k",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5745
+    },
+    {
+      "caseId": "te0ab5401l",
+      "slug": "te0ab5401l",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6567
+    },
+    {
+      "caseId": "te0ab5401m",
+      "slug": "te0ab5401m",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6513
+    },
+    {
+      "caseId": "te0ab5401n",
+      "slug": "te0ab5401n",
+      "profileId": "human-chrome-normal",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4449
+    },
+    {
+      "caseId": "te0ab5401o",
+      "slug": "te0ab5401o",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6100
+    },
+    {
+      "caseId": "te0ab5401p",
+      "slug": "te0ab5401p",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3358
+    },
+    {
+      "caseId": "te0ab5401q",
+      "slug": "te0ab5401q",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3307
+    },
+    {
+      "caseId": "te0ab5401r",
+      "slug": "te0ab5401r",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3272
+    },
+    {
+      "caseId": "te0ab5401s",
+      "slug": "te0ab5401s",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2981
+    },
+    {
+      "caseId": "te0ab5401t",
+      "slug": "te0ab5401t",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2573
+    },
+    {
+      "caseId": "te0ab5401u",
+      "slug": "te0ab5401u",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2987
+    },
+    {
+      "caseId": "te0ab5401v",
+      "slug": "te0ab5401v",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3968
+    },
+    {
+      "caseId": "te0ab5401w",
+      "slug": "te0ab5401w",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2783
+    },
+    {
+      "caseId": "te0ab5401x",
+      "slug": "te0ab5401x",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2719
+    },
+    {
+      "caseId": "te0ab5401y",
+      "slug": "te0ab5401y",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2890
+    },
+    {
+      "caseId": "te0ab5401z",
+      "slug": "te0ab5401z",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2898
+    },
+    {
+      "caseId": "te0ab54020",
+      "slug": "te0ab54020",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3671
+    },
+    {
+      "caseId": "te0ab54021",
+      "slug": "te0ab54021",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3586
+    },
+    {
+      "caseId": "te0ab54022",
+      "slug": "te0ab54022",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4530
+    },
+    {
+      "caseId": "te0ab54023",
+      "slug": "te0ab54023",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2720
+    },
+    {
+      "caseId": "te0ab54024",
+      "slug": "te0ab54024",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3928
+    },
+    {
+      "caseId": "te0ab54025",
+      "slug": "te0ab54025",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3584
+    },
+    {
+      "caseId": "te0ab54026",
+      "slug": "te0ab54026",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3574
+    },
+    {
+      "caseId": "te0ab54027",
+      "slug": "te0ab54027",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3649
+    },
+    {
+      "caseId": "te0ab54028",
+      "slug": "te0ab54028",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3349
+    },
+    {
+      "caseId": "te0ab54029",
+      "slug": "te0ab54029",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3407
+    },
+    {
+      "caseId": "te0ab5402a",
+      "slug": "te0ab5402a",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3045
+    },
+    {
+      "caseId": "te0ab5402b",
+      "slug": "te0ab5402b",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2686
+    },
+    {
+      "caseId": "te0ab5402c",
+      "slug": "te0ab5402c",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3273
+    },
+    {
+      "caseId": "te0ab5402d",
+      "slug": "te0ab5402d",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3447
+    },
+    {
+      "caseId": "te0ab5402e",
+      "slug": "te0ab5402e",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3649
+    },
+    {
+      "caseId": "te0ab5402f",
+      "slug": "te0ab5402f",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3227
+    },
+    {
+      "caseId": "te0ab5402g",
+      "slug": "te0ab5402g",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3133
+    },
+    {
+      "caseId": "te0ab5402h",
+      "slug": "te0ab5402h",
+      "profileId": "human-scripted-chromium-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2895
+    },
+    {
+      "caseId": "te0ab5402i",
+      "slug": "te0ab5402i",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 21022
+    },
+    {
+      "caseId": "te0ab5402j",
+      "slug": "te0ab5402j",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 8138
+    },
+    {
+      "caseId": "te0ab5402k",
+      "slug": "te0ab5402k",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3731
+    },
+    {
+      "caseId": "te0ab5402l",
+      "slug": "te0ab5402l",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5118
+    },
+    {
+      "caseId": "te0ab5402m",
+      "slug": "te0ab5402m",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2783
+    },
+    {
+      "caseId": "te0ab5402n",
+      "slug": "te0ab5402n",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4087
+    },
+    {
+      "caseId": "te0ab5402o",
+      "slug": "te0ab5402o",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3250
+    },
+    {
+      "caseId": "te0ab5402p",
+      "slug": "te0ab5402p",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4444
+    },
+    {
+      "caseId": "te0ab5402q",
+      "slug": "te0ab5402q",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4559
+    },
+    {
+      "caseId": "te0ab5402r",
+      "slug": "te0ab5402r",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5943
+    },
+    {
+      "caseId": "te0ab5402s",
+      "slug": "te0ab5402s",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5873
+    },
+    {
+      "caseId": "te0ab5402t",
+      "slug": "te0ab5402t",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4587
+    },
+    {
+      "caseId": "te0ab5402u",
+      "slug": "te0ab5402u",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5426
+    },
+    {
+      "caseId": "te0ab5402v",
+      "slug": "te0ab5402v",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4876
+    },
+    {
+      "caseId": "te0ab5402w",
+      "slug": "te0ab5402w",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4974
+    },
+    {
+      "caseId": "te0ab5402x",
+      "slug": "te0ab5402x",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5236
+    },
+    {
+      "caseId": "te0ab5402y",
+      "slug": "te0ab5402y",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6998
+    },
+    {
+      "caseId": "te0ab5402z",
+      "slug": "te0ab5402z",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 7050
+    },
+    {
+      "caseId": "te0ab54030",
+      "slug": "te0ab54030",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6214
+    },
+    {
+      "caseId": "te0ab54031",
+      "slug": "te0ab54031",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 10362
+    },
+    {
+      "caseId": "te0ab54032",
+      "slug": "te0ab54032",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 25301
+    },
+    {
+      "caseId": "te0ab54033",
+      "slug": "te0ab54033",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4951
+    },
+    {
+      "caseId": "te0ab54034",
+      "slug": "te0ab54034",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5941
+    },
+    {
+      "caseId": "te0ab54035",
+      "slug": "te0ab54035",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 9002
+    },
+    {
+      "caseId": "te0ab54036",
+      "slug": "te0ab54036",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6801
+    },
+    {
+      "caseId": "te0ab54037",
+      "slug": "te0ab54037",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6771
+    },
+    {
+      "caseId": "te0ab54038",
+      "slug": "te0ab54038",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5174
+    },
+    {
+      "caseId": "te0ab54039",
+      "slug": "te0ab54039",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4446
+    },
+    {
+      "caseId": "te0ab5403a",
+      "slug": "te0ab5403a",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5301
+    },
+    {
+      "caseId": "te0ab5403b",
+      "slug": "te0ab5403b",
+      "profileId": "human-scripted-firefox-headed",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 6719
+    },
+    {
+      "caseId": "te0ab5403c",
+      "slug": "te0ab5403c",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4130
+    },
+    {
+      "caseId": "te0ab5403d",
+      "slug": "te0ab5403d",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3354
+    },
+    {
+      "caseId": "te0ab5403e",
+      "slug": "te0ab5403e",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3930
+    },
+    {
+      "caseId": "te0ab5403f",
+      "slug": "te0ab5403f",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3290
+    },
+    {
+      "caseId": "te0ab5403g",
+      "slug": "te0ab5403g",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3453
+    },
+    {
+      "caseId": "te0ab5403h",
+      "slug": "te0ab5403h",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4051
+    },
+    {
+      "caseId": "te0ab5403i",
+      "slug": "te0ab5403i",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3076
+    },
+    {
+      "caseId": "te0ab5403j",
+      "slug": "te0ab5403j",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3815
+    },
+    {
+      "caseId": "te0ab5403k",
+      "slug": "te0ab5403k",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4328
+    },
+    {
+      "caseId": "te0ab5403l",
+      "slug": "te0ab5403l",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3376
+    },
+    {
+      "caseId": "te0ab5403m",
+      "slug": "te0ab5403m",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3877
+    },
+    {
+      "caseId": "te0ab5403n",
+      "slug": "te0ab5403n",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2886
+    },
+    {
+      "caseId": "te0ab5403o",
+      "slug": "te0ab5403o",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3548
+    },
+    {
+      "caseId": "te0ab5403p",
+      "slug": "te0ab5403p",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3118
+    },
+    {
+      "caseId": "te0ab5403q",
+      "slug": "te0ab5403q",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3657
+    },
+    {
+      "caseId": "te0ab5403r",
+      "slug": "te0ab5403r",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3719
+    },
+    {
+      "caseId": "te0ab5403s",
+      "slug": "te0ab5403s",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3895
+    },
+    {
+      "caseId": "te0ab5403t",
+      "slug": "te0ab5403t",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3503
+    },
+    {
+      "caseId": "te0ab5403u",
+      "slug": "te0ab5403u",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3434
+    },
+    {
+      "caseId": "te0ab5403v",
+      "slug": "te0ab5403v",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3100
+    },
+    {
+      "caseId": "te0ab5403w",
+      "slug": "te0ab5403w",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3474
+    },
+    {
+      "caseId": "te0ab5403x",
+      "slug": "te0ab5403x",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4469
+    },
+    {
+      "caseId": "te0ab5403y",
+      "slug": "te0ab5403y",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3915
+    },
+    {
+      "caseId": "te0ab5403z",
+      "slug": "te0ab5403z",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3229
+    },
+    {
+      "caseId": "te0ab54040",
+      "slug": "te0ab54040",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2629
+    },
+    {
+      "caseId": "te0ab54041",
+      "slug": "te0ab54041",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3961
+    },
+    {
+      "caseId": "te0ab54042",
+      "slug": "te0ab54042",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4254
+    },
+    {
+      "caseId": "te0ab54043",
+      "slug": "te0ab54043",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3525
+    },
+    {
+      "caseId": "te0ab54044",
+      "slug": "te0ab54044",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3865
+    },
+    {
+      "caseId": "te0ab54045",
+      "slug": "te0ab54045",
+      "profileId": "human-scripted-chromium-residential-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2993
+    },
+    {
+      "caseId": "te0ab54046",
+      "slug": "te0ab54046",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3884
+    },
+    {
+      "caseId": "te0ab54047",
+      "slug": "te0ab54047",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3285
+    },
+    {
+      "caseId": "te0ab54048",
+      "slug": "te0ab54048",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4156
+    },
+    {
+      "caseId": "te0ab54049",
+      "slug": "te0ab54049",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3934
+    },
+    {
+      "caseId": "te0ab5404a",
+      "slug": "te0ab5404a",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3382
+    },
+    {
+      "caseId": "te0ab5404b",
+      "slug": "te0ab5404b",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4501
+    },
+    {
+      "caseId": "te0ab5404c",
+      "slug": "te0ab5404c",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3819
+    },
+    {
+      "caseId": "te0ab5404d",
+      "slug": "te0ab5404d",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3751
+    },
+    {
+      "caseId": "te0ab5404e",
+      "slug": "te0ab5404e",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3512
+    },
+    {
+      "caseId": "te0ab5404f",
+      "slug": "te0ab5404f",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3870
+    },
+    {
+      "caseId": "te0ab5404g",
+      "slug": "te0ab5404g",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4073
+    },
+    {
+      "caseId": "te0ab5404h",
+      "slug": "te0ab5404h",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3838
+    },
+    {
+      "caseId": "te0ab5404i",
+      "slug": "te0ab5404i",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3925
+    },
+    {
+      "caseId": "te0ab5404j",
+      "slug": "te0ab5404j",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3623
+    },
+    {
+      "caseId": "te0ab5404k",
+      "slug": "te0ab5404k",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4054
+    },
+    {
+      "caseId": "te0ab5404l",
+      "slug": "te0ab5404l",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4207
+    },
+    {
+      "caseId": "te0ab5404m",
+      "slug": "te0ab5404m",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3611
+    },
+    {
+      "caseId": "te0ab5404n",
+      "slug": "te0ab5404n",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4091
+    },
+    {
+      "caseId": "te0ab5404o",
+      "slug": "te0ab5404o",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3500
+    },
+    {
+      "caseId": "te0ab5404p",
+      "slug": "te0ab5404p",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3254
+    },
+    {
+      "caseId": "te0ab5404q",
+      "slug": "te0ab5404q",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3226
+    },
+    {
+      "caseId": "te0ab5404r",
+      "slug": "te0ab5404r",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3171
+    },
+    {
+      "caseId": "te0ab5404s",
+      "slug": "te0ab5404s",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3529
+    },
+    {
+      "caseId": "te0ab5404t",
+      "slug": "te0ab5404t",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3133
+    },
+    {
+      "caseId": "te0ab5404u",
+      "slug": "te0ab5404u",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3950
+    },
+    {
+      "caseId": "te0ab5404v",
+      "slug": "te0ab5404v",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3575
+    },
+    {
+      "caseId": "te0ab5404w",
+      "slug": "te0ab5404w",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3401
+    },
+    {
+      "caseId": "te0ab5404x",
+      "slug": "te0ab5404x",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3726
+    },
+    {
+      "caseId": "te0ab5404y",
+      "slug": "te0ab5404y",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4362
+    },
+    {
+      "caseId": "te0ab5404z",
+      "slug": "te0ab5404z",
+      "profileId": "human-scripted-chromium-mobile-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": true,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3599
+    },
+    {
+      "caseId": "te0ab54050",
+      "slug": "te0ab54050",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3051
+    },
+    {
+      "caseId": "te0ab54051",
+      "slug": "te0ab54051",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3197
+    },
+    {
+      "caseId": "te0ab54052",
+      "slug": "te0ab54052",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3540
+    },
+    {
+      "caseId": "te0ab54053",
+      "slug": "te0ab54053",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3937
+    },
+    {
+      "caseId": "te0ab54054",
+      "slug": "te0ab54054",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3704
+    },
+    {
+      "caseId": "te0ab54055",
+      "slug": "te0ab54055",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2787
+    },
+    {
+      "caseId": "te0ab54056",
+      "slug": "te0ab54056",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4383
+    },
+    {
+      "caseId": "te0ab54057",
+      "slug": "te0ab54057",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3972
+    },
+    {
+      "caseId": "te0ab54058",
+      "slug": "te0ab54058",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2876
+    },
+    {
+      "caseId": "te0ab54059",
+      "slug": "te0ab54059",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "strict-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3350
+    },
+    {
+      "caseId": "te0ab5405a",
+      "slug": "te0ab5405a",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3143
+    },
+    {
+      "caseId": "te0ab5405b",
+      "slug": "te0ab5405b",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3928
+    },
+    {
+      "caseId": "te0ab5405c",
+      "slug": "te0ab5405c",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 2678
+    },
+    {
+      "caseId": "te0ab5405d",
+      "slug": "te0ab5405d",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3276
+    },
+    {
+      "caseId": "te0ab5405e",
+      "slug": "te0ab5405e",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3937
+    },
+    {
+      "caseId": "te0ab5405f",
+      "slug": "te0ab5405f",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3311
+    },
+    {
+      "caseId": "te0ab5405g",
+      "slug": "te0ab5405g",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3711
+    },
+    {
+      "caseId": "te0ab5405h",
+      "slug": "te0ab5405h",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4529
+    },
+    {
+      "caseId": "te0ab5405i",
+      "slug": "te0ab5405i",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4057
+    },
+    {
+      "caseId": "te0ab5405j",
+      "slug": "te0ab5405j",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "balanced-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4980
+    },
+    {
+      "caseId": "te0ab5405k",
+      "slug": "te0ab5405k",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 5076
+    },
+    {
+      "caseId": "te0ab5405l",
+      "slug": "te0ab5405l",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3434
+    },
+    {
+      "caseId": "te0ab5405m",
+      "slug": "te0ab5405m",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3641
+    },
+    {
+      "caseId": "te0ab5405n",
+      "slug": "te0ab5405n",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3925
+    },
+    {
+      "caseId": "te0ab5405o",
+      "slug": "te0ab5405o",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-invisible",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4688
+    },
+    {
+      "caseId": "te0ab5405p",
+      "slug": "te0ab5405p",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 0,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3507
+    },
+    {
+      "caseId": "te0ab5405q",
+      "slug": "te0ab5405q",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 1,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4893
+    },
+    {
+      "caseId": "te0ab5405r",
+      "slug": "te0ab5405r",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 2,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4967
+    },
+    {
+      "caseId": "te0ab5405s",
+      "slug": "te0ab5405s",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 3,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 3611
+    },
+    {
+      "caseId": "te0ab5405t",
+      "slug": "te0ab5405t",
+      "profileId": "browser-datacenter-ip",
+      "scenarioId": "permissive-none",
+      "iteration": 4,
+      "expected": "bot",
+      "category": "datacenter_browser",
+      "group": "automation",
+      "humanScripted": false,
+      "attribution": {
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "ALLOW",
+        "risk": 2.9598104179139177,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions"
+      },
+      "durationMs": 4152
+    }
+  ]
+}

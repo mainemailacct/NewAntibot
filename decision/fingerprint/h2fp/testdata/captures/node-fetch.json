@@ -1,0 +1,55 @@
+{
+  "label": "node-fetch",
+  "client": "node",
+  "captured_at": "2026-11-24T18:34:59Z",
+  "alpn": "h2",
+  "tls_version": 772,
+  "frames": [
+    {
+      "type": 4,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAIAAAAAAAQABAAA"
+    },
+    {
+      "type": 8,
+      "flags": 0,
+      "stream": 0,
+      "payload": "AAcAAQ=="
+    },
+    {
+      "type": 1,
+      "flags": 5,
+      "stream": 1,
+      "payload": "QYsInVwLgXDcbZZZd4IEiGKjyFWlKkk/h1MDKi8qUQEqQIpBSLSlSSdak8hfgyHsR3qDqPIXUJKOz6Um9mr+lJCy0DSX6U9oTJ8="
+    }
+  ],
+  "pseudo_order": [
+    ":authority",
+    ":method",
+    ":path",
+    ":scheme"
+  ],
+  "headers": [
+    {
+      "name": "accept",
+      "value": "*/*"
+    },
+    {
+      "name": "accept-language",
+      "value": "*"
+    },
+    {
+      "name": "sec-fetch-mode",
+      "value": "cors"
+    },
+    {
+      "name": "user-agent",
+      "value": "node"
+    },
+    {
+      "name": "accept-encoding",
+      "value": "br, gzip, deflate, zstd"
+    }
+  ]
+}

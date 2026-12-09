@@ -1,0 +1,31 @@
+[setup] org: 01a23bd7...
+
+===== step credential =====
+[credential] platform login attempts (status sequence): [401,401,401,401,401,401,401,401,401,429,429,429]
+[credential] locked after repeated failures: true
+[credential] next attempt: {"status":429,"retryAfter":"55"}
+[credential] check: lockout engages and carries Retry-After (temporary): {"ok":true}
+[credential] login-risk redis keys: 16
+[credential] check: lockout keys expire (TTL set): {"ok":true}
+
+===== step alerts =====
+sh: 1: pkill: not found
+ abm4-api-1 Copying scripts/m4-e2e-receivers.mjs to abm4-api-1:/tmp/m4-e2e-receivers.mjs
+ abm4-api-1 Copied scripts/m4-e2e-receivers.mjs to abm4-api-1:/tmp/m4-e2e-receivers.mjs
+[alerts] channels created: {"webhook":201,"telegram":201}
+[alerts] rule: {"status":201,"id":"01a23c41-1439-7ea9-abe6-859d2f40f2bd"}
+[alerts] test-send webhook: {"channelId":"01a23c41-1372-7759-b470-eccb465fab7b","status":"delivered","attempts":1,"httpStatus":200,"error":null,"ts":"2026-12-03T14:13:47.818Z"}
+[alerts] test-send telegram (fake API base): {"channelId":"01a23c41-1418-7f9f-a8f1-b09d2a7c2650","status":"delivered","attempts":1,"httpStatus":200,"error":null,"ts":"2026-12-03T14:13:47.929Z"}
+[alerts] alert event: {"ruleType":"canary_hits","summary":"Canary hits: 1 in the last 1 h, threshold 1","deliveries":[{"channelId":"01a23c41-1372-7759-b470-eccb465fab7b","status":"delivered","attempts":1,"httpStatus":200,"error":null,"ts":"2026-12-03T14:14:15.660Z"}]}
+[alerts] webhook receiver log: [{"at":"2026-12-03T14:13:47.802Z","path":"/hook","sigHeader":"t=1796307227,v1=<hmac>","validSignature":true,"type":"alert.test","bytes":212},{"at":"2026-12-03T14:14:15.651Z","path":"/hook","sigHeader":"t=1796307255,v1=<hmac>","validSignature":true,"type":"alert.fired","bytes":391}]
+[alerts] fake telegram log: [{"at":"2026-12-03T14:13:47.881Z","path":"/bot<token>/sendMessage","method":"POST"}]
+[alerts] check: the rule fired and the webhook arrived with a valid X-Antibot-Signature: {"ok":true,"detail":{"fired":true}}
+[alerts] check: test-send reached the webhook and the fake Telegram API base: {"ok":true}
+sh: 1: pkill: not found
+
+===== step honeypot-engines =====
+[honeypot-engines] ERROR: page.evaluate: Execution context was destroyed, most likely because of a navigation
+    at steps.honeypot-engines (<repo>\scripts\m4-e2e.mjs:332:116)
+    at async file:///<repo>/scripts/m4-e2e.mjs:487:11
+evidence -> docs\reports\m4\integration\e2e-evidence-credential,alerts,honeypot-engines.json FAILED: honeypot-engines: exception
+EXIT 0

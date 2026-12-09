@@ -1,0 +1,58 @@
+{
+  "startedAt": "2026-12-03T14:28:04.254Z",
+  "edge": "https://127.0.0.1:48443",
+  "steps": {
+    "setup": {
+      "org": "01a23bd7..."
+    },
+    "pooling": {
+      "PATCH /org contribute (org A)": {
+        "status": 200,
+        "body": {
+          "id": "01a23bd7-4cd2-7537-abf7-e78dc20edf5d",
+          "name": "Demo Org",
+          "pooling": "contribute"
+        }
+      },
+      "check: org A is set to contribute through the API": {
+        "ok": true
+      },
+      "ab:orgcfg:pool:<orgA>": "contribute",
+      "consumer before any report": {
+        "sig": null,
+        "risk": 10.247703344409736,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential"
+        ]
+      },
+      "after contributor A flagged the IP": {
+        "sig": null,
+        "risk": 10.247703344409736,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential"
+        ]
+      },
+      "after contributor B flagged the IP": {
+        "sig": null,
+        "risk": 10.247703344409736,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential"
+        ]
+      },
+      "ERROR": "ReplyError: WRONGTYPE Operation against a key holding the wrong kind of value\n    at parseError (<repo>\\node_modules\\redis-parser\\lib\\parser.js:179:12)\n    at parseType (<repo>\\node_modules\\redis-parser\\lib\\parser.js:302:14)"
+    }
+  },
+  "failed": [
+    "pooling: exception"
+  ],
+  "finishedAt": "2026-12-03T14:28:24.769Z"
+}

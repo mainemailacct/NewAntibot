@@ -1,0 +1,118 @@
+{
+  "startedAt": "2026-12-07T06:51:09.087Z",
+  "edge": "https://127.0.0.1:48443",
+  "steps": {
+    "setup": {
+      "org": "01a23bd7..."
+    },
+    "pooling": {
+      "PATCH /org contribute (org A)": {
+        "status": 200,
+        "body": {
+          "id": "01a23bd7-4cd2-7537-abf7-e78dc20edf5d",
+          "name": "Demo Org",
+          "pooling": "contribute"
+        }
+      },
+      "check: org A is set to contribute through the API": {
+        "ok": true
+      },
+      "ab:orgcfg:pool:<orgA>": "contribute",
+      "l8pool collector metrics before": [],
+      "consumer before any report": {
+        "sig": null,
+        "risk": 15.577584012374738,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match"
+        ]
+      },
+      "after contributor A flagged the IP": {
+        "sig": null,
+        "risk": 10.247703344409736,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential"
+        ]
+      },
+      "after contributor B flagged the IP": {
+        "sig": null,
+        "risk": 10.247703344409736,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential"
+        ]
+      },
+      "aggregates (ip/device/kid) with org tags": {
+        "ab:pool:ip:<poolId>#qvtU": [
+          "4HuzDTX45JW",
+          "11796626303396",
+          "x94a8M75diW",
+          "11796626312784"
+        ]
+      },
+      "after contributor D flagged the IP (3 other orgs)": {
+        "sig": {
+          "id": "l8.pool.flagged",
+          "points": 0.3,
+          "detail": "flagged by other organisations in the cross-site pool"
+        },
+        "risk": 13.354172253321249,
+        "action": "ALLOW",
+        "signals": [
+          "l2.headers.order_mismatch",
+          "l1.tls.browser_match",
+          "l1.asn.residential",
+          "l8.pool.flagged"
+        ]
+      },
+      "l8pool collector metrics after": [
+        "ab_edge_collector_errors_total{collector=\"l8pool\"} 3"
+      ],
+      "aggregates after 3 contributors": {
+        "ab:pool:ip:<poolId>#qvtU": [
+          "4HuzDTX45JW",
+          "11796626303396",
+          "x94a8M75diW",
+          "11796626312784",
+          "uGz4oELOQue",
+          "11796626451169"
+        ]
+      },
+      "pool keys (no raw ip / hashes of org ids)": {
+        "keys": [
+          "ab:pool:ip:<poolId>",
+          "ab:pool:rl:uGz4oELOQue:<poolId>"
+        ],
+        "members": [
+          "4HuzDTX45JW",
+          "x94a8M75diW",
+          "uGz4oELOQue"
+        ]
+      },
+      "check: org C sees nothing before the threshold": {
+        "ok": true
+      },
+      "check: org C still sees nothing with only two other orgs (AB_POOL_MIN_ORGS=3 contract default)": {
+        "ok": true
+      },
+      "check: org C sees l8.pool.flagged with pool_orgs=3 once three other orgs flagged the device": {
+        "ok": true,
+        "detail": {
+          "id": "l8.pool.flagged",
+          "points": 0.3,
+          "detail": "flagged by other organisations in the cross-site pool"
+        }
+      },
+      "check: the pool holds hashed ids only": {
+        "ok": true
+      }
+    }
+  },
+  "finishedAt": "2026-12-07T06:54:30.039Z"
+}

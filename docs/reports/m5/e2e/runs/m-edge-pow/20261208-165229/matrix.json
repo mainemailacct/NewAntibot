@@ -1,0 +1,1718 @@
+{
+  "env": {
+    "edge": "https://localhost:8443",
+    "mockEdge": false,
+    "redis": "redis://localhost:6379/0",
+    "node": "v26.7.0",
+    "platform": "win32/x64",
+    "startedAt": "2026-12-08T15:52:29.648Z",
+    "runId": "b7d3fe",
+    "n": 5,
+    "skipped": [],
+    "notes": [
+      "Headed run (--allow-headed): 25 headed cases, estimated 6 min.",
+      "IP profile aws (AWS eu-central-1, datacenter): 3 IPs from documented fallback list",
+      "IP profile gcp (Google Cloud, datacenter): 3 IPs from documented fallback list",
+      "IP profile azure (Microsoft Azure, datacenter): 3 IPs from documented fallback list",
+      "IP profile hetzner (Hetzner, datacenter): 3 IPs from documented fallback list",
+      "IP profile digitalocean (DigitalOcean, datacenter): 3 IPs from documented fallback list",
+      "IP profile comcast (Comcast (US cable), residential): 2 IPs from documented fallback list",
+      "IP profile swisscom (Swisscom (CH), residential): 2 IPs from documented fallback list",
+      "IP profile dtag (Deutsche Telekom (DE), residential): 2 IPs from documented fallback list",
+      "IP profile orange (Orange (FR), residential): 2 IPs from documented fallback list",
+      "IP profile tmobile (T-Mobile US (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile verizon (Verizon Wireless (mobile), mobile): 2 IPs from documented fallback list",
+      "IP profile tor (Tor exit (fallback list), tor): 3 IPs from documented fallback list",
+      "IP profile googlebot (Googlebot published range, googlebot): 3 IPs from documented fallback list",
+      "Harness artefact (fix-list 20): the simulated IPs of ONE physical machine can fire l4.device.many_ips on human runs; M3 human scenarios pin one IP per profile and the report counts the signal.",
+      "Harness humans produce little or no input (no real mouse/keyboard, a window the user is not touching): absence of input must never be suspicious, so L6 human-side evidence comes from the headed batch and the Apple check, not from this matrix."
+    ]
+  },
+  "whitelist": {
+    "ran": false,
+    "thresholdMs": 30000,
+    "note": "skipped (--skip-whitelist)"
+  },
+  "summary": {
+    "detectionRate": {
+      "num": 0,
+      "den": 0,
+      "pct": null
+    },
+    "falsePositiveRate": {
+      "num": 7,
+      "den": 25,
+      "pct": 28.000000000000004
+    },
+    "challengePassRate": {
+      "num": 0,
+      "den": 2,
+      "pct": 0
+    },
+    "unresolved": 2,
+    "sensorRoundTrip": {
+      "n": 18,
+      "p50": 1979,
+      "p95": 8867,
+      "max": 8867
+    },
+    "powSolve": {
+      "n": 17,
+      "p50": 841,
+      "p95": 7173,
+      "max": 7173,
+      "min": 190
+    },
+    "powChallengePass": {
+      "num": 17,
+      "den": 19,
+      "pct": 89.47368421052632
+    }
+  },
+  "records": [
+    {
+      "caseId": "tb7d3fe000",
+      "slug": "tb7d3fe000",
+      "profileId": "human-edge-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 3744,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 1963,
+        "decoyGenerated": false
+      },
+      "durationMs": 7209
+    },
+    {
+      "caseId": "tb7d3fe001",
+      "slug": "tb7d3fe001",
+      "profileId": "human-edge-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1481,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 35.20591979193499,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 394,
+        "decoyGenerated": false
+      },
+      "durationMs": 4698
+    },
+    {
+      "caseId": "tb7d3fe002",
+      "slug": "tb7d3fe002",
+      "profileId": "human-edge-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1979,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 35.20591979193499,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 756,
+        "decoyGenerated": false
+      },
+      "durationMs": 4812
+    },
+    {
+      "caseId": "tb7d3fe003",
+      "slug": "tb7d3fe003",
+      "profileId": "human-edge-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 2167,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 841,
+        "decoyGenerated": false
+      },
+      "durationMs": 5526
+    },
+    {
+      "caseId": "tb7d3fe004",
+      "slug": "tb7d3fe004",
+      "profileId": "human-edge-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1698,
+        "layer": {
+          "phase": "none",
+          "decisive": "L5",
+          "points": {
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "ALLOW",
+        "bucket": "SENSOR_PASSED",
+        "risk": 3.2295464698450496,
+        "category": "",
+        "signals": [
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 4748
+    },
+    {
+      "caseId": "tb7d3fe005",
+      "slug": "tb7d3fe005",
+      "profileId": "human-chrome-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1860,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 190,
+        "decoyGenerated": false
+      },
+      "durationMs": 4471
+    },
+    {
+      "caseId": "tb7d3fe006",
+      "slug": "tb7d3fe006",
+      "profileId": "human-chrome-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1975,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 412,
+        "decoyGenerated": false
+      },
+      "durationMs": 3973
+    },
+    {
+      "caseId": "tb7d3fe007",
+      "slug": "tb7d3fe007",
+      "profileId": "human-chrome-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1845,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 313,
+        "decoyGenerated": false
+      },
+      "durationMs": 3933
+    },
+    {
+      "caseId": "tb7d3fe008",
+      "slug": "tb7d3fe008",
+      "profileId": "human-chrome-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1524,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 469,
+        "decoyGenerated": false
+      },
+      "durationMs": 3978
+    },
+    {
+      "caseId": "tb7d3fe009",
+      "slug": "tb7d3fe009",
+      "profileId": "human-chrome-default-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1321,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 534,
+        "decoyGenerated": false
+      },
+      "durationMs": 3872
+    },
+    {
+      "caseId": "tb7d3fe00a",
+      "slug": "tb7d3fe00a",
+      "profileId": "human-edge-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 7999,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 6227,
+        "decoyGenerated": false
+      },
+      "durationMs": 10645
+    },
+    {
+      "caseId": "tb7d3fe00b",
+      "slug": "tb7d3fe00b",
+      "profileId": "human-edge-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_pow",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "pow",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": true,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 18152
+    },
+    {
+      "caseId": "tb7d3fe00c",
+      "slug": "tb7d3fe00c",
+      "profileId": "human-edge-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 3492,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.63663717017741,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 2490,
+        "decoyGenerated": false
+      },
+      "durationMs": 6116
+    },
+    {
+      "caseId": "tb7d3fe00d",
+      "slug": "tb7d3fe00d",
+      "profileId": "human-edge-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 4101,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 37.285223368680455,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 2393,
+        "decoyGenerated": false
+      },
+      "durationMs": 7334
+    },
+    {
+      "caseId": "tb7d3fe00e",
+      "slug": "tb7d3fe00e",
+      "profileId": "human-edge-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "stuck_pow",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.5175,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "pow",
+        "action": "CHALLENGE",
+        "bucket": "CHALLENGE_STUCK",
+        "risk": 52.93412500457856,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6375,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": true,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 18132
+    },
+    {
+      "caseId": "tb7d3fe00f",
+      "slug": "tb7d3fe00f",
+      "profileId": "human-chrome-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.531666666666667,
+            "L3": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l3.wasm.anomaly"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "CHALLENGE",
+        "bucket": "DECEIVE",
+        "risk": 61.814135652207725,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6516666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l3.wasm.anomaly",
+            "points": 0.35,
+            "detail": "WebAssembly unavailable"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 2405
+    },
+    {
+      "caseId": "tb7d3fe00g",
+      "slug": "tb7d3fe00g",
+      "profileId": "human-chrome-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.545833333333334,
+            "L3": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l3.wasm.anomaly"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "CHALLENGE",
+        "bucket": "DECEIVE",
+        "risk": 62.14796506057488,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6658333333333334,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l3.wasm.anomaly",
+            "points": 0.35,
+            "detail": "WebAssembly unavailable"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3435
+    },
+    {
+      "caseId": "tb7d3fe00h",
+      "slug": "tb7d3fe00h",
+      "profileId": "human-chrome-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.5600000000000005,
+            "L3": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l3.wasm.anomaly"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "CHALLENGE",
+        "bucket": "DECEIVE",
+        "risk": 62.48064744684294,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.68,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l3.wasm.anomaly",
+            "points": 0.35,
+            "detail": "WebAssembly unavailable"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3557
+    },
+    {
+      "caseId": "tb7d3fe00i",
+      "slug": "tb7d3fe00i",
+      "profileId": "human-chrome-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.5741666666666667,
+            "L3": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l3.wasm.anomaly"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "CHALLENGE",
+        "bucket": "DECEIVE",
+        "risk": 62.812155503127975,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.6941666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l3.wasm.anomaly",
+            "points": 0.35,
+            "detail": "WebAssembly unavailable"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3305
+    },
+    {
+      "caseId": "tb7d3fe00j",
+      "slug": "tb7d3fe00j",
+      "profileId": "human-chrome-jitless-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "decoy",
+        "sensorPage": true,
+        "layer": {
+          "phase": "sensor",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.588333333333334,
+            "L3": 0.35,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L3",
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l3.wasm.anomaly"
+          ]
+        },
+        "endpoint": "decoy",
+        "action": "CHALLENGE",
+        "bucket": "DECEIVE",
+        "risk": 63.14246234881556,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7083333333333334,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l3.wasm.anomaly",
+            "points": 0.35,
+            "detail": "WebAssembly unavailable"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "sensor",
+        "powPage": false,
+        "puzzlePage": false,
+        "decoyGenerated": false
+      },
+      "durationMs": 3433
+    },
+    {
+      "caseId": "tb7d3fe00k",
+      "slug": "tb7d3fe00k",
+      "profileId": "human-edge-esmoff-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 0,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 2030,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.6025
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 52.809537440838696,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7224999999999999,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 581,
+        "decoyGenerated": false
+      },
+      "durationMs": 4948
+    },
+    {
+      "caseId": "tb7d3fe00l",
+      "slug": "tb7d3fe00l",
+      "profileId": "human-edge-esmoff-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 1,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 2101,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.616666666666667
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 53.535755256720684,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7366666666666666,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 1188,
+        "decoyGenerated": false
+      },
+      "durationMs": 5124
+    },
+    {
+      "caseId": "tb7d3fe00m",
+      "slug": "tb7d3fe00m",
+      "profileId": "human-edge-esmoff-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 2,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 3781,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.6308333333333334
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 53.88796855455828,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7508333333333332,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.475,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 2403,
+        "decoyGenerated": false
+      },
+      "durationMs": 6704
+    },
+    {
+      "caseId": "tb7d3fe00n",
+      "slug": "tb7d3fe00n",
+      "profileId": "human-edge-esmoff-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 3,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 8867,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 3.6450000000000005,
+            "L5": 0.09
+          },
+          "sensorLayers": [
+            "L5"
+          ],
+          "top": [
+            "l1.asn.datacenter",
+            "l1.proxy.session_burst",
+            "l5.lang.geo_mismatch"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 56.09454503247162,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.proxy.session_burst",
+            "points": 0.7649999999999999,
+            "detail": "many freshly minted device IDs from one IP"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          },
+          {
+            "id": "l5.lang.geo_mismatch",
+            "points": 0.09,
+            "detail": "no browser language is spoken in the IP country"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 7173,
+        "decoyGenerated": false
+      },
+      "durationMs": 11759
+    },
+    {
+      "caseId": "tb7d3fe00o",
+      "slug": "tb7d3fe00o",
+      "profileId": "human-edge-esmoff-dc",
+      "scenarioId": "m3-strict-pow",
+      "iteration": 4,
+      "expected": "human",
+      "category": "human",
+      "group": "human",
+      "humanScripted": false,
+      "humanClass": "normal",
+      "ipClass": "datacenter",
+      "browser": true,
+      "headed": true,
+      "attribution": {
+        "outcome": "destination",
+        "sensorPage": true,
+        "roundTripMs": 1880,
+        "layer": {
+          "phase": "none",
+          "decisive": "L1",
+          "points": {
+            "L1": 2.8800000000000003
+          },
+          "sensorLayers": [],
+          "top": [
+            "l1.asn.datacenter"
+          ]
+        },
+        "endpoint": "dest",
+        "action": "CHALLENGE",
+        "bucket": "SENSOR_PASSED",
+        "risk": 35.20591979193499,
+        "category": "datacenter",
+        "signals": [
+          {
+            "id": "l1.asn.datacenter",
+            "points": 2.8800000000000003,
+            "detail": "IP belongs to a datacenter network (AS16509)"
+          },
+          {
+            "id": "l1.tls.browser_match",
+            "points": -0.49,
+            "detail": "TLS stack matches claimed browser engine"
+          }
+        ],
+        "interactiveChallenge": false,
+        "decisionSource": "dev-decisions",
+        "deciding": "none",
+        "powPage": true,
+        "puzzlePage": false,
+        "powSolveMs": 985,
+        "decoyGenerated": false
+      },
+      "durationMs": 4864
+    }
+  ]
+}

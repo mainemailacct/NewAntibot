@@ -1,0 +1,41 @@
+goos: windows
+goarch: amd64
+pkg: antibot/edge/internal/server
+cpu: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BenchmarkBeaconCollect-8           	    3375	    305329 ns/op	   20220 B/op	     228 allocs/op
+BenchmarkBeaconCollect-8           	    3903	    336570 ns/op	   21211 B/op	     228 allocs/op
+BenchmarkBeaconCollect-8           	    3278	    364350 ns/op	   19800 B/op	     227 allocs/op
+BenchmarkBeaconCollect-8           	    2918	    348948 ns/op	   19387 B/op	     227 allocs/op
+BenchmarkBeaconCollect-8           	    3361	    373943 ns/op	   20165 B/op	     227 allocs/op
+BenchmarkHandlerAllow-8            	  235988	      5494 ns/op	    7484 B/op	      68 allocs/op
+BenchmarkHandlerAllow-8            	  163976	      6581 ns/op	    7590 B/op	      68 allocs/op
+BenchmarkHandlerAllow-8            	  225151	      5215 ns/op	    7500 B/op	      68 allocs/op
+BenchmarkHandlerAllow-8            	  222121	      5188 ns/op	    7506 B/op	      68 allocs/op
+BenchmarkHandlerAllow-8            	  203982	      5832 ns/op	    7582 B/op	      68 allocs/op
+BenchmarkPowVerifyCPU-8            	  135074	      8746 ns/op	    2465 B/op	      38 allocs/op
+BenchmarkPowVerifyCPU-8            	  144326	      9346 ns/op	    2467 B/op	      38 allocs/op
+BenchmarkPowVerifyCPU-8            	  146754	      8518 ns/op	    2469 B/op	      38 allocs/op
+BenchmarkPowVerifyCPU-8            	  146522	      8433 ns/op	    2466 B/op	      38 allocs/op
+BenchmarkPowVerifyCPU-8            	  132841	      8811 ns/op	    2465 B/op	      38 allocs/op
+BenchmarkArgon2Verify-8            	    1419	    798507 ns/op	 1050467 B/op	      15 allocs/op
+BenchmarkArgon2Verify-8            	    1491	    811122 ns/op	 1050466 B/op	      15 allocs/op
+BenchmarkArgon2Verify-8            	    1557	    826710 ns/op	 1050470 B/op	      15 allocs/op
+BenchmarkArgon2Verify-8            	    1510	    795158 ns/op	 1050468 B/op	      15 allocs/op
+BenchmarkArgon2Verify-8            	    1548	   1025306 ns/op	 1050468 B/op	      15 allocs/op
+BenchmarkHandlerAllowSensorOff-8   	  176547	      5871 ns/op	    7508 B/op	      67 allocs/op
+BenchmarkHandlerAllowSensorOff-8   	  320977	      6223 ns/op	    7585 B/op	      68 allocs/op
+BenchmarkHandlerAllowSensorOff-8   	  233725	      5383 ns/op	    7465 B/op	      67 allocs/op
+BenchmarkHandlerAllowSensorOff-8   	  321789	      5363 ns/op	    7563 B/op	      67 allocs/op
+BenchmarkHandlerAllowSensorOff-8   	  304846	      5310 ns/op	    7439 B/op	      67 allocs/op
+BenchmarkSensorPage-8              	   41782	     30220 ns/op	   20927 B/op	     160 allocs/op
+BenchmarkSensorPage-8              	   42537	     28520 ns/op	   20898 B/op	     160 allocs/op
+BenchmarkSensorPage-8              	   43024	     32243 ns/op	   20883 B/op	     160 allocs/op
+BenchmarkSensorPage-8              	   41802	     26753 ns/op	   20922 B/op	     160 allocs/op
+BenchmarkSensorPage-8              	   41206	     30504 ns/op	   20780 B/op	     160 allocs/op
+BenchmarkCollect-8                 	    3234	    393246 ns/op	   35630 B/op	     394 allocs/op
+BenchmarkCollect-8                 	    2955	    350228 ns/op	   35344 B/op	     394 allocs/op
+BenchmarkCollect-8                 	    3213	    352720 ns/op	   35626 B/op	     394 allocs/op
+BenchmarkCollect-8                 	    3033	    396230 ns/op	   35327 B/op	     394 allocs/op
+BenchmarkCollect-8                 	    2764	    372948 ns/op	   35411 B/op	     394 allocs/op
+PASS
+ok  	antibot/edge/internal/server	63.604s

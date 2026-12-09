@@ -1,0 +1,12 @@
+# The minimum a default-values install needs (fake secrets, CI only).
+secrets:
+  ipHashKey: ci-only-ip-hash-key-0123456789abcdef0123
+  tokenKey: ci-only-token-key-fedcba98765432100123
+  sessionSecret: ci-only-session-secret-0123456789abcdef
+externalServices:
+  postgres: { url: "postgres://antibot:pw@pg:5432/antibot" }
+  redis: { url: "redis://redis:6379/0" }
+  nats: { url: "nats://nats:4222" }
+  clickhouse: { url: "http://clickhouse:8123", password: pw }
+edge:
+  tls: { existingSecret: antibot-edge-tls }
