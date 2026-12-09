@@ -1,0 +1,8 @@
+{
+	auto_https disable_redirects
+	default_sni 13.58.241.234
+}
+https://13.58.241.234:8090 {
+	tls internal
+	reverse_proxy dashboard:3000
+}

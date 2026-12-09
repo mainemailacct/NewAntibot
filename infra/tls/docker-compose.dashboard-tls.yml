@@ -1,0 +1,9 @@
+services:
+  dashboard-tls:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["0.0.0.0:8090:8090"]
+    volumes: ["./infra/tls/Caddyfile:/etc/caddy/Caddyfile:ro", "caddydata:/data"]
+    depends_on: [dashboard]
+volumes:
+  caddydata:
