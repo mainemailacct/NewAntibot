@@ -137,7 +137,10 @@ CNF
   openssl x509 -req -in "$TMP/edge.csr" -CA ca.pem -CAkey ca-key.pem -CAcreateserial \
     -days 397 -sha256 -extfile "$TMP/leaf.cnf" -extensions v3_leaf -out edge.pem 2>/dev/null
   rm -f ca.srl
-  chmod 600 ca-key.pem edge-key.pem 2>/dev/null || true
+  # the edge container runs as non-root and mounts this directory read-only, so the leaf key must be world-readable;
+  # the CA key stays private. (Dev certificates only: use a real certificate in production.)
+  chmod 600 ca-key.pem 2>/dev/null || true
+  chmod 644 edge-key.pem 2>/dev/null || true
   openssl verify -CAfile ca.pem edge.pem
   echo "generated dev certs in $OUT"
 fi
