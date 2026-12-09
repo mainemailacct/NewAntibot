@@ -206,7 +206,8 @@ services:
     restart: unless-stopped
     environment:
       AB_API_URL: http://api:4000     # runtime /api proxy target (read per request)
-    ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_DASHBOARD:-3000}:3000"]
+    # AB_DASHBOARD_BIND lets the dashboard (and only it) be reachable from outside; defaults to AB_PRIVATE_BIND.
+    ports: ["${AB_DASHBOARD_BIND:-${AB_PRIVATE_BIND:-127.0.0.1}}:${AB_HOST_PORT_DASHBOARD:-3000}:3000"]
     depends_on:
       api: { condition: service_healthy }
     healthcheck:
