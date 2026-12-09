@@ -3,7 +3,7 @@
 # produces no manifest: a production edge must never ship without its sensor (fix 6). Only local runs
 # of the bare binary (no AB_SENSOR_DIR bundle) use the degraded M1 fallback.
 # Build stages run on the builder's own architecture (--platform=$BUILDPLATFORM), so multi-arch release images avoid QEMU; Go cross-compiles.
-FROM --platform=$BUILDPLATFORM node:22-alpine AS sensor
+FROM --platform=$BUILDPLATFORM node:26-alpine AS sensor
 # AB_SENSOR_VARIANTS = polymorphic variants per build (architecture 16.3; default 64). The stage also builds the beacon, the challenge
 # script and the PoW worker (WebAssembly compiled from AssemblyScript) and FAILS when any of them is missing from the manifest.
 ARG AB_SENSOR_VARIANTS=64
