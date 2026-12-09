@@ -17,7 +17,7 @@ COPY testing/harness/package.json testing/harness/package.json
 COPY sensor ./sensor
 RUN set -eux; sed -i '/"prepare"/d' contracts/ts/package.json; npm ci -w sensor --include-workspace-root --ignore-scripts; AB_SENSOR_VARIANTS="$AB_SENSOR_VARIANTS" npm run build -w sensor; test -s sensor/dist/manifest.json; mkdir -p /out/sensor; cp -r sensor/dist/. /out/sensor/;     AB_SENSOR_VARIANTS="$AB_SENSOR_VARIANTS" node -e "const fs=require('fs'),d='/out/sensor/',m=JSON.parse(fs.readFileSync(d+'manifest.json'));const n=Number(process.env.AB_SENSOR_VARIANTS);const need=[m.file,m.beacon&&m.beacon.file,m.challenge&&m.challenge.file,m.challenge&&m.challenge.worker];for(let i=0;i<n;i++){const v=(m.variants||[])[i];if(!v||v.id!==i)process.exit(2);need.push(v.file,'variants/'+i+'.json')}if(!m.buildId||!m.sri||m.schemaVersion!==2||(m.variants||[]).length!==n)process.exit(3);for(const f of need){if(!f||fs.statSync(d+f).size===0)process.exit(4)}"
 
-FROM --platform=$BUILDPLATFORM golang:1.26.11-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.0-alpine AS build
 ARG TARGETOS=linux
 ARG TARGETARCH
 WORKDIR /src
