@@ -3,7 +3,7 @@
 #   docker build -f dashboard/Dockerfile -t antibot-dashboard .   (set AB_API_URL at run time; default http://api:4000)
 # deps and build run on the builder architecture (no QEMU for multi-arch images); the dashboard has no native runtime dependency
 # (no next/image, so sharp is never loaded).
-FROM --platform=$BUILDPLATFORM node:22-alpine AS deps
+FROM --platform=$BUILDPLATFORM node:26-alpine AS deps
 WORKDIR /repo
 COPY package.json package-lock.json ./
 COPY dashboard/package.json dashboard/package.json
@@ -13,7 +13,7 @@ COPY testing/harness/package.json testing/harness/package.json
 COPY sensor/package.json sensor/package.json
 RUN npm ci --workspace dashboard --include-workspace-root=false --ignore-scripts
 
-FROM --platform=$BUILDPLATFORM node:22-alpine AS build
+FROM --platform=$BUILDPLATFORM node:26-alpine AS build
 WORKDIR /repo
 # AB_API_URL is NOT needed at build time: /api/* is proxied by a Route Handler that reads it per request.
 ENV NEXT_TELEMETRY_DISABLED=1
@@ -25,7 +25,7 @@ COPY contracts/openapi.yaml ./contracts/openapi.yaml
 WORKDIR /repo/dashboard
 RUN npx next build
 
-FROM node:22-alpine AS run
+FROM node:26-alpine AS run
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
 ENV AB_API_URL=http://api:4000
 WORKDIR /app
