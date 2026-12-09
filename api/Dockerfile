@@ -5,7 +5,7 @@
 # ---- build ----
 # The build stage only produces JavaScript, so it runs on the builder architecture (no QEMU for multi-arch images).
 # The deps stage stays on the target platform: @node-rs/argon2 ships a native binary.
-FROM --platform=$BUILDPLATFORM node:22-bookworm-slim AS build
+FROM --platform=$BUILDPLATFORM node:26-bookworm-slim AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY contracts/ts/package.json contracts/ts/
@@ -20,7 +20,7 @@ COPY api/ api/
 RUN npm run build -w @antibot/contracts && npm run build -w @antibot/api && npm run build:cli -w @antibot/api
 
 # ---- runtime deps (production only) ----
-FROM node:22-bookworm-slim AS deps
+FROM node:26-bookworm-slim AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY contracts/ts/package.json contracts/ts/
@@ -34,7 +34,7 @@ RUN sed -i '/"prepare"/d' contracts/ts/package.json \
  && npm cache clean --force
 
 # ---- runtime ----
-FROM node:22-bookworm-slim AS runtime
+FROM node:26-bookworm-slim AS runtime
 ENV NODE_ENV=production
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
