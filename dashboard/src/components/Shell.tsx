@@ -80,66 +80,68 @@ export function Shell({ children }: { children: ReactNode }) {
 
   const items = NAV.filter((n) => (!n.admin || isAdmin(me.role)) && (!n.platform || isPlatformAdmin(me)));
   const account = ACCOUNT.filter((n) => !n.admin || isAdmin(me.role));
-  const accountActive = account.some((n) => pathname.startsWith(n.href));
   return (
     <SessionContext.Provider value={me}>
-      <div className="flex min-h-screen flex-col">
-        <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
-          <div className="mx-auto flex h-14 max-w-[1280px] items-center gap-6 px-6">
-            <Link href="/" className="flex items-center gap-2 text-[15px] font-semibold tracking-tight">
-              <span aria-hidden className="inline-block h-5 w-5 rounded-md bg-accent" />
-              ANTIBOT
-            </Link>
-            <nav aria-label="Main" className="flex flex-1 items-center gap-1 overflow-x-auto whitespace-nowrap">
+      <div className="flex min-h-screen">
+        <aside className="sticky top-0 flex h-screen w-60 flex-none flex-col border-r border-line bg-surface/95 backdrop-blur">
+          <Link href="/" className="flex h-14 flex-none items-center gap-2 border-b border-line px-5 text-[15px] font-semibold tracking-tight">
+            <span aria-hidden className="inline-block h-5 w-5 rounded-md bg-accent" />
+            ANTIBOT
+          </Link>
+          <nav aria-label="Main" className="flex-1 overflow-y-auto px-3 py-4">
+            <ul className="flex flex-col gap-1">
               {items.map((n) => {
                 const active = n.href === "/" ? pathname === "/" : n.href === "/abuse" ? pathname === "/abuse" : pathname.startsWith(n.href);
                 return (
+                  <li key={n.href}>
+                    <Link
+                      href={n.href}
+                      aria-current={active ? "page" : undefined}
+                      className={cx(
+                        "block rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                        active ? "bg-accentsoft text-fg" : "text-fg2 hover:bg-surface2",
+                      )}
+                    >
+                      {n.label}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+            <p className="mt-5 px-3 text-xs font-medium uppercase tracking-wide text-muted">Account</p>
+            <ul className="mt-1 flex flex-col gap-1">
+              {account.map((n) => (
+                <li key={n.href}>
                   <Link
-                    key={n.href}
                     href={n.href}
-                    aria-current={active ? "page" : undefined}
+                    aria-current={pathname.startsWith(n.href) ? "page" : undefined}
                     className={cx(
-                      "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
-                      active ? "bg-accentsoft text-fg" : "text-fg2 hover:bg-surface2",
+                      "block rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                      pathname.startsWith(n.href) ? "bg-accentsoft text-fg" : "text-fg2 hover:bg-surface2",
                     )}
                   >
                     {n.label}
                   </Link>
-                );
-              })}
-            </nav>
-            <details key={pathname} className="group relative">
-              <summary
-                className={cx(
-                  "cursor-pointer list-none rounded-md px-3 py-1.5 text-sm font-medium transition-colors hover:bg-surface2 [&::-webkit-details-marker]:hidden",
-                  accountActive ? "bg-accentsoft text-fg" : "text-fg2",
-                )}
-              >
-                Account <span aria-hidden>&#9662;</span>
-              </summary>
-              <ul className="absolute right-0 z-30 mt-1 w-44 rounded-md border border-line bg-surface p-1 shadow-lg" aria-label="Account menu">
-                {account.map((n) => (
-                  <li key={n.href}>
-                    <Link href={n.href} aria-current={pathname.startsWith(n.href) ? "page" : undefined} className="block rounded px-3 py-1.5 text-sm text-fg2 hover:bg-surface2">
-                      {n.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </details>
-            <div className="flex items-center gap-2">
-              <span className="hidden text-xs text-muted md:inline">
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <div className="flex-none border-t border-line p-3">
+            <div className="flex items-center justify-between gap-2 px-1">
+              <span className="truncate text-xs text-muted" title={`${me.user.name} / ${me.org.name}`}>
                 {me.user.name} <span aria-hidden>/</span> {me.org.name}
               </span>
               <ThemeToggle />
-              <Button variant="ghost" size="sm" onClick={logout}>
-                Sign out
-              </Button>
             </div>
+            <Button variant="ghost" size="sm" className="mt-2 w-full justify-center" onClick={logout}>
+              Sign out
+            </Button>
           </div>
-        </header>
-        <main className="mx-auto w-full max-w-[1280px] flex-1 px-6 py-8">{children}</main>
-        <Footer />
+        </aside>
+        <div className="flex min-w-0 flex-1 flex-col">
+          <main className="mx-auto w-full max-w-[1280px] flex-1 px-6 py-8">{children}</main>
+          <Footer />
+        </div>
       </div>
     </SessionContext.Provider>
   );
