@@ -8,7 +8,7 @@ x-infra-env: &infra-env
   AB_CLICKHOUSE_URL: http://clickhouse:8123
   AB_CLICKHOUSE_DB: antibot
   AB_CLICKHOUSE_USER: antibot
-  AB_CLICKHOUSE_PASSWORD: antibot
+  AB_CLICKHOUSE_PASSWORD: ${AB_CLICKHOUSE_PASSWORD:-antibot}
 
 services:
   postgres:
@@ -55,7 +55,7 @@ services:
     restart: unless-stopped
     environment:
       CLICKHOUSE_USER: antibot
-      CLICKHOUSE_PASSWORD: antibot
+      CLICKHOUSE_PASSWORD: ${AB_CLICKHOUSE_PASSWORD:-antibot}
       CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
     ports: ["${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_CLICKHOUSE_HTTP:-8123}:8123", "${AB_PRIVATE_BIND:-127.0.0.1}:${AB_HOST_PORT_CLICKHOUSE_NATIVE:-9000}:9000"]
     volumes:
