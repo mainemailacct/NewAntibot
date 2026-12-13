@@ -18,6 +18,8 @@ export interface ParamPair {
 
 /** Editable form state; inputs are strings, converted by toPayload(). */
 export interface LinkFormValues {
+  /** Create-only: "" picks the organisation's default host. Ignored (and not sent) when editing. */
+  host: string;
   slug: string;
   destinationUrl: string;
   title: string;
@@ -66,6 +68,7 @@ export function validateClickIdParam(v: string): string | null {
 }
 
 export const defaultValues: LinkFormValues = {
+  host: "",
   slug: "",
   destinationUrl: "",
   title: "",
@@ -103,6 +106,7 @@ function toLocalInput(iso: string | null | undefined): string {
 
 export function fromLink(l: Link): LinkFormValues {
   return {
+    host: l.host === "_default" ? "" : l.host,
     slug: l.slug,
     destinationUrl: l.destinationUrl,
     title: l.title,
@@ -231,5 +235,6 @@ export function toCreatePayload(v: LinkFormValues): LinkCreate {
   const { status: _status, ...rest } = toPayload(v);
   const body: LinkCreate = { ...rest, destinationUrl: v.destinationUrl.trim() };
   if (v.slug.trim()) body.slug = v.slug.trim();
+  if (v.host.trim()) body.host = v.host.trim();
   return body;
 }

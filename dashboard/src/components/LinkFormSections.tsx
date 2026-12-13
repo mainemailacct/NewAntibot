@@ -2,7 +2,7 @@
 
 import type { ReactNode } from "react";
 import type { FormErrors, LinkFormValues } from "@/lib/linkForm";
-import type { BotAction, ChallengeType, LinkStatus, Mode, ParamMode, SensorMode } from "@/lib/types";
+import type { BotAction, ChallengeType, Domain, LinkStatus, Mode, ParamMode, SensorMode } from "@/lib/types";
 import { CountrySelect } from "./CountrySelect";
 import { OverridesEditor } from "./OverridesEditor";
 import { TargetingEditor } from "./TargetingEditor";
@@ -16,6 +16,8 @@ interface Props {
   full?: boolean;
   /** false = the organisation has no CAPTCHA provider (the option is disabled with a hint); undefined = unknown. */
   captchaAvailable?: boolean;
+  /** The organisation's verified custom domains, for the create-only Domain field. */
+  domains?: Domain[];
 }
 
 const MODES: { value: Mode; label: string }[] = [
@@ -76,12 +78,26 @@ export function Section({ title, description, children }: { title: string; descr
   );
 }
 
-export function BasicsFields({ values, errors, onChange, creating, full }: Props) {
+export function BasicsFields({ values, errors, onChange, creating, full, domains }: Props) {
   return (
     <>
       <Field label="Destination URL" error={errors.destinationUrl} hint="Where verified visitors are sent.">
         {(p) => <Input {...p} type="url" inputMode="url" placeholder="https://shop.example.com/product?aff=123" value={values.destinationUrl} onChange={(e) => onChange({ destinationUrl: e.target.value })} />}
       </Field>
+      {creating && domains && domains.length > 0 && (
+        <Field label="Domain" hint="The host the short link is served from.">
+          {(p) => (
+            <Select {...p} value={values.host} onChange={(e) => onChange({ host: e.target.value })}>
+              <option value="">Default</option>
+              {domains.map((d) => (
+                <option key={d.id} value={d.host}>
+                  {d.host}
+                </option>
+              ))}
+            </Select>
+          )}
+        </Field>
+      )}
       <div className="grid gap-4 md:grid-cols-2">
         <Field label="Title" hint="Only visible to you.">
           {(p) => <Input {...p} value={values.title} onChange={(e) => onChange({ title: e.target.value })} placeholder="Spring campaign" />}

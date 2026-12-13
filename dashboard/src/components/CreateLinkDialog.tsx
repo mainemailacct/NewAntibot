@@ -5,7 +5,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { api, isApiError, unwrap, errorMessage } from "@/lib/api";
 import { defaultChallengeFor, defaultValues, toCreatePayload, validateLinkForm, type FormErrors, type LinkFormValues } from "@/lib/linkForm";
 import { Alert, Button, Dialog } from "./ui";
-import { useCaptchaAvailable } from "@/lib/useCaptchaAvailable";
+import { useCaptchaAvailable, useVerifiedDomains } from "@/lib/useCaptchaAvailable";
 import { BasicsFields, ProtectionFields } from "./LinkFormSections";
 import { CanaryField, TrackingFields } from "./TrackingFields";
 
@@ -16,6 +16,7 @@ export function CreateLinkDialog({ open, onClose }: { open: boolean; onClose: ()
   const [formError, setFormError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const captchaAvailable = useCaptchaAvailable();
+  const domains = useVerifiedDomains();
 
   // The challenge type follows the mode (as the API defaults it) until the user picks one.
   const challengeTouched = useRef(false);
@@ -54,7 +55,7 @@ export function CreateLinkDialog({ open, onClose }: { open: boolean; onClose: ()
     <Dialog open={open} onClose={onClose} title="Create link" wide>
       <form onSubmit={submit} noValidate className="space-y-4">
         {formError && <Alert>{formError}</Alert>}
-        <BasicsFields values={values} errors={errors} onChange={patch} creating />
+        <BasicsFields values={values} errors={errors} onChange={patch} creating domains={domains} />
         <ProtectionFields values={values} errors={errors} onChange={patch} captchaAvailable={captchaAvailable} />
         <details className="rounded-md border border-line p-3">
           <summary className="cursor-pointer text-[13px] font-medium text-fg">Tracking and canary (optional)</summary>
